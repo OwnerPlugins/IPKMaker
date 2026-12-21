@@ -14,11 +14,11 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
-lib64/
+/lib/
+/lib64/
 parts/
 sdist/
-var/
+/var/
 wheels/
 share/python-wheels/
 *.egg-info/
@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# IPK Maker translation cache
+usr/lib/enigma2/python/Plugins/Extensions/IPKMaker/translation_cache.json
+usr/lib/enigma2/python/Plugins/Extensions/IPKMaker/locale/translation_cache.json
