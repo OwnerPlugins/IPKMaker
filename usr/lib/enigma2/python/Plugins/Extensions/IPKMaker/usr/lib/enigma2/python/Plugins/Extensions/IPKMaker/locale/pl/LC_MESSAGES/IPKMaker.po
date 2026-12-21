@@ -1,0 +1,950 @@
+# IPKMaker translations
+msgid ""
+msgstr ""
+"Project-Id-Version: IPKMaker\n"
+"POT-Creation-Date: 2026-12-21 19:03+0000\n"
+"PO-Revision-Date: 2026-12-21 20:00+0000\n"
+"Last-Translator: Lululla\n"
+"Language-Team: Lululla\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%d .pyc / __pycache__"
+msgstr "%d .pyc / __pycache__"
+
+msgid "%d entries"
+msgstr "Wpisów: %d"
+
+msgid "%d files"
+msgstr "Plików: %d"
+
+msgid "%d installed packages"
+msgstr "Zainstalowanych pakietów: %d"
+
+msgid "%d lines"
+msgstr "Linii: %d"
+
+msgid "%d marked"
+msgstr "Zaznaczonych: %d"
+
+msgid "%d plugin packages"
+msgstr "Pakietów wtyczek: %d"
+
+msgid ""
+"%s is already installed on the box.\n"
+"Scripts taken from %s: %s"
+msgstr ""
+"%s jest już zainstalowany na tunerze.\n"
+"Skrypty pobrane z %s: %s"
+
+msgid "'all' for Python-only plugins. For compiled binaries: the box architecture. LEFT/RIGHT change it, OK shows the full list or lets you type one."
+msgstr "'all' dla wtyczek tylko w Pythonie. Dla skompilowanych programów: architektura tunera. LEWO/PRAWO zmieniają ją, OK pokazuje pełną listę lub pozwala ją wpisać."
+
+msgid "(OK = empty)"
+msgstr "(OK = opróżnij)"
+
+msgid "* = required"
+msgstr "* = wymagane"
+
+msgid "+ From installed"
+msgstr "+ Z zainstalowanych"
+
+msgid "+ Line"
+msgstr "+ Linia"
+
+msgid "+ Type"
+msgstr "+ Wpisz"
+
+msgid "- Line"
+msgstr "- Linia"
+
+msgid "- Remove"
+msgstr "- Usuń"
+
+msgid "... %d more"
+msgstr "... jeszcze %d"
+
+msgid "/  (root, recommended)"
+msgstr "/  (root, zalecane)"
+
+msgid "Add an installed package"
+msgstr "Dodaj zainstalowany pakiet"
+
+msgid "An existing .ipk (unpacked to edit it)"
+msgstr "Istniejący .ipk (rozpakowany do edycji)"
+
+msgid "An installed package"
+msgstr "Zainstalowany pakiet"
+
+msgid "Architecture"
+msgstr "Architektura"
+
+msgid "Architecture: change it. Scripts: choose the script"
+msgstr "Architektura: zmień ją. Skrypty: wybierz skrypt"
+
+msgid "Archive: extracted in the root / of the box."
+msgstr "Archiwum: rozpakowywane do katalogu głównego / tunera."
+
+msgid "Author proposed for new packages, e.g. Name <mail@domain.com>"
+msgstr "Autor proponowany dla nowych pakietów, np. Imię <mail@domena.com>"
+
+msgid "Author, e.g. Name <mail@domain.com>. The default is set in Settings."
+msgstr "Autor, np. Imię <mail@domena.com>. Domyślny ustawia się w Ustawieniach."
+
+msgid "BLUE"
+msgstr "NIEBIESKI"
+
+msgid "BLUE / EXIT"
+msgstr "NIEBIESKI / EXIT"
+
+msgid "BLUE Unpack: extracts into %s with CONTROL/ and the files. Then you can open it in Build, change it and rebuild the ipk."
+msgstr "NIEBIESKI Rozpakuj: rozpakowuje do %s z CONTROL/ i plikami. Potem można go otworzyć w Budowaniu, zmienić i zbudować ipk ponownie."
+
+msgid "Back"
+msgstr "Wstecz"
+
+msgid "Back (the fields are kept for next time)"
+msgstr "Wstecz (pola zostają na następny raz)"
+
+msgid "Back to the default script"
+msgstr "Przywróć skrypt domyślny"
+
+msgid "Bookmarks"
+msgstr "Zakładki"
+
+msgid "Bookmarks: /tmp, hdd, usb, Extensions, /etc/enigma2..."
+msgstr "Zakładki: /tmp, hdd, usb, Extensions, /etc/enigma2..."
+
+msgid "Browse"
+msgstr "Przeglądaj"
+
+msgid "Browse the box folders..."
+msgstr "Przeglądaj foldery tunera..."
+
+msgid "Build"
+msgstr "Zbuduj"
+
+msgid "Build IPK"
+msgstr "Zbuduj IPK"
+
+msgid ""
+"Build failed:\n"
+"%s"
+msgstr ""
+"Budowanie nie powiodło się:\n"
+"%s"
+
+msgid "Build the .ipk in the output folder"
+msgstr "Zbuduj .ipk w folderze wyjściowym"
+
+msgid "Build, install and unpack .ipk packages"
+msgstr "Budowanie, instalacja i rozpakowywanie pakietów .ipk"
+
+msgid "CONTENT"
+msgstr "ZAWARTOŚĆ"
+
+msgid "CONTROL / .bb not updated: %s"
+msgstr "CONTROL / .bb nie zaktualizowane: %s"
+
+msgid "CONTROL PREVIEW"
+msgstr "PODGLĄD CONTROL"
+
+msgid "CONTROL found"
+msgstr "Znaleziono CONTROL"
+
+msgid "Cancel"
+msgstr "Anuluj"
+
+msgid ""
+"Cannot open the ipk:\n"
+"%s"
+msgstr ""
+"Nie można otworzyć ipk:\n"
+"%s"
+
+msgid "Change the highlighted setting"
+msgstr "Zmień zaznaczone ustawienie"
+
+msgid "Checks"
+msgstr "Kontrole"
+
+msgid "Choose"
+msgstr "Wybierz"
+
+msgid "Choose a folder (e.g. your plugin in Extensions or your GitHub repository), fill in the control fields, add dependencies and scripts: GREEN builds the package."
+msgstr "Wybierz folder (np. swoją wtyczkę w Extensions lub repozytorium GitHub), wypełnij pola control, dodaj zależności i skrypty: ZIELONY buduje pakiet."
+
+msgid "Choose a package"
+msgstr "Wybierz pakiet"
+
+msgid "Choose the .ipk file"
+msgstr "Wybierz plik .ipk"
+
+msgid "Choose the installed package"
+msgstr "Wybierz zainstalowany pakiet"
+
+msgid "Clean /tmp"
+msgstr "Wyczyść /tmp"
+
+msgid "Cleaning done."
+msgstr "Czyszczenie zakończone."
+
+msgid "Clear"
+msgstr "Wyczyść"
+
+msgid "Clear all"
+msgstr "Wyczyść wszystko"
+
+msgid "Clear all fields"
+msgstr "Wyczyść wszystkie pola"
+
+msgid "Clear all fields?"
+msgstr "Wyczyścić wszystkie pola?"
+
+msgid "Close IPK Maker"
+msgstr "Zamknij IPK Maker"
+
+msgid "Configuration files not overwritten on update. Full paths."
+msgstr "Pliki konfiguracyjne, które nie są nadpisywane przy aktualizacji. Pełne ścieżki."
+
+msgid "Confirm"
+msgstr "Potwierdź"
+
+msgid "Confirm removal"
+msgstr "Potwierdź usunięcie"
+
+msgid "Conflicts: opkg refuses to install if present. Replaces: packages replaced (e.g. an old name of the plugin)."
+msgstr "Conflicts: opkg odmawia instalacji, jeśli są obecne. Replaces: zastępowane pakiety (np. dawna nazwa wtyczki)."
+
+msgid "Copy the .ipk files to /tmp or to a USB stick / HDD."
+msgstr "Skopiuj pliki .ipk do /tmp lub na pendrive / HDD."
+
+msgid "Create a package from a folder on the box"
+msgstr "Utwórz pakiet z folderu tunera"
+
+msgid "DEBUG"
+msgstr "DEBUG"
+
+msgid "DEPENDENCIES"
+msgstr "ZALEŻNOŚCI"
+
+msgid "DETAILS"
+msgstr "SZCZEGÓŁY"
+
+msgid "Debug log"
+msgstr "Dziennik debugowania"
+
+msgid "Default maintainer"
+msgstr "Domyślny opiekun"
+
+msgid "Delete .ipk/.tar.gz files and the work folder from /tmp"
+msgstr "Usuń z /tmp pliki .ipk/.tar.gz i folder roboczy"
+
+msgid ""
+"Delete from /tmp:\n"
+"- %d packages/archives (.ipk .tar.gz .tgz)\n"
+"- the work folder %s ?"
+msgstr ""
+"Usunąć z /tmp:\n"
+"- pakiety/archiwa: %d (.ipk .tar.gz .tgz)\n"
+"- folder roboczy %s ?"
+
+msgid "Delete the line"
+msgstr "Usuń linię"
+
+msgid "Dependencies"
+msgstr "Zależności"
+
+msgid "Depends not found in the feeds of this box: %s"
+msgstr "Depends nie znalezione w feedach tego tunera: %s"
+
+msgid "Destination on STB"
+msgstr "Cel na tunerze"
+
+msgid "Destination on STB: normally / (root). The plugin path inside the ipk is rebuilt from the chosen folder: see the green line."
+msgstr "Cel na tunerze: zwykle / (root). Ścieżka wtyczki w ipk jest odtwarzana z wybranego folderu: zobacz zieloną linię."
+
+msgid "Disable"
+msgstr "Wyłącz"
+
+msgid "Done"
+msgstr "Gotowe"
+
+msgid "Done."
+msgstr "Gotowe."
+
+msgid "EXIT"
+msgstr "EXIT"
+
+msgid "EXIT: confirm"
+msgstr "EXIT: potwierdź"
+
+msgid "Edit"
+msgstr "Edytuj"
+
+msgid "Edit Depends"
+msgstr "Edytuj Depends"
+
+msgid "Edit entry"
+msgstr "Edytuj wpis"
+
+msgid "Edit the entry"
+msgstr "Edytuj wpis"
+
+msgid "Edit the highlighted row (folders, lists, choices or the virtual keyboard)"
+msgstr "Edytuj zaznaczony wiersz (foldery, listy, wybory lub klawiatura wirtualna)"
+
+msgid "Edit the line with the virtual keyboard"
+msgstr "Edytuj linię klawiaturą wirtualną"
+
+msgid "Empty"
+msgstr "Puste"
+
+msgid "Empty %s ?"
+msgstr "Opróżnić %s ?"
+
+msgid "Enable"
+msgstr "Włącz"
+
+msgid ""
+"Error:\n"
+"%s"
+msgstr ""
+"Błąd:\n"
+"%s"
+
+msgid "Error: %s"
+msgstr "Błąd: %s"
+
+msgid "Exclude .pyc / __pycache__"
+msgstr "Pomiń .pyc / __pycache__"
+
+msgid "Excluded"
+msgstr "Pominięte"
+
+msgid "Exit"
+msgstr "Wyjście"
+
+msgid "Extract control, scripts and files to edit them"
+msgstr "Rozpakuj control, skrypty i pliki, aby je edytować"
+
+msgid "FILES"
+msgstr "PLIKI"
+
+msgid "Files"
+msgstr "Pliki"
+
+msgid "Folder"
+msgstr "Folder"
+
+msgid "Folder on the box (plugin folder or GitHub repository)"
+msgstr "Folder na tunerze (folder wtyczki lub repozytorium GitHub)"
+
+msgid "Folder to package"
+msgstr "Folder do spakowania"
+
+msgid "Folder where .ipk files are unpacked (Unpack). OK empties it."
+msgstr "Folder, do którego rozpakowywane są .ipk (Rozpakuj). OK go opróżnia."
+
+msgid "Folder where built and repacked .ipk files are saved."
+msgstr "Folder, w którym zapisywane są zbudowane i przepakowane .ipk."
+
+msgid "Folder where the .ipk files are saved, default maintainer for new packages, .pyc exclusion, debug log for error reports."
+msgstr "Folder zapisu plików .ipk, domyślny opiekun nowych pakietów, pomijanie .pyc, dziennik debugowania do zgłaszania błędów."
+
+msgid "Folder with the .ipk files"
+msgstr "Folder z plikami .ipk"
+
+msgid "Folders, default maintainer, debug log"
+msgstr "Foldery, domyślny opiekun, dziennik debugowania"
+
+msgid "Forced install"
+msgstr "Instalacja wymuszona"
+
+msgid "Forced install (reinstall, overwrite, downgrade)"
+msgstr "Instalacja wymuszona (reinstalacja, nadpisanie, starsza wersja)"
+
+msgid "Forced removal"
+msgstr "Wymuszone usunięcie"
+
+msgid "Forced removal, even if other packages depend on it"
+msgstr "Wymuszone usunięcie, nawet jeśli inne pakiety od niego zależą"
+
+msgid "Free /tmp"
+msgstr "Wolne /tmp"
+
+msgid "From /tmp, USB or HDD - several files at once"
+msgstr "Z /tmp, USB lub HDD - kilka plików naraz"
+
+msgid "GENERAL"
+msgstr "OGÓLNE"
+
+msgid "GREEN"
+msgstr "ZIELONY"
+
+msgid "GREEN / OK: load the package in Build."
+msgstr "ZIELONY / OK: wczytaj pakiet do Budowania."
+
+msgid ""
+"GREEN builds the ipk now in %s.\n"
+"BLUE opens it in Build to change version, fields or scripts first."
+msgstr ""
+"ZIELONY buduje teraz ipk w %s.\n"
+"NIEBIESKI otwiera go w Budowaniu, aby najpierw zmienić wersję, pola lub skrypty."
+
+msgid "GREEN removes with opkg: you can choose to delete the plugin folder left behind too. BLUE forces the removal even if other packages depend on it."
+msgstr "ZIELONY usuwa przez opkg: można też skasować pozostały folder wtyczki. NIEBIESKI wymusza usunięcie, nawet jeśli inne pakiety od niego zależą."
+
+msgid "GREEN: new line below"
+msgstr "ZIELONY: nowa linia poniżej"
+
+msgid "GREEN: select the highlighted folder (or the current one)"
+msgstr "ZIELONY: wybierz zaznaczony folder (lub bieżący)"
+
+msgid "Help"
+msgstr "Pomoc"
+
+msgid "Image"
+msgstr "Obraz"
+
+msgid "Install"
+msgstr "Zainstaluj"
+
+msgid "Install / Unpack"
+msgstr "Instalacja / Rozpakowanie"
+
+msgid "Install IPK"
+msgstr "Zainstaluj IPK"
+
+msgid "Install path on box"
+msgstr "Ścieżka instalacji na tunerze"
+
+msgid "Install the marked packages, or the highlighted one"
+msgstr "Zainstaluj zaznaczone pakiety lub podświetlony"
+
+msgid "Installed package"
+msgstr "Zainstalowany pakiet"
+
+msgid "Installing"
+msgstr "Instalowanie"
+
+msgid "LAST BUILT PACKAGES"
+msgstr "OSTATNIO ZBUDOWANE PAKIETY"
+
+msgid "LEFT / RIGHT"
+msgstr "LEWO / PRAWO"
+
+msgid "LEFT/RIGHT choose the script, OK: enable/disable, view/edit, back to default. preinst/postinst: before/after install, prerm/postrm: before/after removal. ON* = custom text."
+msgstr "LEWO/PRAWO wybierają skrypt, OK: włącz/wyłącz, podgląd/edycja, przywróć domyślny. preinst/postinst: przed/po instalacji, prerm/postrm: przed/po usunięciu. ON* = własny tekst."
+
+msgid "Leaves .pyc, .pyo and __pycache__ out of the packages: the box rebuilds them."
+msgstr "Pomija .pyc, .pyo i __pycache__ w pakietach: tuner tworzy je sam."
+
+msgid "License (GPL, MIT... or type your own) and project page (e.g. GitHub)."
+msgstr "Licencja (GPL, MIT... lub wpisz własną) i strona projektu (np. GitHub)."
+
+msgid "Line %d"
+msgstr "Linia %d"
+
+msgid "Lists the .ipk packages and .tar.gz archives found in /tmp and on the drives. Mark with OK, GREEN installs, YELLOW forces the install."
+msgstr "Pokazuje pakiety .ipk i archiwa .tar.gz znalezione w /tmp i na dyskach. Zaznacz OK, ZIELONY instaluje, ŻÓŁTY wymusza instalację."
+
+msgid "Load a .sh file from the box..."
+msgstr "Wczytaj plik .sh z tunera..."
+
+msgid "Load a .sh file, clear all"
+msgstr "Wczytaj plik .sh, wyczyść wszystko"
+
+msgid "Load profile"
+msgstr "Wczytaj profil"
+
+msgid "Load script %s"
+msgstr "Wczytaj skrypt %s"
+
+msgid "Local feed"
+msgstr "Lokalny feed"
+
+msgid "MENU = profiles"
+msgstr "MENU = profile"
+
+msgid "Mark / unmark the package (several at once)"
+msgstr "Zaznacz / odznacz pakiet (kilka naraz)"
+
+msgid "More..."
+msgstr "Więcej..."
+
+msgid "Move between the rows"
+msgstr "Poruszanie między wierszami"
+
+msgid "NOT in the feeds"
+msgstr "BRAK w feedach"
+
+msgid "New entry"
+msgstr "Nowy wpis"
+
+msgid "New line"
+msgstr "Nowa linia"
+
+msgid "New line below"
+msgstr "Nowa linia poniżej"
+
+msgid "No"
+msgstr "Nie"
+
+msgid "No packages found"
+msgstr "Nie znaleziono pakietów"
+
+msgid "No saved profiles."
+msgstr "Brak zapisanych profili."
+
+msgid "No templates found in %s"
+msgstr "Brak szablonów w %s"
+
+msgid "OE: the OE version (e.g. 2.0). Source: the package name without the version, filled in automatically."
+msgstr "OE: wersja OE (np. 2.0). Source: nazwa pakietu bez wersji, wypełniana automatycznie."
+
+msgid "OFF"
+msgstr "OFF"
+
+msgid "OK = edit"
+msgstr "OK = edytuj"
+
+msgid "OK = mark"
+msgstr "OK = zaznacz"
+
+msgid ""
+"OK: edit the highlighted entry.\n"
+"GREEN: type a name.\n"
+"YELLOW: choose among the installed packages.\n"
+"RED: remove the entry.\n"
+"BLUE or EXIT: confirm.\n"
+"\n"
+"Optional version, e.g.\n"
+"enigma2 (>= 2.0)"
+msgstr ""
+"OK: edytuj zaznaczony wpis.\n"
+"ZIELONY: wpisz nazwę.\n"
+"ŻÓŁTY: wybierz z zainstalowanych pakietów.\n"
+"CZERWONY: usuń wpis.\n"
+"NIEBIESKI lub EXIT: potwierdź.\n"
+"\n"
+"Wersja opcjonalna, np.\n"
+"enigma2 (>= 2.0)"
+
+msgid "OK: edit the line"
+msgstr "OK: edytuj linię"
+
+msgid "OK: open folder"
+msgstr "OK: otwórz folder"
+
+msgid "OK: open folders and choose the file"
+msgstr "OK: otwieraj foldery i wybierz plik"
+
+msgid "ON"
+msgstr "ON"
+
+msgid "Only .ipk files can be unpacked."
+msgstr "Rozpakować można tylko pliki .ipk."
+
+msgid "Open"
+msgstr "Otwórz"
+
+msgid "Open in Build"
+msgstr "Otwórz w Budowaniu"
+
+msgid "Open it in Build to change it before building"
+msgstr "Otwórz w Budowaniu, aby zmienić przed zbudowaniem"
+
+msgid "Open the folder (or choose the file)"
+msgstr "Otwórz folder (lub wybierz plik)"
+
+msgid "Open the highlighted function"
+msgstr "Otwórz zaznaczoną funkcję"
+
+msgid "Other (type it)..."
+msgstr "Inne (wpisz)..."
+
+msgid "Output .ipk"
+msgstr "Wyjście .ipk"
+
+msgid "Output folder"
+msgstr "Folder wyjściowy"
+
+msgid "PACKAGE"
+msgstr "PAKIET"
+
+msgid ""
+"Package built:\n"
+"%s\n"
+"\n"
+"Size: %s"
+msgstr ""
+"Pakiet zbudowany:\n"
+"%s\n"
+"\n"
+"Rozmiar: %s"
+
+msgid "Package name: %s"
+msgstr "Nazwa pakietu: %s"
+
+msgid "Package name: only lowercase, digits and . + -  e.g. enigma2-plugin-extensions-myplugin"
+msgstr "Nazwa pakietu: tylko małe litery, cyfry i . + -  np. enigma2-plugin-extensions-mojawtyczka"
+
+msgid ""
+"Package rebuilt:\n"
+"%s\n"
+"\n"
+"Size: %s"
+msgstr ""
+"Pakiet odbudowany:\n"
+"%s\n"
+"\n"
+"Rozmiar: %s"
+
+msgid "Package version. OK proposes the last built one +1. No spaces or '_'."
+msgstr "Wersja pakietu. OK proponuje ostatnią zbudowaną +1. Bez spacji i '_'."
+
+msgid ""
+"Packages and Packages.gz written\n"
+"%d packages in %s"
+msgstr ""
+"Zapisano Packages i Packages.gz\n"
+"pakietów: %d w %s"
+
+msgid "Packages installed by opkg before yours. A version is allowed: enigma2 (>= 2.0)"
+msgstr "Pakiety instalowane przez opkg przed twoim. Można podać wersję: enigma2 (>= 2.0)"
+
+msgid "Page up / down"
+msgstr "Strona w górę / w dół"
+
+msgid "Parent folder"
+msgstr "Folder nadrzędny"
+
+msgid "Plugin type: %s"
+msgstr "Typ wtyczki: %s"
+
+msgid "Plugins only"
+msgstr "Tylko wtyczki"
+
+msgid "Profile saved: %s"
+msgstr "Profil zapisany: %s"
+
+msgid "Propose %s"
+msgstr "Zaproponuj %s"
+
+msgid "RED"
+msgstr "CZERWONY"
+
+msgid "RED / EXIT"
+msgstr "CZERWONY / EXIT"
+
+msgid "RELATIONS"
+msgstr "RELACJE"
+
+msgid "Rebuild the .ipk of the highlighted package now"
+msgstr "Odbuduj teraz .ipk zaznaczonego pakietu"
+
+msgid "Rebuild the ipk of a plugin already on the box (backup)"
+msgstr "Odbuduj ipk wtyczki już zainstalowanej na tunerze (kopia zapasowa)"
+
+msgid "Rebuilds the package of an installed plugin from the opkg data: files, control and scripts. Useful as a backup before updating."
+msgstr "Odbudowuje pakiet zainstalowanej wtyczki z danych opkg: pliki, control i skrypty. Przydatne jako kopia zapasowa przed aktualizacją."
+
+msgid "Recommends: installed when available. Provides: virtual names given by the package."
+msgstr "Recommends: instalowane, jeśli dostępne. Provides: wirtualne nazwy dostarczane przez pakiet."
+
+msgid "Remove"
+msgstr "Usuń"
+
+msgid "Remove %s"
+msgstr "Usuń %s"
+
+msgid "Remove and also delete %s"
+msgstr "Usuń i skasuj również %s"
+
+msgid "Remove package"
+msgstr "Usuń pakiet"
+
+msgid "Remove the entry"
+msgstr "Usuń wpis"
+
+msgid "Remove the package (you can also delete the plugin folder left)"
+msgstr "Usuń pakiet (można też skasować pozostały folder wtyczki)"
+
+msgid "Removing"
+msgstr "Usuwanie"
+
+msgid "Repack"
+msgstr "Przepakuj"
+
+msgid "Repack an installed package"
+msgstr "Przepakuj zainstalowany pakiet"
+
+msgid ""
+"Repository updated:\n"
+"%s\n"
+"%s"
+msgstr ""
+"Repozytorium zaktualizowane:\n"
+"%s\n"
+"%s"
+
+msgid "Restart the Enigma2 GUI now?"
+msgstr "Uruchomić ponownie interfejs Enigma2 teraz?"
+
+msgid "SCRIPTS"
+msgstr "SKRYPTY"
+
+msgid "SELECTED PACKAGE"
+msgstr "WYBRANY PAKIET"
+
+msgid "SOURCE"
+msgstr "ŹRÓDŁO"
+
+msgid "Save / load a profile, clear all fields"
+msgstr "Zapisz / wczytaj profil, wyczyść wszystkie pola"
+
+msgid "Save profile"
+msgstr "Zapisz profil"
+
+msgid "Script included / not included / included with your own text"
+msgstr "Skrypt dołączony / niedołączony / dołączony z własnym tekstem"
+
+msgid "Script: %s"
+msgstr "Skrypt: %s"
+
+msgid "Scripts"
+msgstr "Skrypty"
+
+msgid "Scripts: enable/disable, edit, templates"
+msgstr "Skrypty: włącz/wyłącz, edytuj, szablony"
+
+msgid "Section: category in the feed (extra, softcams, picons...). Priority: usually optional."
+msgstr "Section: kategoria w feedzie (extra, softcams, picons...). Priority: zwykle optional."
+
+msgid "Select"
+msgstr "Wybierz"
+
+msgid "Select the highlighted folder, or the current one"
+msgstr "Wybierz zaznaczony folder lub bieżący"
+
+msgid "Settings"
+msgstr "Ustawienia"
+
+msgid "Short description, shown by the plugin managers."
+msgstr "Krótki opis, wyświetlany przez menedżery wtyczek."
+
+msgid "Show all"
+msgstr "Pokaż wszystko"
+
+msgid "Show all packages / plugins only"
+msgstr "Pokaż wszystkie pakiety / tylko wtyczki"
+
+msgid "Shows the debug log. GREEN clears it."
+msgstr "Pokazuje dziennik debugowania. ZIELONY go czyści."
+
+msgid "Stay here"
+msgstr "Zostań tutaj"
+
+msgid "Switch Yes / No"
+msgstr "Przełącz Tak / Nie"
+
+msgid "THIS BOX"
+msgstr "TEN TUNER"
+
+msgid "Templates"
+msgstr "Szablony"
+
+msgid "Templates (scripts/ folder of the plugin and /etc/enigma2/ipkmaker/scripts)"
+msgstr "Szablony (folder scripts/ wtyczki i /etc/enigma2/ipkmaker/scripts)"
+
+msgid "Templates for %s"
+msgstr "Szablony dla %s"
+
+msgid "The log is empty. Enable it in Settings."
+msgstr "Dziennik jest pusty. Włącz go w Ustawieniach."
+
+msgid "This help"
+msgstr "Ta pomoc"
+
+msgid "Type a new entry"
+msgstr "Wpisz nowy wpis"
+
+msgid "Type it..."
+msgstr "Wpisz..."
+
+msgid "UP / DOWN"
+msgstr "GÓRA / DÓŁ"
+
+msgid ""
+"Unexpected error:\n"
+"%s\n"
+"\n"
+"Enable the debug log in Settings and send %s to report it."
+msgstr ""
+"Nieoczekiwany błąd:\n"
+"%s\n"
+"\n"
+"Włącz dziennik debugowania w Ustawieniach i wyślij %s, aby go zgłosić."
+
+msgid "Uninstall with opkg and clean leftovers"
+msgstr "Odinstaluj przez opkg i usuń pozostałości"
+
+msgid "Uninstalls a package with opkg. On request it also deletes the plugin folder left behind (e.g. .pyc files or settings)."
+msgstr "Odinstalowuje pakiet przez opkg. Na żądanie kasuje też pozostały folder wtyczki (np. pliki .pyc lub ustawienia)."
+
+msgid "Unpack"
+msgstr "Rozpakuj"
+
+msgid "Unpack IPK"
+msgstr "Rozpakuj IPK"
+
+msgid "Unpack the .ipk into the work folder, then open it in Build"
+msgstr "Rozpakuj .ipk do folderu roboczego, potem otwórz go w Budowaniu"
+
+msgid ""
+"Unpacked into:\n"
+"%s"
+msgstr ""
+"Rozpakowano do:\n"
+"%s"
+
+msgid "Unpacks an .ipk into a work folder with CONTROL/ and the files. From there you can open it in Build, change it and rebuild the package."
+msgstr "Rozpakowuje .ipk do folderu roboczego z CONTROL/ i plikami. Stamtąd można go otworzyć w Budowaniu, zmienić i zbudować pakiet ponownie."
+
+msgid "Unreadable package: %s"
+msgstr "Nieczytelny pakiet: %s"
+
+msgid "Update CONTROL/ and .bb in the repository"
+msgstr "Aktualizuj CONTROL/ i .bb w repozytorium"
+
+msgid "Use a PC or the console to see its content."
+msgstr "Użyj komputera lub konsoli, aby zobaczyć zawartość."
+
+msgid "Version"
+msgstr "Wersja"
+
+msgid "View / edit"
+msgstr "Podgląd / edycja"
+
+msgid "View debug log"
+msgstr "Pokaż dziennik debugowania"
+
+msgid "WORK"
+msgstr "PRACA"
+
+msgid "Warnings:"
+msgstr "Ostrzeżenia:"
+
+msgid "What do you want to package?"
+msgstr "Co chcesz spakować?"
+
+msgid "What to package. OK: a folder on the box (your plugin folder or your GitHub repository with usr/...), an existing .ipk to edit, or an installed package."
+msgstr "Co spakować. OK: folder tunera (folder wtyczki lub repozytorium GitHub z usr/...), istniejący .ipk do edycji lub zainstalowany pakiet."
+
+msgid "When the source is a repository (usr/... with or without CONTROL/), after each build CONTROL/control, the enabled scripts and the .bb recipe are written there (an existing .bb only gets the new version). A backup of the old CONTROL/ goes to the work folder."
+msgstr "Gdy źródłem jest repozytorium (usr/... z CONTROL/ lub bez), po każdym budowaniu zapisywane są tam CONTROL/control, włączone skrypty i receptura .bb (istniejący .bb dostaje tylko nową wersję). Kopia starego CONTROL/ trafia do folderu roboczego."
+
+msgid "Which field?"
+msgstr "Które pole?"
+
+msgid "Work folder"
+msgstr "Folder roboczy"
+
+msgid "Write Packages and Packages.gz for a folder"
+msgstr "Zapisz Packages i Packages.gz dla folderu"
+
+msgid "Writes actions and errors to %s. Turn it on and send that file to report a problem."
+msgstr "Zapisuje działania i błędy w %s. Włącz go i wyślij ten plik, aby zgłosić problem."
+
+msgid "Writes the Packages / Packages.gz index of a folder of .ipk files, to use it as a personal opkg feed (e.g. on GitHub)."
+msgstr "Zapisuje indeks Packages / Packages.gz folderu z plikami .ipk, do użycia jako własny feed opkg (np. na GitHub)."
+
+msgid "YELLOW"
+msgstr "ŻÓŁTY"
+
+msgid "Yes"
+msgstr "Tak"
+
+msgid "archive, extracted in /"
+msgstr "archiwum, rozpakowywane do /"
+
+msgid "build, install and unpack packages"
+msgstr "budowanie, instalacja i rozpakowywanie pakietów"
+
+msgid "empty"
+msgstr "puste"
+
+msgid "empty: GREEN to add"
+msgstr "puste: ZIELONY, aby dodać"
+
+msgid "empty: the script will not be included. YELLOW: templates, GREEN: new line"
+msgstr "puste: skrypt nie zostanie dołączony. ŻÓŁTY: szablony, ZIELONY: nowa linia"
+
+msgid "from the feed"
+msgstr "z feedu"
+
+msgid "installed"
+msgstr "zainstalowany"
+
+msgid "installed: %s -> update"
+msgstr "zainstalowany: %s -> aktualizacja"
+
+msgid "last built: %s"
+msgstr "ostatnio zbudowany: %s"
+
+msgid "long scripts: write them on a PC and load them as .sh"
+msgstr "długie skrypty: napisz je na komputerze i wczytaj jako .sh"
+
+msgid "no dependencies"
+msgstr "brak zależności"
+
+msgid "none"
+msgstr "brak"
+
+msgid "not installed"
+msgstr "niezainstalowany"
+
+msgid "off"
+msgstr "wył."
+
+msgid "on, custom"
+msgstr "wł., własny"
+
+msgid "on, default"
+msgstr "wł., domyślny"
+
+msgid "opkg info"
+msgstr "opkg info"
+
+msgid "press OK to choose"
+msgstr "naciśnij OK, aby wybrać"
+
+msgid "repository tree"
+msgstr "drzewo repozytorium"
+
+msgid "root"
+msgstr "root"
+
+msgid "same version already installed"
+msgstr "ta sama wersja już zainstalowana"
+
+msgid "scripts CRLF -> LF, owner root"
+msgstr "skrypty CRLF -> LF, właściciel root"
+
+msgid "scripts LF, owner root: ok"
+msgstr "skrypty LF, właściciel root: ok"
+
+msgid "this box"
+msgstr "ten tuner"
+
+msgid "to install (run opkg update)"
+msgstr "do instalacji (uruchom opkg update)"
+
+msgid "unknown"
+msgstr "nieznany"
+
+msgid "version %s"
+msgstr "wersja %s"

@@ -1,0 +1,950 @@
+# IPKMaker translations
+msgid ""
+msgstr ""
+"Project-Id-Version: IPKMaker\n"
+"POT-Creation-Date: 2026-12-21 19:03+0000\n"
+"PO-Revision-Date: 2026-12-21 20:00+0000\n"
+"Last-Translator: Lululla\n"
+"Language-Team: Lululla\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%d .pyc / __pycache__"
+msgstr "%d .pyc / __pycache__"
+
+msgid "%d entries"
+msgstr "%d مورد"
+
+msgid "%d files"
+msgstr "%d فایل"
+
+msgid "%d installed packages"
+msgstr "%d بسته نصب‌شده"
+
+msgid "%d lines"
+msgstr "%d خط"
+
+msgid "%d marked"
+msgstr "%d انتخاب‌شده"
+
+msgid "%d plugin packages"
+msgstr "%d بسته افزونه"
+
+msgid ""
+"%s is already installed on the box.\n"
+"Scripts taken from %s: %s"
+msgstr ""
+"%s از قبل روی دستگاه نصب است.\n"
+"اسکریپت‌ها از %s گرفته شد: %s"
+
+msgid "'all' for Python-only plugins. For compiled binaries: the box architecture. LEFT/RIGHT change it, OK shows the full list or lets you type one."
+msgstr "'all' برای افزونه‌های فقط پایتون. برای برنامه‌های کامپایل‌شده: معماری دستگاه. چپ/راست آن را تغییر می‌دهد، OK فهرست کامل را نشان می‌دهد یا امکان تایپ می‌دهد."
+
+msgid "(OK = empty)"
+msgstr "(OK = خالی کردن)"
+
+msgid "* = required"
+msgstr "* = الزامی"
+
+msgid "+ From installed"
+msgstr "+ از نصب‌شده‌ها"
+
+msgid "+ Line"
+msgstr "+ خط"
+
+msgid "+ Type"
+msgstr "+ تایپ"
+
+msgid "- Line"
+msgstr "- خط"
+
+msgid "- Remove"
+msgstr "- حذف"
+
+msgid "... %d more"
+msgstr "... %d مورد دیگر"
+
+msgid "/  (root, recommended)"
+msgstr "/  (ریشه، توصیه‌شده)"
+
+msgid "Add an installed package"
+msgstr "افزودن یک بسته نصب‌شده"
+
+msgid "An existing .ipk (unpacked to edit it)"
+msgstr "یک فایل .ipk موجود (برای ویرایش باز می‌شود)"
+
+msgid "An installed package"
+msgstr "یک بسته نصب‌شده"
+
+msgid "Architecture"
+msgstr "معماری"
+
+msgid "Architecture: change it. Scripts: choose the script"
+msgstr "معماری: تغییر آن. اسکریپت‌ها: انتخاب اسکریپت"
+
+msgid "Archive: extracted in the root / of the box."
+msgstr "آرشیو: در ریشه / دستگاه استخراج می‌شود."
+
+msgid "Author proposed for new packages, e.g. Name <mail@domain.com>"
+msgstr "نویسنده پیشنهادی برای بسته‌های جدید، مثلاً Name <mail@domain.com>"
+
+msgid "Author, e.g. Name <mail@domain.com>. The default is set in Settings."
+msgstr "نویسنده، مثلاً Name <mail@domain.com>. مقدار پیش‌فرض در تنظیمات تعیین می‌شود."
+
+msgid "BLUE"
+msgstr "آبی"
+
+msgid "BLUE / EXIT"
+msgstr "آبی / EXIT"
+
+msgid "BLUE Unpack: extracts into %s with CONTROL/ and the files. Then you can open it in Build, change it and rebuild the ipk."
+msgstr "آبی باز کردن: در %s همراه با CONTROL/ و فایل‌ها استخراج می‌کند. سپس می‌توانید آن را در ساخت باز کنید، تغییر دهید و ipk را دوباره بسازید."
+
+msgid "Back"
+msgstr "بازگشت"
+
+msgid "Back (the fields are kept for next time)"
+msgstr "بازگشت (فیلدها برای دفعه بعد نگه داشته می‌شوند)"
+
+msgid "Back to the default script"
+msgstr "بازگشت به اسکریپت پیش‌فرض"
+
+msgid "Bookmarks"
+msgstr "نشانک‌ها"
+
+msgid "Bookmarks: /tmp, hdd, usb, Extensions, /etc/enigma2..."
+msgstr "نشانک‌ها: /tmp, hdd, usb, Extensions, /etc/enigma2..."
+
+msgid "Browse"
+msgstr "مرور"
+
+msgid "Browse the box folders..."
+msgstr "مرور پوشه‌های دستگاه..."
+
+msgid "Build"
+msgstr "ساخت"
+
+msgid "Build IPK"
+msgstr "ساخت IPK"
+
+msgid ""
+"Build failed:\n"
+"%s"
+msgstr ""
+"ساخت ناموفق بود:\n"
+"%s"
+
+msgid "Build the .ipk in the output folder"
+msgstr "ساخت فایل .ipk در پوشه خروجی"
+
+msgid "Build, install and unpack .ipk packages"
+msgstr "ساخت، نصب و باز کردن بسته‌های .ipk"
+
+msgid "CONTENT"
+msgstr "محتوا"
+
+msgid "CONTROL / .bb not updated: %s"
+msgstr "CONTROL / .bb به‌روز نشد: %s"
+
+msgid "CONTROL PREVIEW"
+msgstr "پیش‌نمایش CONTROL"
+
+msgid "CONTROL found"
+msgstr "CONTROL پیدا شد"
+
+msgid "Cancel"
+msgstr "لغو"
+
+msgid ""
+"Cannot open the ipk:\n"
+"%s"
+msgstr ""
+"باز کردن ipk ممکن نیست:\n"
+"%s"
+
+msgid "Change the highlighted setting"
+msgstr "تغییر تنظیم انتخاب‌شده"
+
+msgid "Checks"
+msgstr "بررسی‌ها"
+
+msgid "Choose"
+msgstr "انتخاب"
+
+msgid "Choose a folder (e.g. your plugin in Extensions or your GitHub repository), fill in the control fields, add dependencies and scripts: GREEN builds the package."
+msgstr "یک پوشه انتخاب کنید (مثلاً افزونه خود در Extensions یا مخزن GitHub خود)، فیلدهای control را پر کنید، وابستگی‌ها و اسکریپت‌ها را اضافه کنید: سبز بسته را می‌سازد."
+
+msgid "Choose a package"
+msgstr "انتخاب یک بسته"
+
+msgid "Choose the .ipk file"
+msgstr "انتخاب فایل .ipk"
+
+msgid "Choose the installed package"
+msgstr "انتخاب بسته نصب‌شده"
+
+msgid "Clean /tmp"
+msgstr "پاک‌سازی /tmp"
+
+msgid "Cleaning done."
+msgstr "پاک‌سازی انجام شد."
+
+msgid "Clear"
+msgstr "پاک کردن"
+
+msgid "Clear all"
+msgstr "پاک کردن همه"
+
+msgid "Clear all fields"
+msgstr "پاک کردن همه فیلدها"
+
+msgid "Clear all fields?"
+msgstr "همه فیلدها پاک شوند؟"
+
+msgid "Close IPK Maker"
+msgstr "بستن IPK Maker"
+
+msgid "Configuration files not overwritten on update. Full paths."
+msgstr "فایل‌های پیکربندی که هنگام به‌روزرسانی بازنویسی نمی‌شوند. مسیرهای کامل."
+
+msgid "Confirm"
+msgstr "تأیید"
+
+msgid "Confirm removal"
+msgstr "تأیید حذف"
+
+msgid "Conflicts: opkg refuses to install if present. Replaces: packages replaced (e.g. an old name of the plugin)."
+msgstr "Conflicts: در صورت وجود، opkg نصب را رد می‌کند. Replaces: بسته‌های جایگزین‌شده (مثلاً نام قدیمی افزونه)."
+
+msgid "Copy the .ipk files to /tmp or to a USB stick / HDD."
+msgstr "فایل‌های .ipk را در /tmp یا روی حافظه USB / HDD کپی کنید."
+
+msgid "Create a package from a folder on the box"
+msgstr "ساخت بسته از یک پوشه دستگاه"
+
+msgid "DEBUG"
+msgstr "اشکال‌زدایی"
+
+msgid "DEPENDENCIES"
+msgstr "وابستگی‌ها"
+
+msgid "DETAILS"
+msgstr "جزئیات"
+
+msgid "Debug log"
+msgstr "گزارش اشکال‌زدایی"
+
+msgid "Default maintainer"
+msgstr "نگه‌دارنده پیش‌فرض"
+
+msgid "Delete .ipk/.tar.gz files and the work folder from /tmp"
+msgstr "حذف فایل‌های .ipk/.tar.gz و پوشه کار از /tmp"
+
+msgid ""
+"Delete from /tmp:\n"
+"- %d packages/archives (.ipk .tar.gz .tgz)\n"
+"- the work folder %s ?"
+msgstr ""
+"حذف از /tmp:\n"
+"- %d بسته/آرشیو (.ipk .tar.gz .tgz)\n"
+"- پوشه کار %s ؟"
+
+msgid "Delete the line"
+msgstr "حذف خط"
+
+msgid "Dependencies"
+msgstr "وابستگی‌ها"
+
+msgid "Depends not found in the feeds of this box: %s"
+msgstr "Depends در فیدهای این دستگاه یافت نشد: %s"
+
+msgid "Destination on STB"
+msgstr "مقصد روی دستگاه"
+
+msgid "Destination on STB: normally / (root). The plugin path inside the ipk is rebuilt from the chosen folder: see the green line."
+msgstr "مقصد روی دستگاه: معمولاً / (ریشه). مسیر افزونه درون ipk از پوشه انتخاب‌شده بازسازی می‌شود: خط سبز را ببینید."
+
+msgid "Disable"
+msgstr "غیرفعال کردن"
+
+msgid "Done"
+msgstr "انجام شد"
+
+msgid "Done."
+msgstr "انجام شد."
+
+msgid "EXIT"
+msgstr "EXIT"
+
+msgid "EXIT: confirm"
+msgstr "EXIT: تأیید"
+
+msgid "Edit"
+msgstr "ویرایش"
+
+msgid "Edit Depends"
+msgstr "ویرایش Depends"
+
+msgid "Edit entry"
+msgstr "ویرایش مورد"
+
+msgid "Edit the entry"
+msgstr "ویرایش مورد"
+
+msgid "Edit the highlighted row (folders, lists, choices or the virtual keyboard)"
+msgstr "ویرایش ردیف انتخاب‌شده (پوشه‌ها، فهرست‌ها، گزینه‌ها یا صفحه‌کلید مجازی)"
+
+msgid "Edit the line with the virtual keyboard"
+msgstr "ویرایش خط با صفحه‌کلید مجازی"
+
+msgid "Empty"
+msgstr "خالی"
+
+msgid "Empty %s ?"
+msgstr "%s خالی شود؟"
+
+msgid "Enable"
+msgstr "فعال کردن"
+
+msgid ""
+"Error:\n"
+"%s"
+msgstr ""
+"خطا:\n"
+"%s"
+
+msgid "Error: %s"
+msgstr "خطا: %s"
+
+msgid "Exclude .pyc / __pycache__"
+msgstr "حذف .pyc / __pycache__"
+
+msgid "Excluded"
+msgstr "حذف‌شده"
+
+msgid "Exit"
+msgstr "خروج"
+
+msgid "Extract control, scripts and files to edit them"
+msgstr "استخراج control، اسکریپت‌ها و فایل‌ها برای ویرایش"
+
+msgid "FILES"
+msgstr "فایل‌ها"
+
+msgid "Files"
+msgstr "فایل‌ها"
+
+msgid "Folder"
+msgstr "پوشه"
+
+msgid "Folder on the box (plugin folder or GitHub repository)"
+msgstr "پوشه روی دستگاه (پوشه افزونه یا مخزن GitHub)"
+
+msgid "Folder to package"
+msgstr "پوشه برای بسته‌بندی"
+
+msgid "Folder where .ipk files are unpacked (Unpack). OK empties it."
+msgstr "پوشه‌ای که فایل‌های .ipk در آن باز می‌شوند (باز کردن). OK آن را خالی می‌کند."
+
+msgid "Folder where built and repacked .ipk files are saved."
+msgstr "پوشه‌ای که فایل‌های .ipk ساخته‌شده و بازبسته‌بندی‌شده در آن ذخیره می‌شوند."
+
+msgid "Folder where the .ipk files are saved, default maintainer for new packages, .pyc exclusion, debug log for error reports."
+msgstr "پوشه ذخیره فایل‌های .ipk، نگه‌دارنده پیش‌فرض برای بسته‌های جدید، حذف .pyc، گزارش اشکال‌زدایی برای گزارش خطاها."
+
+msgid "Folder with the .ipk files"
+msgstr "پوشه حاوی فایل‌های .ipk"
+
+msgid "Folders, default maintainer, debug log"
+msgstr "پوشه‌ها، نگه‌دارنده پیش‌فرض، گزارش اشکال‌زدایی"
+
+msgid "Forced install"
+msgstr "نصب اجباری"
+
+msgid "Forced install (reinstall, overwrite, downgrade)"
+msgstr "نصب اجباری (نصب مجدد، بازنویسی، نسخه قدیمی‌تر)"
+
+msgid "Forced removal"
+msgstr "حذف اجباری"
+
+msgid "Forced removal, even if other packages depend on it"
+msgstr "حذف اجباری، حتی اگر بسته‌های دیگر به آن وابسته باشند"
+
+msgid "Free /tmp"
+msgstr "فضای آزاد /tmp"
+
+msgid "From /tmp, USB or HDD - several files at once"
+msgstr "از /tmp، USB یا HDD - چند فایل با هم"
+
+msgid "GENERAL"
+msgstr "عمومی"
+
+msgid "GREEN"
+msgstr "سبز"
+
+msgid "GREEN / OK: load the package in Build."
+msgstr "سبز / OK: بارگذاری بسته در ساخت."
+
+msgid ""
+"GREEN builds the ipk now in %s.\n"
+"BLUE opens it in Build to change version, fields or scripts first."
+msgstr ""
+"سبز اکنون ipk را در %s می‌سازد.\n"
+"آبی آن را در ساخت باز می‌کند تا ابتدا نسخه، فیلدها یا اسکریپت‌ها را تغییر دهید."
+
+msgid "GREEN removes with opkg: you can choose to delete the plugin folder left behind too. BLUE forces the removal even if other packages depend on it."
+msgstr "سبز با opkg حذف می‌کند: می‌توانید پوشه باقی‌مانده افزونه را هم پاک کنید. آبی حذف را اجباری می‌کند حتی اگر بسته‌های دیگر به آن وابسته باشند."
+
+msgid "GREEN: new line below"
+msgstr "سبز: خط جدید در زیر"
+
+msgid "GREEN: select the highlighted folder (or the current one)"
+msgstr "سبز: انتخاب پوشه برجسته‌شده (یا پوشه فعلی)"
+
+msgid "Help"
+msgstr "راهنما"
+
+msgid "Image"
+msgstr "ایمیج"
+
+msgid "Install"
+msgstr "نصب"
+
+msgid "Install / Unpack"
+msgstr "نصب / باز کردن"
+
+msgid "Install IPK"
+msgstr "نصب IPK"
+
+msgid "Install path on box"
+msgstr "مسیر نصب روی دستگاه"
+
+msgid "Install the marked packages, or the highlighted one"
+msgstr "نصب بسته‌های انتخاب‌شده یا بسته برجسته‌شده"
+
+msgid "Installed package"
+msgstr "بسته نصب‌شده"
+
+msgid "Installing"
+msgstr "در حال نصب"
+
+msgid "LAST BUILT PACKAGES"
+msgstr "آخرین بسته‌های ساخته‌شده"
+
+msgid "LEFT / RIGHT"
+msgstr "چپ / راست"
+
+msgid "LEFT/RIGHT choose the script, OK: enable/disable, view/edit, back to default. preinst/postinst: before/after install, prerm/postrm: before/after removal. ON* = custom text."
+msgstr "چپ/راست اسکریپت را انتخاب می‌کند، OK: فعال/غیرفعال، مشاهده/ویرایش، بازگشت به پیش‌فرض. preinst/postinst: قبل/بعد از نصب، prerm/postrm: قبل/بعد از حذف. ON* = متن سفارشی."
+
+msgid "Leaves .pyc, .pyo and __pycache__ out of the packages: the box rebuilds them."
+msgstr "فایل‌های .pyc، .pyo و __pycache__ را در بسته‌ها قرار نمی‌دهد: دستگاه آنها را دوباره می‌سازد."
+
+msgid "License (GPL, MIT... or type your own) and project page (e.g. GitHub)."
+msgstr "مجوز (GPL، MIT... یا مجوز خود را تایپ کنید) و صفحه پروژه (مثلاً GitHub)."
+
+msgid "Line %d"
+msgstr "خط %d"
+
+msgid "Lists the .ipk packages and .tar.gz archives found in /tmp and on the drives. Mark with OK, GREEN installs, YELLOW forces the install."
+msgstr "بسته‌های .ipk و آرشیوهای .tar.gz موجود در /tmp و دیسک‌ها را فهرست می‌کند. با OK انتخاب کنید، سبز نصب می‌کند، زرد نصب را اجباری می‌کند."
+
+msgid "Load a .sh file from the box..."
+msgstr "بارگذاری یک فایل .sh از دستگاه..."
+
+msgid "Load a .sh file, clear all"
+msgstr "بارگذاری یک فایل .sh، پاک کردن همه"
+
+msgid "Load profile"
+msgstr "بارگذاری نمایه"
+
+msgid "Load script %s"
+msgstr "بارگذاری اسکریپت %s"
+
+msgid "Local feed"
+msgstr "فید محلی"
+
+msgid "MENU = profiles"
+msgstr "MENU = نمایه‌ها"
+
+msgid "Mark / unmark the package (several at once)"
+msgstr "انتخاب / لغو انتخاب بسته (چند بسته با هم)"
+
+msgid "More..."
+msgstr "بیشتر..."
+
+msgid "Move between the rows"
+msgstr "جابه‌جایی بین ردیف‌ها"
+
+msgid "NOT in the feeds"
+msgstr "در فیدها نیست"
+
+msgid "New entry"
+msgstr "مورد جدید"
+
+msgid "New line"
+msgstr "خط جدید"
+
+msgid "New line below"
+msgstr "خط جدید در زیر"
+
+msgid "No"
+msgstr "خیر"
+
+msgid "No packages found"
+msgstr "بسته‌ای یافت نشد"
+
+msgid "No saved profiles."
+msgstr "نمایه ذخیره‌شده‌ای وجود ندارد."
+
+msgid "No templates found in %s"
+msgstr "الگویی در %s یافت نشد"
+
+msgid "OE: the OE version (e.g. 2.0). Source: the package name without the version, filled in automatically."
+msgstr "OE: نسخه OE (مثلاً 2.0). Source: نام بسته بدون نسخه، به‌طور خودکار پر می‌شود."
+
+msgid "OFF"
+msgstr "OFF"
+
+msgid "OK = edit"
+msgstr "OK = ویرایش"
+
+msgid "OK = mark"
+msgstr "OK = انتخاب"
+
+msgid ""
+"OK: edit the highlighted entry.\n"
+"GREEN: type a name.\n"
+"YELLOW: choose among the installed packages.\n"
+"RED: remove the entry.\n"
+"BLUE or EXIT: confirm.\n"
+"\n"
+"Optional version, e.g.\n"
+"enigma2 (>= 2.0)"
+msgstr ""
+"OK: ویرایش مورد انتخاب‌شده.\n"
+"سبز: تایپ یک نام.\n"
+"زرد: انتخاب از بسته‌های نصب‌شده.\n"
+"قرمز: حذف مورد.\n"
+"آبی یا EXIT: تأیید.\n"
+"\n"
+"نسخه اختیاری، مثلاً\n"
+"enigma2 (>= 2.0)"
+
+msgid "OK: edit the line"
+msgstr "OK: ویرایش خط"
+
+msgid "OK: open folder"
+msgstr "OK: باز کردن پوشه"
+
+msgid "OK: open folders and choose the file"
+msgstr "OK: پوشه‌ها را باز کنید و فایل را انتخاب کنید"
+
+msgid "ON"
+msgstr "ON"
+
+msgid "Only .ipk files can be unpacked."
+msgstr "فقط فایل‌های .ipk قابل باز کردن هستند."
+
+msgid "Open"
+msgstr "باز کردن"
+
+msgid "Open in Build"
+msgstr "باز کردن در ساخت"
+
+msgid "Open it in Build to change it before building"
+msgstr "باز کردن در ساخت برای تغییر پیش از ساخت"
+
+msgid "Open the folder (or choose the file)"
+msgstr "باز کردن پوشه (یا انتخاب فایل)"
+
+msgid "Open the highlighted function"
+msgstr "باز کردن عملکرد انتخاب‌شده"
+
+msgid "Other (type it)..."
+msgstr "دیگر (تایپ کنید)..."
+
+msgid "Output .ipk"
+msgstr "خروجی .ipk"
+
+msgid "Output folder"
+msgstr "پوشه خروجی"
+
+msgid "PACKAGE"
+msgstr "بسته"
+
+msgid ""
+"Package built:\n"
+"%s\n"
+"\n"
+"Size: %s"
+msgstr ""
+"بسته ساخته شد:\n"
+"%s\n"
+"\n"
+"اندازه: %s"
+
+msgid "Package name: %s"
+msgstr "نام بسته: %s"
+
+msgid "Package name: only lowercase, digits and . + -  e.g. enigma2-plugin-extensions-myplugin"
+msgstr "نام بسته: فقط حروف کوچک، ارقام و . + -  مثلاً enigma2-plugin-extensions-myplugin"
+
+msgid ""
+"Package rebuilt:\n"
+"%s\n"
+"\n"
+"Size: %s"
+msgstr ""
+"بسته دوباره ساخته شد:\n"
+"%s\n"
+"\n"
+"اندازه: %s"
+
+msgid "Package version. OK proposes the last built one +1. No spaces or '_'."
+msgstr "نسخه بسته. OK آخرین نسخه ساخته‌شده +1 را پیشنهاد می‌کند. بدون فاصله یا '_'."
+
+msgid ""
+"Packages and Packages.gz written\n"
+"%d packages in %s"
+msgstr ""
+"Packages و Packages.gz نوشته شد\n"
+"%d بسته در %s"
+
+msgid "Packages installed by opkg before yours. A version is allowed: enigma2 (>= 2.0)"
+msgstr "بسته‌هایی که opkg پیش از بسته شما نصب می‌کند. تعیین نسخه مجاز است: enigma2 (>= 2.0)"
+
+msgid "Page up / down"
+msgstr "صفحه بالا / پایین"
+
+msgid "Parent folder"
+msgstr "پوشه والد"
+
+msgid "Plugin type: %s"
+msgstr "نوع افزونه: %s"
+
+msgid "Plugins only"
+msgstr "فقط افزونه‌ها"
+
+msgid "Profile saved: %s"
+msgstr "نمایه ذخیره شد: %s"
+
+msgid "Propose %s"
+msgstr "پیشنهاد %s"
+
+msgid "RED"
+msgstr "قرمز"
+
+msgid "RED / EXIT"
+msgstr "قرمز / EXIT"
+
+msgid "RELATIONS"
+msgstr "روابط"
+
+msgid "Rebuild the .ipk of the highlighted package now"
+msgstr "ساخت دوباره فایل .ipk بسته انتخاب‌شده هم‌اکنون"
+
+msgid "Rebuild the ipk of a plugin already on the box (backup)"
+msgstr "ساخت دوباره ipk افزونه‌ای که روی دستگاه نصب است (پشتیبان)"
+
+msgid "Rebuilds the package of an installed plugin from the opkg data: files, control and scripts. Useful as a backup before updating."
+msgstr "بسته یک افزونه نصب‌شده را از داده‌های opkg دوباره می‌سازد: فایل‌ها، control و اسکریپت‌ها. به‌عنوان پشتیبان پیش از به‌روزرسانی مفید است."
+
+msgid "Recommends: installed when available. Provides: virtual names given by the package."
+msgstr "Recommends: در صورت وجود نصب می‌شوند. Provides: نام‌های مجازی که بسته ارائه می‌دهد."
+
+msgid "Remove"
+msgstr "حذف"
+
+msgid "Remove %s"
+msgstr "حذف %s"
+
+msgid "Remove and also delete %s"
+msgstr "حذف و پاک کردن %s نیز"
+
+msgid "Remove package"
+msgstr "حذف بسته"
+
+msgid "Remove the entry"
+msgstr "حذف مورد"
+
+msgid "Remove the package (you can also delete the plugin folder left)"
+msgstr "حذف بسته (می‌توانید پوشه باقی‌مانده افزونه را هم پاک کنید)"
+
+msgid "Removing"
+msgstr "در حال حذف"
+
+msgid "Repack"
+msgstr "بازبسته‌بندی"
+
+msgid "Repack an installed package"
+msgstr "بازبسته‌بندی یک بسته نصب‌شده"
+
+msgid ""
+"Repository updated:\n"
+"%s\n"
+"%s"
+msgstr ""
+"مخزن به‌روز شد:\n"
+"%s\n"
+"%s"
+
+msgid "Restart the Enigma2 GUI now?"
+msgstr "اکنون رابط Enigma2 دوباره راه‌اندازی شود؟"
+
+msgid "SCRIPTS"
+msgstr "اسکریپت‌ها"
+
+msgid "SELECTED PACKAGE"
+msgstr "بسته انتخاب‌شده"
+
+msgid "SOURCE"
+msgstr "منبع"
+
+msgid "Save / load a profile, clear all fields"
+msgstr "ذخیره / بارگذاری نمایه، پاک کردن همه فیلدها"
+
+msgid "Save profile"
+msgstr "ذخیره نمایه"
+
+msgid "Script included / not included / included with your own text"
+msgstr "اسکریپت گنجانده شده / گنجانده نشده / با متن شما گنجانده شده"
+
+msgid "Script: %s"
+msgstr "اسکریپت: %s"
+
+msgid "Scripts"
+msgstr "اسکریپت‌ها"
+
+msgid "Scripts: enable/disable, edit, templates"
+msgstr "اسکریپت‌ها: فعال/غیرفعال، ویرایش، الگوها"
+
+msgid "Section: category in the feed (extra, softcams, picons...). Priority: usually optional."
+msgstr "Section: دسته در فید (extra, softcams, picons...). Priority: معمولاً optional."
+
+msgid "Select"
+msgstr "انتخاب"
+
+msgid "Select the highlighted folder, or the current one"
+msgstr "انتخاب پوشه برجسته‌شده یا پوشه فعلی"
+
+msgid "Settings"
+msgstr "تنظیمات"
+
+msgid "Short description, shown by the plugin managers."
+msgstr "توضیح کوتاه که مدیران افزونه نشان می‌دهند."
+
+msgid "Show all"
+msgstr "نمایش همه"
+
+msgid "Show all packages / plugins only"
+msgstr "نمایش همه بسته‌ها / فقط افزونه‌ها"
+
+msgid "Shows the debug log. GREEN clears it."
+msgstr "گزارش اشکال‌زدایی را نشان می‌دهد. سبز آن را پاک می‌کند."
+
+msgid "Stay here"
+msgstr "ماندن در اینجا"
+
+msgid "Switch Yes / No"
+msgstr "تغییر بله / خیر"
+
+msgid "THIS BOX"
+msgstr "این دستگاه"
+
+msgid "Templates"
+msgstr "الگوها"
+
+msgid "Templates (scripts/ folder of the plugin and /etc/enigma2/ipkmaker/scripts)"
+msgstr "الگوها (پوشه scripts/ افزونه و /etc/enigma2/ipkmaker/scripts)"
+
+msgid "Templates for %s"
+msgstr "الگوها برای %s"
+
+msgid "The log is empty. Enable it in Settings."
+msgstr "گزارش خالی است. آن را در تنظیمات فعال کنید."
+
+msgid "This help"
+msgstr "این راهنما"
+
+msgid "Type a new entry"
+msgstr "تایپ یک مورد جدید"
+
+msgid "Type it..."
+msgstr "تایپ کنید..."
+
+msgid "UP / DOWN"
+msgstr "بالا / پایین"
+
+msgid ""
+"Unexpected error:\n"
+"%s\n"
+"\n"
+"Enable the debug log in Settings and send %s to report it."
+msgstr ""
+"خطای غیرمنتظره:\n"
+"%s\n"
+"\n"
+"گزارش اشکال‌زدایی را در تنظیمات فعال کنید و %s را برای گزارش آن بفرستید."
+
+msgid "Uninstall with opkg and clean leftovers"
+msgstr "حذف نصب با opkg و پاک‌سازی باقی‌مانده‌ها"
+
+msgid "Uninstalls a package with opkg. On request it also deletes the plugin folder left behind (e.g. .pyc files or settings)."
+msgstr "یک بسته را با opkg حذف می‌کند. در صورت درخواست، پوشه باقی‌مانده افزونه را هم پاک می‌کند (مثلاً فایل‌های .pyc یا تنظیمات)."
+
+msgid "Unpack"
+msgstr "باز کردن"
+
+msgid "Unpack IPK"
+msgstr "باز کردن IPK"
+
+msgid "Unpack the .ipk into the work folder, then open it in Build"
+msgstr "باز کردن .ipk در پوشه کار و سپس باز کردن آن در ساخت"
+
+msgid ""
+"Unpacked into:\n"
+"%s"
+msgstr ""
+"باز شد در:\n"
+"%s"
+
+msgid "Unpacks an .ipk into a work folder with CONTROL/ and the files. From there you can open it in Build, change it and rebuild the package."
+msgstr "یک .ipk را در پوشه کار همراه با CONTROL/ و فایل‌ها باز می‌کند. از آنجا می‌توانید آن را در ساخت باز کنید، تغییر دهید و بسته را دوباره بسازید."
+
+msgid "Unreadable package: %s"
+msgstr "بسته خوانا نیست: %s"
+
+msgid "Update CONTROL/ and .bb in the repository"
+msgstr "به‌روزرسانی CONTROL/ و .bb در مخزن"
+
+msgid "Use a PC or the console to see its content."
+msgstr "برای دیدن محتوا از رایانه یا کنسول استفاده کنید."
+
+msgid "Version"
+msgstr "نسخه"
+
+msgid "View / edit"
+msgstr "مشاهده / ویرایش"
+
+msgid "View debug log"
+msgstr "مشاهده گزارش اشکال‌زدایی"
+
+msgid "WORK"
+msgstr "کار"
+
+msgid "Warnings:"
+msgstr "هشدارها:"
+
+msgid "What do you want to package?"
+msgstr "چه چیزی را می‌خواهید بسته‌بندی کنید؟"
+
+msgid "What to package. OK: a folder on the box (your plugin folder or your GitHub repository with usr/...), an existing .ipk to edit, or an installed package."
+msgstr "چه چیزی بسته‌بندی شود. OK: یک پوشه روی دستگاه (پوشه افزونه شما یا مخزن GitHub شما با usr/...)، یک .ipk موجود برای ویرایش یا یک بسته نصب‌شده."
+
+msgid "When the source is a repository (usr/... with or without CONTROL/), after each build CONTROL/control, the enabled scripts and the .bb recipe are written there (an existing .bb only gets the new version). A backup of the old CONTROL/ goes to the work folder."
+msgstr "وقتی منبع یک مخزن است (usr/... با CONTROL/ یا بدون آن)، پس از هر ساخت CONTROL/control، اسکریپت‌های فعال و دستور .bb در آن نوشته می‌شوند (یک .bb موجود فقط نسخه جدید را می‌گیرد). یک نسخه پشتیبان از CONTROL/ قدیمی به پوشه کار می‌رود."
+
+msgid "Which field?"
+msgstr "کدام فیلد؟"
+
+msgid "Work folder"
+msgstr "پوشه کار"
+
+msgid "Write Packages and Packages.gz for a folder"
+msgstr "نوشتن Packages و Packages.gz برای یک پوشه"
+
+msgid "Writes actions and errors to %s. Turn it on and send that file to report a problem."
+msgstr "اقدامات و خطاها را در %s می‌نویسد. آن را روشن کنید و برای گزارش مشکل این فایل را بفرستید."
+
+msgid "Writes the Packages / Packages.gz index of a folder of .ipk files, to use it as a personal opkg feed (e.g. on GitHub)."
+msgstr "فهرست Packages / Packages.gz یک پوشه از فایل‌های .ipk را می‌نویسد تا به‌عنوان فید شخصی opkg استفاده شود (مثلاً در GitHub)."
+
+msgid "YELLOW"
+msgstr "زرد"
+
+msgid "Yes"
+msgstr "بله"
+
+msgid "archive, extracted in /"
+msgstr "آرشیو، در / استخراج می‌شود"
+
+msgid "build, install and unpack packages"
+msgstr "ساخت، نصب و باز کردن بسته‌ها"
+
+msgid "empty"
+msgstr "خالی"
+
+msgid "empty: GREEN to add"
+msgstr "خالی: سبز برای افزودن"
+
+msgid "empty: the script will not be included. YELLOW: templates, GREEN: new line"
+msgstr "خالی: اسکریپت گنجانده نمی‌شود. زرد: الگوها، سبز: خط جدید"
+
+msgid "from the feed"
+msgstr "از فید"
+
+msgid "installed"
+msgstr "نصب‌شده"
+
+msgid "installed: %s -> update"
+msgstr "نصب‌شده: %s -> به‌روزرسانی"
+
+msgid "last built: %s"
+msgstr "آخرین ساخت: %s"
+
+msgid "long scripts: write them on a PC and load them as .sh"
+msgstr "اسکریپت‌های طولانی: آنها را روی رایانه بنویسید و به‌صورت .sh بارگذاری کنید"
+
+msgid "no dependencies"
+msgstr "بدون وابستگی"
+
+msgid "none"
+msgstr "هیچ"
+
+msgid "not installed"
+msgstr "نصب‌نشده"
+
+msgid "off"
+msgstr "خاموش"
+
+msgid "on, custom"
+msgstr "روشن، سفارشی"
+
+msgid "on, default"
+msgstr "روشن، پیش‌فرض"
+
+msgid "opkg info"
+msgstr "اطلاعات opkg"
+
+msgid "press OK to choose"
+msgstr "برای انتخاب OK را بزنید"
+
+msgid "repository tree"
+msgstr "درخت مخزن"
+
+msgid "root"
+msgstr "ریشه"
+
+msgid "same version already installed"
+msgstr "همین نسخه از قبل نصب است"
+
+msgid "scripts CRLF -> LF, owner root"
+msgstr "اسکریپت‌ها CRLF -> LF، مالک root"
+
+msgid "scripts LF, owner root: ok"
+msgstr "اسکریپت‌ها LF، مالک root: درست"
+
+msgid "this box"
+msgstr "این دستگاه"
+
+msgid "to install (run opkg update)"
+msgstr "برای نصب (opkg update را اجرا کنید)"
+
+msgid "unknown"
+msgstr "ناشناخته"
+
+msgid "version %s"
+msgstr "نسخه %s"

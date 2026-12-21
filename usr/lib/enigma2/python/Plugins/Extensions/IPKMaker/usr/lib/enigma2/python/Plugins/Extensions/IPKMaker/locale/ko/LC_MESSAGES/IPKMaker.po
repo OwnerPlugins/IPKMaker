@@ -1,0 +1,950 @@
+# IPKMaker translations
+msgid ""
+msgstr ""
+"Project-Id-Version: IPKMaker\n"
+"POT-Creation-Date: 2026-12-21 19:03+0000\n"
+"PO-Revision-Date: 2026-12-21 20:00+0000\n"
+"Last-Translator: Lululla\n"
+"Language-Team: Lululla\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%d .pyc / __pycache__"
+msgstr "%d .pyc / __pycache__"
+
+msgid "%d entries"
+msgstr "%d개 항목"
+
+msgid "%d files"
+msgstr "%d개 파일"
+
+msgid "%d installed packages"
+msgstr "설치된 패키지 %d개"
+
+msgid "%d lines"
+msgstr "%d줄"
+
+msgid "%d marked"
+msgstr "%d개 선택됨"
+
+msgid "%d plugin packages"
+msgstr "플러그인 패키지 %d개"
+
+msgid ""
+"%s is already installed on the box.\n"
+"Scripts taken from %s: %s"
+msgstr ""
+"%s은(는) 이미 수신기에 설치되어 있습니다.\n"
+"스크립트 출처 %s: %s"
+
+msgid "'all' for Python-only plugins. For compiled binaries: the box architecture. LEFT/RIGHT change it, OK shows the full list or lets you type one."
+msgstr "'all'은 Python 전용 플러그인용입니다. 컴파일된 프로그램은 수신기의 아키텍처를 사용합니다. 왼쪽/오른쪽으로 변경, OK로 전체 목록을 보거나 직접 입력합니다."
+
+msgid "(OK = empty)"
+msgstr "(OK = 비우기)"
+
+msgid "* = required"
+msgstr "* = 필수"
+
+msgid "+ From installed"
+msgstr "+ 설치된 항목에서"
+
+msgid "+ Line"
+msgstr "+ 줄"
+
+msgid "+ Type"
+msgstr "+ 입력"
+
+msgid "- Line"
+msgstr "- 줄"
+
+msgid "- Remove"
+msgstr "- 제거"
+
+msgid "... %d more"
+msgstr "... 외 %d개"
+
+msgid "/  (root, recommended)"
+msgstr "/  (루트, 권장)"
+
+msgid "Add an installed package"
+msgstr "설치된 패키지 추가"
+
+msgid "An existing .ipk (unpacked to edit it)"
+msgstr "기존 .ipk (압축을 풀어 편집)"
+
+msgid "An installed package"
+msgstr "설치된 패키지"
+
+msgid "Architecture"
+msgstr "아키텍처"
+
+msgid "Architecture: change it. Scripts: choose the script"
+msgstr "아키텍처: 변경. 스크립트: 스크립트 선택"
+
+msgid "Archive: extracted in the root / of the box."
+msgstr "아카이브: 수신기의 루트 / 에 풀립니다."
+
+msgid "Author proposed for new packages, e.g. Name <mail@domain.com>"
+msgstr "새 패키지의 기본 작성자, 예: Name <mail@domain.com>"
+
+msgid "Author, e.g. Name <mail@domain.com>. The default is set in Settings."
+msgstr "작성자, 예: Name <mail@domain.com>. 기본값은 설정에서 지정합니다."
+
+msgid "BLUE"
+msgstr "파랑"
+
+msgid "BLUE / EXIT"
+msgstr "파랑 / EXIT"
+
+msgid "BLUE Unpack: extracts into %s with CONTROL/ and the files. Then you can open it in Build, change it and rebuild the ipk."
+msgstr "파랑 풀기: CONTROL/ 및 파일과 함께 %s 에 풉니다. 그다음 만들기에서 열어 수정하고 ipk를 다시 만들 수 있습니다."
+
+msgid "Back"
+msgstr "뒤로"
+
+msgid "Back (the fields are kept for next time)"
+msgstr "뒤로 (입력한 내용은 다음에도 유지됩니다)"
+
+msgid "Back to the default script"
+msgstr "기본 스크립트로 되돌리기"
+
+msgid "Bookmarks"
+msgstr "즐겨찾기"
+
+msgid "Bookmarks: /tmp, hdd, usb, Extensions, /etc/enigma2..."
+msgstr "즐겨찾기: /tmp, hdd, usb, Extensions, /etc/enigma2..."
+
+msgid "Browse"
+msgstr "찾아보기"
+
+msgid "Browse the box folders..."
+msgstr "수신기 폴더 찾아보기..."
+
+msgid "Build"
+msgstr "만들기"
+
+msgid "Build IPK"
+msgstr "IPK 만들기"
+
+msgid ""
+"Build failed:\n"
+"%s"
+msgstr ""
+"만들기 실패:\n"
+"%s"
+
+msgid "Build the .ipk in the output folder"
+msgstr "출력 폴더에 .ipk 만들기"
+
+msgid "Build, install and unpack .ipk packages"
+msgstr ".ipk 패키지 만들기, 설치, 풀기"
+
+msgid "CONTENT"
+msgstr "내용"
+
+msgid "CONTROL / .bb not updated: %s"
+msgstr "CONTROL / .bb 가 업데이트되지 않음: %s"
+
+msgid "CONTROL PREVIEW"
+msgstr "CONTROL 미리보기"
+
+msgid "CONTROL found"
+msgstr "CONTROL 있음"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid ""
+"Cannot open the ipk:\n"
+"%s"
+msgstr ""
+"ipk를 열 수 없습니다:\n"
+"%s"
+
+msgid "Change the highlighted setting"
+msgstr "선택한 설정 변경"
+
+msgid "Checks"
+msgstr "검사"
+
+msgid "Choose"
+msgstr "선택"
+
+msgid "Choose a folder (e.g. your plugin in Extensions or your GitHub repository), fill in the control fields, add dependencies and scripts: GREEN builds the package."
+msgstr "폴더를 선택하고 (예: Extensions 안의 플러그인 또는 GitHub 저장소) control 항목을 채운 뒤 의존성과 스크립트를 추가하세요: 초록이 패키지를 만듭니다."
+
+msgid "Choose a package"
+msgstr "패키지 선택"
+
+msgid "Choose the .ipk file"
+msgstr ".ipk 파일 선택"
+
+msgid "Choose the installed package"
+msgstr "설치된 패키지 선택"
+
+msgid "Clean /tmp"
+msgstr "/tmp 정리"
+
+msgid "Cleaning done."
+msgstr "정리 완료."
+
+msgid "Clear"
+msgstr "지우기"
+
+msgid "Clear all"
+msgstr "모두 지우기"
+
+msgid "Clear all fields"
+msgstr "모든 항목 지우기"
+
+msgid "Clear all fields?"
+msgstr "모든 항목을 지울까요?"
+
+msgid "Close IPK Maker"
+msgstr "IPK Maker 닫기"
+
+msgid "Configuration files not overwritten on update. Full paths."
+msgstr "업데이트할 때 덮어쓰지 않는 설정 파일. 전체 경로."
+
+msgid "Confirm"
+msgstr "확인"
+
+msgid "Confirm removal"
+msgstr "제거 확인"
+
+msgid "Conflicts: opkg refuses to install if present. Replaces: packages replaced (e.g. an old name of the plugin)."
+msgstr "Conflicts: 있으면 opkg가 설치를 거부합니다. Replaces: 대체되는 패키지 (예: 플러그인의 예전 이름)."
+
+msgid "Copy the .ipk files to /tmp or to a USB stick / HDD."
+msgstr ".ipk 파일을 /tmp 또는 USB 메모리 / HDD에 복사하세요."
+
+msgid "Create a package from a folder on the box"
+msgstr "수신기의 폴더로 패키지 만들기"
+
+msgid "DEBUG"
+msgstr "디버그"
+
+msgid "DEPENDENCIES"
+msgstr "의존성"
+
+msgid "DETAILS"
+msgstr "상세 정보"
+
+msgid "Debug log"
+msgstr "디버그 로그"
+
+msgid "Default maintainer"
+msgstr "기본 관리자"
+
+msgid "Delete .ipk/.tar.gz files and the work folder from /tmp"
+msgstr "/tmp의 .ipk/.tar.gz 파일과 작업 폴더 삭제"
+
+msgid ""
+"Delete from /tmp:\n"
+"- %d packages/archives (.ipk .tar.gz .tgz)\n"
+"- the work folder %s ?"
+msgstr ""
+"/tmp에서 삭제:\n"
+"- 패키지/아카이브 %d개 (.ipk .tar.gz .tgz)\n"
+"- 작업 폴더 %s ?"
+
+msgid "Delete the line"
+msgstr "줄 삭제"
+
+msgid "Dependencies"
+msgstr "의존성"
+
+msgid "Depends not found in the feeds of this box: %s"
+msgstr "이 수신기의 피드에서 찾을 수 없는 Depends: %s"
+
+msgid "Destination on STB"
+msgstr "수신기의 대상 위치"
+
+msgid "Destination on STB: normally / (root). The plugin path inside the ipk is rebuilt from the chosen folder: see the green line."
+msgstr "수신기의 대상 위치: 보통 / (루트). ipk 안의 플러그인 경로는 선택한 폴더로부터 다시 구성됩니다: 초록 줄을 보세요."
+
+msgid "Disable"
+msgstr "사용 안 함"
+
+msgid "Done"
+msgstr "완료"
+
+msgid "Done."
+msgstr "완료."
+
+msgid "EXIT"
+msgstr "EXIT"
+
+msgid "EXIT: confirm"
+msgstr "EXIT: 확인"
+
+msgid "Edit"
+msgstr "편집"
+
+msgid "Edit Depends"
+msgstr "Depends 편집"
+
+msgid "Edit entry"
+msgstr "항목 편집"
+
+msgid "Edit the entry"
+msgstr "항목 편집"
+
+msgid "Edit the highlighted row (folders, lists, choices or the virtual keyboard)"
+msgstr "선택한 줄 편집 (폴더, 목록, 선택지 또는 가상 키보드)"
+
+msgid "Edit the line with the virtual keyboard"
+msgstr "가상 키보드로 줄 편집"
+
+msgid "Empty"
+msgstr "비어 있음"
+
+msgid "Empty %s ?"
+msgstr "%s 을(를) 비울까요?"
+
+msgid "Enable"
+msgstr "사용"
+
+msgid ""
+"Error:\n"
+"%s"
+msgstr ""
+"오류:\n"
+"%s"
+
+msgid "Error: %s"
+msgstr "오류: %s"
+
+msgid "Exclude .pyc / __pycache__"
+msgstr ".pyc / __pycache__ 제외"
+
+msgid "Excluded"
+msgstr "제외됨"
+
+msgid "Exit"
+msgstr "종료"
+
+msgid "Extract control, scripts and files to edit them"
+msgstr "편집할 수 있도록 control, 스크립트, 파일 풀기"
+
+msgid "FILES"
+msgstr "파일"
+
+msgid "Files"
+msgstr "파일"
+
+msgid "Folder"
+msgstr "폴더"
+
+msgid "Folder on the box (plugin folder or GitHub repository)"
+msgstr "수신기의 폴더 (플러그인 폴더 또는 GitHub 저장소)"
+
+msgid "Folder to package"
+msgstr "패키지로 만들 폴더"
+
+msgid "Folder where .ipk files are unpacked (Unpack). OK empties it."
+msgstr ".ipk 파일을 푸는 폴더 (풀기). OK로 비웁니다."
+
+msgid "Folder where built and repacked .ipk files are saved."
+msgstr "만든 .ipk와 다시 패키징한 .ipk를 저장하는 폴더."
+
+msgid "Folder where the .ipk files are saved, default maintainer for new packages, .pyc exclusion, debug log for error reports."
+msgstr ".ipk 저장 폴더, 새 패키지의 기본 관리자, .pyc 제외, 오류 보고용 디버그 로그."
+
+msgid "Folder with the .ipk files"
+msgstr ".ipk 파일이 있는 폴더"
+
+msgid "Folders, default maintainer, debug log"
+msgstr "폴더, 기본 관리자, 디버그 로그"
+
+msgid "Forced install"
+msgstr "강제 설치"
+
+msgid "Forced install (reinstall, overwrite, downgrade)"
+msgstr "강제 설치 (재설치, 덮어쓰기, 다운그레이드)"
+
+msgid "Forced removal"
+msgstr "강제 제거"
+
+msgid "Forced removal, even if other packages depend on it"
+msgstr "다른 패키지가 의존해도 강제 제거"
+
+msgid "Free /tmp"
+msgstr "/tmp 여유 공간"
+
+msgid "From /tmp, USB or HDD - several files at once"
+msgstr "/tmp, USB 또는 HDD에서 - 여러 파일 동시에"
+
+msgid "GENERAL"
+msgstr "일반"
+
+msgid "GREEN"
+msgstr "초록"
+
+msgid "GREEN / OK: load the package in Build."
+msgstr "초록 / OK: 패키지를 만들기로 불러오기."
+
+msgid ""
+"GREEN builds the ipk now in %s.\n"
+"BLUE opens it in Build to change version, fields or scripts first."
+msgstr ""
+"초록은 지금 %s 에 ipk를 만듭니다.\n"
+"파랑은 만들기에서 열어 먼저 버전, 항목 또는 스크립트를 바꿉니다."
+
+msgid "GREEN removes with opkg: you can choose to delete the plugin folder left behind too. BLUE forces the removal even if other packages depend on it."
+msgstr "초록은 opkg로 제거합니다: 남은 플러그인 폴더도 삭제할 수 있습니다. 파랑은 다른 패키지가 의존해도 강제로 제거합니다."
+
+msgid "GREEN: new line below"
+msgstr "초록: 아래에 새 줄"
+
+msgid "GREEN: select the highlighted folder (or the current one)"
+msgstr "초록: 선택한 폴더 (또는 현재 폴더) 선택"
+
+msgid "Help"
+msgstr "도움말"
+
+msgid "Image"
+msgstr "이미지"
+
+msgid "Install"
+msgstr "설치"
+
+msgid "Install / Unpack"
+msgstr "설치 / 풀기"
+
+msgid "Install IPK"
+msgstr "IPK 설치"
+
+msgid "Install path on box"
+msgstr "수신기의 설치 경로"
+
+msgid "Install the marked packages, or the highlighted one"
+msgstr "표시한 패키지 또는 선택한 패키지 설치"
+
+msgid "Installed package"
+msgstr "설치된 패키지"
+
+msgid "Installing"
+msgstr "설치 중"
+
+msgid "LAST BUILT PACKAGES"
+msgstr "최근에 만든 패키지"
+
+msgid "LEFT / RIGHT"
+msgstr "왼쪽 / 오른쪽"
+
+msgid "LEFT/RIGHT choose the script, OK: enable/disable, view/edit, back to default. preinst/postinst: before/after install, prerm/postrm: before/after removal. ON* = custom text."
+msgstr "왼쪽/오른쪽으로 스크립트 선택, OK: 사용/사용 안 함, 보기/편집, 기본값으로 되돌리기. preinst/postinst: 설치 전/후, prerm/postrm: 제거 전/후. ON* = 직접 작성한 내용."
+
+msgid "Leaves .pyc, .pyo and __pycache__ out of the packages: the box rebuilds them."
+msgstr ".pyc, .pyo, __pycache__ 를 패키지에서 제외합니다: 수신기가 다시 만듭니다."
+
+msgid "License (GPL, MIT... or type your own) and project page (e.g. GitHub)."
+msgstr "라이선스 (GPL, MIT... 또는 직접 입력) 및 프로젝트 페이지 (예: GitHub)."
+
+msgid "Line %d"
+msgstr "%d번째 줄"
+
+msgid "Lists the .ipk packages and .tar.gz archives found in /tmp and on the drives. Mark with OK, GREEN installs, YELLOW forces the install."
+msgstr "/tmp와 드라이브에 있는 .ipk 패키지와 .tar.gz 아카이브를 보여줍니다. OK로 표시, 초록으로 설치, 노랑으로 강제 설치."
+
+msgid "Load a .sh file from the box..."
+msgstr "수신기에서 .sh 파일 불러오기..."
+
+msgid "Load a .sh file, clear all"
+msgstr ".sh 파일 불러오기, 모두 지우기"
+
+msgid "Load profile"
+msgstr "프로필 불러오기"
+
+msgid "Load script %s"
+msgstr "스크립트 %s 불러오기"
+
+msgid "Local feed"
+msgstr "로컬 피드"
+
+msgid "MENU = profiles"
+msgstr "MENU = 프로필"
+
+msgid "Mark / unmark the package (several at once)"
+msgstr "패키지 표시 / 표시 해제 (여러 개 가능)"
+
+msgid "More..."
+msgstr "더 보기..."
+
+msgid "Move between the rows"
+msgstr "줄 사이 이동"
+
+msgid "NOT in the feeds"
+msgstr "피드에 없음"
+
+msgid "New entry"
+msgstr "새 항목"
+
+msgid "New line"
+msgstr "새 줄"
+
+msgid "New line below"
+msgstr "아래에 새 줄"
+
+msgid "No"
+msgstr "아니요"
+
+msgid "No packages found"
+msgstr "패키지를 찾을 수 없습니다"
+
+msgid "No saved profiles."
+msgstr "저장된 프로필이 없습니다."
+
+msgid "No templates found in %s"
+msgstr "%s 에서 템플릿을 찾을 수 없습니다"
+
+msgid "OE: the OE version (e.g. 2.0). Source: the package name without the version, filled in automatically."
+msgstr "OE: OE 버전 (예: 2.0). Source: 버전을 뺀 패키지 이름, 자동으로 채워집니다."
+
+msgid "OFF"
+msgstr "OFF"
+
+msgid "OK = edit"
+msgstr "OK = 편집"
+
+msgid "OK = mark"
+msgstr "OK = 표시"
+
+msgid ""
+"OK: edit the highlighted entry.\n"
+"GREEN: type a name.\n"
+"YELLOW: choose among the installed packages.\n"
+"RED: remove the entry.\n"
+"BLUE or EXIT: confirm.\n"
+"\n"
+"Optional version, e.g.\n"
+"enigma2 (>= 2.0)"
+msgstr ""
+"OK: 선택한 항목 편집.\n"
+"초록: 이름 입력.\n"
+"노랑: 설치된 패키지에서 선택.\n"
+"빨강: 항목 제거.\n"
+"파랑 또는 EXIT: 확인.\n"
+"\n"
+"버전은 선택 사항, 예:\n"
+"enigma2 (>= 2.0)"
+
+msgid "OK: edit the line"
+msgstr "OK: 줄 편집"
+
+msgid "OK: open folder"
+msgstr "OK: 폴더 열기"
+
+msgid "OK: open folders and choose the file"
+msgstr "OK: 폴더를 열고 파일 선택"
+
+msgid "ON"
+msgstr "ON"
+
+msgid "Only .ipk files can be unpacked."
+msgstr ".ipk 파일만 풀 수 있습니다."
+
+msgid "Open"
+msgstr "열기"
+
+msgid "Open in Build"
+msgstr "만들기에서 열기"
+
+msgid "Open it in Build to change it before building"
+msgstr "만들기 전에 수정하려면 만들기에서 열기"
+
+msgid "Open the folder (or choose the file)"
+msgstr "폴더 열기 (또는 파일 선택)"
+
+msgid "Open the highlighted function"
+msgstr "선택한 기능 열기"
+
+msgid "Other (type it)..."
+msgstr "기타 (직접 입력)..."
+
+msgid "Output .ipk"
+msgstr "출력 .ipk"
+
+msgid "Output folder"
+msgstr "출력 폴더"
+
+msgid "PACKAGE"
+msgstr "패키지"
+
+msgid ""
+"Package built:\n"
+"%s\n"
+"\n"
+"Size: %s"
+msgstr ""
+"패키지를 만들었습니다:\n"
+"%s\n"
+"\n"
+"크기: %s"
+
+msgid "Package name: %s"
+msgstr "패키지 이름: %s"
+
+msgid "Package name: only lowercase, digits and . + -  e.g. enigma2-plugin-extensions-myplugin"
+msgstr "패키지 이름: 소문자, 숫자, . + - 만 사용  예: enigma2-plugin-extensions-myplugin"
+
+msgid ""
+"Package rebuilt:\n"
+"%s\n"
+"\n"
+"Size: %s"
+msgstr ""
+"패키지를 다시 만들었습니다:\n"
+"%s\n"
+"\n"
+"크기: %s"
+
+msgid "Package version. OK proposes the last built one +1. No spaces or '_'."
+msgstr "패키지 버전. OK는 마지막으로 만든 버전 +1을 제안합니다. 공백이나 '_' 불가."
+
+msgid ""
+"Packages and Packages.gz written\n"
+"%d packages in %s"
+msgstr ""
+"Packages와 Packages.gz를 썼습니다\n"
+"패키지 %d개, 위치 %s"
+
+msgid "Packages installed by opkg before yours. A version is allowed: enigma2 (>= 2.0)"
+msgstr "opkg가 내 패키지보다 먼저 설치하는 패키지. 버전 지정 가능: enigma2 (>= 2.0)"
+
+msgid "Page up / down"
+msgstr "페이지 위 / 아래"
+
+msgid "Parent folder"
+msgstr "상위 폴더"
+
+msgid "Plugin type: %s"
+msgstr "플러그인 유형: %s"
+
+msgid "Plugins only"
+msgstr "플러그인만"
+
+msgid "Profile saved: %s"
+msgstr "프로필 저장됨: %s"
+
+msgid "Propose %s"
+msgstr "%s 제안"
+
+msgid "RED"
+msgstr "빨강"
+
+msgid "RED / EXIT"
+msgstr "빨강 / EXIT"
+
+msgid "RELATIONS"
+msgstr "관계"
+
+msgid "Rebuild the .ipk of the highlighted package now"
+msgstr "선택한 패키지의 .ipk를 지금 다시 만들기"
+
+msgid "Rebuild the ipk of a plugin already on the box (backup)"
+msgstr "수신기에 이미 설치된 플러그인의 ipk 다시 만들기 (백업)"
+
+msgid "Rebuilds the package of an installed plugin from the opkg data: files, control and scripts. Useful as a backup before updating."
+msgstr "opkg 데이터 (파일, control, 스크립트)로 설치된 플러그인의 패키지를 다시 만듭니다. 업데이트 전 백업으로 유용합니다."
+
+msgid "Recommends: installed when available. Provides: virtual names given by the package."
+msgstr "Recommends: 사용 가능하면 설치됩니다. Provides: 패키지가 제공하는 가상 이름."
+
+msgid "Remove"
+msgstr "제거"
+
+msgid "Remove %s"
+msgstr "%s 제거"
+
+msgid "Remove and also delete %s"
+msgstr "제거하고 %s 도 삭제"
+
+msgid "Remove package"
+msgstr "패키지 제거"
+
+msgid "Remove the entry"
+msgstr "항목 제거"
+
+msgid "Remove the package (you can also delete the plugin folder left)"
+msgstr "패키지 제거 (남은 플러그인 폴더도 삭제할 수 있습니다)"
+
+msgid "Removing"
+msgstr "제거 중"
+
+msgid "Repack"
+msgstr "다시 패키징"
+
+msgid "Repack an installed package"
+msgstr "설치된 패키지 다시 패키징"
+
+msgid ""
+"Repository updated:\n"
+"%s\n"
+"%s"
+msgstr ""
+"저장소를 업데이트했습니다:\n"
+"%s\n"
+"%s"
+
+msgid "Restart the Enigma2 GUI now?"
+msgstr "지금 Enigma2 GUI를 다시 시작할까요?"
+
+msgid "SCRIPTS"
+msgstr "스크립트"
+
+msgid "SELECTED PACKAGE"
+msgstr "선택한 패키지"
+
+msgid "SOURCE"
+msgstr "소스"
+
+msgid "Save / load a profile, clear all fields"
+msgstr "프로필 저장 / 불러오기, 모든 항목 지우기"
+
+msgid "Save profile"
+msgstr "프로필 저장"
+
+msgid "Script included / not included / included with your own text"
+msgstr "스크립트 포함 / 미포함 / 직접 작성한 내용으로 포함"
+
+msgid "Script: %s"
+msgstr "스크립트: %s"
+
+msgid "Scripts"
+msgstr "스크립트"
+
+msgid "Scripts: enable/disable, edit, templates"
+msgstr "스크립트: 사용/사용 안 함, 편집, 템플릿"
+
+msgid "Section: category in the feed (extra, softcams, picons...). Priority: usually optional."
+msgstr "Section: 피드의 분류 (extra, softcams, picons...). Priority: 보통 optional."
+
+msgid "Select"
+msgstr "선택"
+
+msgid "Select the highlighted folder, or the current one"
+msgstr "선택한 폴더 또는 현재 폴더 선택"
+
+msgid "Settings"
+msgstr "설정"
+
+msgid "Short description, shown by the plugin managers."
+msgstr "플러그인 관리자에 표시되는 짧은 설명."
+
+msgid "Show all"
+msgstr "모두 보기"
+
+msgid "Show all packages / plugins only"
+msgstr "모든 패키지 / 플러그인만 보기"
+
+msgid "Shows the debug log. GREEN clears it."
+msgstr "디버그 로그를 보여줍니다. 초록으로 지웁니다."
+
+msgid "Stay here"
+msgstr "여기 머무르기"
+
+msgid "Switch Yes / No"
+msgstr "예 / 아니요 전환"
+
+msgid "THIS BOX"
+msgstr "이 수신기"
+
+msgid "Templates"
+msgstr "템플릿"
+
+msgid "Templates (scripts/ folder of the plugin and /etc/enigma2/ipkmaker/scripts)"
+msgstr "템플릿 (플러그인의 scripts/ 폴더와 /etc/enigma2/ipkmaker/scripts)"
+
+msgid "Templates for %s"
+msgstr "%s 템플릿"
+
+msgid "The log is empty. Enable it in Settings."
+msgstr "로그가 비어 있습니다. 설정에서 켜세요."
+
+msgid "This help"
+msgstr "이 도움말"
+
+msgid "Type a new entry"
+msgstr "새 항목 입력"
+
+msgid "Type it..."
+msgstr "직접 입력..."
+
+msgid "UP / DOWN"
+msgstr "위 / 아래"
+
+msgid ""
+"Unexpected error:\n"
+"%s\n"
+"\n"
+"Enable the debug log in Settings and send %s to report it."
+msgstr ""
+"예기치 않은 오류:\n"
+"%s\n"
+"\n"
+"설정에서 디버그 로그를 켜고 %s 을(를) 보내 신고하세요."
+
+msgid "Uninstall with opkg and clean leftovers"
+msgstr "opkg로 제거하고 남은 파일 정리"
+
+msgid "Uninstalls a package with opkg. On request it also deletes the plugin folder left behind (e.g. .pyc files or settings)."
+msgstr "opkg로 패키지를 제거합니다. 요청하면 남은 플러그인 폴더 (예: .pyc 파일이나 설정)도 삭제합니다."
+
+msgid "Unpack"
+msgstr "풀기"
+
+msgid "Unpack IPK"
+msgstr "IPK 풀기"
+
+msgid "Unpack the .ipk into the work folder, then open it in Build"
+msgstr ".ipk를 작업 폴더에 풀고 만들기에서 열기"
+
+msgid ""
+"Unpacked into:\n"
+"%s"
+msgstr ""
+"압축을 푼 위치:\n"
+"%s"
+
+msgid "Unpacks an .ipk into a work folder with CONTROL/ and the files. From there you can open it in Build, change it and rebuild the package."
+msgstr ".ipk를 CONTROL/ 및 파일과 함께 작업 폴더에 풉니다. 거기서 만들기에서 열어 수정하고 패키지를 다시 만들 수 있습니다."
+
+msgid "Unreadable package: %s"
+msgstr "읽을 수 없는 패키지: %s"
+
+msgid "Update CONTROL/ and .bb in the repository"
+msgstr "저장소의 CONTROL/ 와 .bb 업데이트"
+
+msgid "Use a PC or the console to see its content."
+msgstr "내용을 보려면 PC나 콘솔을 사용하세요."
+
+msgid "Version"
+msgstr "버전"
+
+msgid "View / edit"
+msgstr "보기 / 편집"
+
+msgid "View debug log"
+msgstr "디버그 로그 보기"
+
+msgid "WORK"
+msgstr "작업"
+
+msgid "Warnings:"
+msgstr "경고:"
+
+msgid "What do you want to package?"
+msgstr "무엇을 패키지로 만들까요?"
+
+msgid "What to package. OK: a folder on the box (your plugin folder or your GitHub repository with usr/...), an existing .ipk to edit, or an installed package."
+msgstr "패키지로 만들 대상. OK: 수신기의 폴더 (플러그인 폴더 또는 usr/... 가 있는 GitHub 저장소), 편집할 기존 .ipk, 또는 설치된 패키지."
+
+msgid "When the source is a repository (usr/... with or without CONTROL/), after each build CONTROL/control, the enabled scripts and the .bb recipe are written there (an existing .bb only gets the new version). A backup of the old CONTROL/ goes to the work folder."
+msgstr "소스가 저장소일 때 (CONTROL/ 유무와 관계없이 usr/...), 만들 때마다 CONTROL/control, 사용 중인 스크립트, .bb 레시피를 그곳에 씁니다 (기존 .bb는 새 버전만 반영). 이전 CONTROL/ 백업은 작업 폴더에 저장됩니다."
+
+msgid "Which field?"
+msgstr "어느 항목인가요?"
+
+msgid "Work folder"
+msgstr "작업 폴더"
+
+msgid "Write Packages and Packages.gz for a folder"
+msgstr "폴더의 Packages와 Packages.gz 쓰기"
+
+msgid "Writes actions and errors to %s. Turn it on and send that file to report a problem."
+msgstr "동작과 오류를 %s 에 기록합니다. 켜고 이 파일을 보내 문제를 신고하세요."
+
+msgid "Writes the Packages / Packages.gz index of a folder of .ipk files, to use it as a personal opkg feed (e.g. on GitHub)."
+msgstr ".ipk 파일 폴더의 Packages / Packages.gz 색인을 써서 개인 opkg 피드로 쓸 수 있게 합니다 (예: GitHub)."
+
+msgid "YELLOW"
+msgstr "노랑"
+
+msgid "Yes"
+msgstr "예"
+
+msgid "archive, extracted in /"
+msgstr "아카이브, / 에 풀림"
+
+msgid "build, install and unpack packages"
+msgstr "패키지 만들기, 설치, 풀기"
+
+msgid "empty"
+msgstr "비어 있음"
+
+msgid "empty: GREEN to add"
+msgstr "비어 있음: 초록으로 추가"
+
+msgid "empty: the script will not be included. YELLOW: templates, GREEN: new line"
+msgstr "비어 있음: 이 스크립트는 포함되지 않습니다. 노랑: 템플릿, 초록: 새 줄"
+
+msgid "from the feed"
+msgstr "피드에서"
+
+msgid "installed"
+msgstr "설치됨"
+
+msgid "installed: %s -> update"
+msgstr "설치됨: %s -> 업데이트"
+
+msgid "last built: %s"
+msgstr "마지막으로 만든 버전: %s"
+
+msgid "long scripts: write them on a PC and load them as .sh"
+msgstr "긴 스크립트는 PC에서 작성해 .sh로 불러오세요"
+
+msgid "no dependencies"
+msgstr "의존성 없음"
+
+msgid "none"
+msgstr "없음"
+
+msgid "not installed"
+msgstr "설치 안 됨"
+
+msgid "off"
+msgstr "끔"
+
+msgid "on, custom"
+msgstr "켬, 직접 작성"
+
+msgid "on, default"
+msgstr "켬, 기본값"
+
+msgid "opkg info"
+msgstr "opkg 정보"
+
+msgid "press OK to choose"
+msgstr "OK를 눌러 선택"
+
+msgid "repository tree"
+msgstr "저장소 트리"
+
+msgid "root"
+msgstr "루트"
+
+msgid "same version already installed"
+msgstr "같은 버전이 이미 설치됨"
+
+msgid "scripts CRLF -> LF, owner root"
+msgstr "스크립트 CRLF -> LF, 소유자 root"
+
+msgid "scripts LF, owner root: ok"
+msgstr "스크립트 LF, 소유자 root: 정상"
+
+msgid "this box"
+msgstr "이 수신기"
+
+msgid "to install (run opkg update)"
+msgstr "설치 필요 (opkg update 실행)"
+
+msgid "unknown"
+msgstr "알 수 없음"
+
+msgid "version %s"
+msgstr "버전 %s"

@@ -1,0 +1,950 @@
+# IPKMaker translations
+msgid ""
+msgstr ""
+"Project-Id-Version: IPKMaker\n"
+"POT-Creation-Date: 2026-12-21 19:03+0000\n"
+"PO-Revision-Date: 2026-12-21 20:00+0000\n"
+"Last-Translator: Lululla\n"
+"Language-Team: Lululla\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%d .pyc / __pycache__"
+msgstr "%d .pyc / __pycache__"
+
+msgid "%d entries"
+msgstr "%d kayıt"
+
+msgid "%d files"
+msgstr "%d dosya"
+
+msgid "%d installed packages"
+msgstr "%d yüklü paket"
+
+msgid "%d lines"
+msgstr "%d satır"
+
+msgid "%d marked"
+msgstr "%d işaretli"
+
+msgid "%d plugin packages"
+msgstr "%d eklenti paketi"
+
+msgid ""
+"%s is already installed on the box.\n"
+"Scripts taken from %s: %s"
+msgstr ""
+"%s bu cihazda zaten yüklü.\n"
+"Betikler %s içinden alındı: %s"
+
+msgid "'all' for Python-only plugins. For compiled binaries: the box architecture. LEFT/RIGHT change it, OK shows the full list or lets you type one."
+msgstr "'all' yalnızca Python eklentileri için. Derlenmiş programlar için: cihazın mimarisi. SOL/SAĞ değiştirir, OK tam listeyi gösterir veya yazmanıza izin verir."
+
+msgid "(OK = empty)"
+msgstr "(OK = boşalt)"
+
+msgid "* = required"
+msgstr "* = zorunlu"
+
+msgid "+ From installed"
+msgstr "+ Yüklülerden"
+
+msgid "+ Line"
+msgstr "+ Satır"
+
+msgid "+ Type"
+msgstr "+ Yaz"
+
+msgid "- Line"
+msgstr "- Satır"
+
+msgid "- Remove"
+msgstr "- Kaldır"
+
+msgid "... %d more"
+msgstr "... %d daha"
+
+msgid "/  (root, recommended)"
+msgstr "/  (kök, önerilen)"
+
+msgid "Add an installed package"
+msgstr "Yüklü bir paket ekle"
+
+msgid "An existing .ipk (unpacked to edit it)"
+msgstr "Mevcut bir .ipk (düzenlemek için açılır)"
+
+msgid "An installed package"
+msgstr "Yüklü bir paket"
+
+msgid "Architecture"
+msgstr "Mimari"
+
+msgid "Architecture: change it. Scripts: choose the script"
+msgstr "Mimari: değiştir. Betikler: betiği seç"
+
+msgid "Archive: extracted in the root / of the box."
+msgstr "Arşiv: cihazın kök dizinine / çıkarılır."
+
+msgid "Author proposed for new packages, e.g. Name <mail@domain.com>"
+msgstr "Yeni paketler için önerilen yazar, örn. Ad <mail@alanadi.com>"
+
+msgid "Author, e.g. Name <mail@domain.com>. The default is set in Settings."
+msgstr "Yazar, örn. Ad <mail@alanadi.com>. Varsayılan Ayarlar'dan belirlenir."
+
+msgid "BLUE"
+msgstr "MAVİ"
+
+msgid "BLUE / EXIT"
+msgstr "MAVİ / EXIT"
+
+msgid "BLUE Unpack: extracts into %s with CONTROL/ and the files. Then you can open it in Build, change it and rebuild the ipk."
+msgstr "MAVİ Çıkar: CONTROL/ ve dosyalarla %s içine çıkarır. Sonra Oluştur'da açıp değiştirebilir ve ipk'yi yeniden oluşturabilirsiniz."
+
+msgid "Back"
+msgstr "Geri"
+
+msgid "Back (the fields are kept for next time)"
+msgstr "Geri (alanlar bir sonraki sefer için saklanır)"
+
+msgid "Back to the default script"
+msgstr "Varsayılan betiğe dön"
+
+msgid "Bookmarks"
+msgstr "Yer imleri"
+
+msgid "Bookmarks: /tmp, hdd, usb, Extensions, /etc/enigma2..."
+msgstr "Yer imleri: /tmp, hdd, usb, Extensions, /etc/enigma2..."
+
+msgid "Browse"
+msgstr "Gözat"
+
+msgid "Browse the box folders..."
+msgstr "Cihaz klasörlerine gözat..."
+
+msgid "Build"
+msgstr "Oluştur"
+
+msgid "Build IPK"
+msgstr "IPK Oluştur"
+
+msgid ""
+"Build failed:\n"
+"%s"
+msgstr ""
+"Oluşturma başarısız:\n"
+"%s"
+
+msgid "Build the .ipk in the output folder"
+msgstr ".ipk'yi çıktı klasöründe oluştur"
+
+msgid "Build, install and unpack .ipk packages"
+msgstr ".ipk paketlerini oluşturun, yükleyin ve açın"
+
+msgid "CONTENT"
+msgstr "İÇERİK"
+
+msgid "CONTROL / .bb not updated: %s"
+msgstr "CONTROL / .bb güncellenmedi: %s"
+
+msgid "CONTROL PREVIEW"
+msgstr "CONTROL ÖNİZLEME"
+
+msgid "CONTROL found"
+msgstr "CONTROL bulundu"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid ""
+"Cannot open the ipk:\n"
+"%s"
+msgstr ""
+"ipk açılamıyor:\n"
+"%s"
+
+msgid "Change the highlighted setting"
+msgstr "Seçili ayarı değiştir"
+
+msgid "Checks"
+msgstr "Kontroller"
+
+msgid "Choose"
+msgstr "Seç"
+
+msgid "Choose a folder (e.g. your plugin in Extensions or your GitHub repository), fill in the control fields, add dependencies and scripts: GREEN builds the package."
+msgstr "Bir klasör seçin (örn. Extensions içindeki eklentiniz veya GitHub deponuz), control alanlarını doldurun, bağımlılık ve betik ekleyin: YEŞİL paketi oluşturur."
+
+msgid "Choose a package"
+msgstr "Bir paket seç"
+
+msgid "Choose the .ipk file"
+msgstr ".ipk dosyasını seç"
+
+msgid "Choose the installed package"
+msgstr "Yüklü paketi seç"
+
+msgid "Clean /tmp"
+msgstr "/tmp temizle"
+
+msgid "Cleaning done."
+msgstr "Temizlik tamamlandı."
+
+msgid "Clear"
+msgstr "Temizle"
+
+msgid "Clear all"
+msgstr "Tümünü temizle"
+
+msgid "Clear all fields"
+msgstr "Tüm alanları temizle"
+
+msgid "Clear all fields?"
+msgstr "Tüm alanlar temizlensin mi?"
+
+msgid "Close IPK Maker"
+msgstr "IPK Maker'ı kapat"
+
+msgid "Configuration files not overwritten on update. Full paths."
+msgstr "Güncellemede üzerine yazılmayan yapılandırma dosyaları. Tam yollar."
+
+msgid "Confirm"
+msgstr "Onayla"
+
+msgid "Confirm removal"
+msgstr "Kaldırmayı onayla"
+
+msgid "Conflicts: opkg refuses to install if present. Replaces: packages replaced (e.g. an old name of the plugin)."
+msgstr "Conflicts: varsa opkg yüklemeyi reddeder. Replaces: yerine geçilen paketler (örn. eklentinin eski adı)."
+
+msgid "Copy the .ipk files to /tmp or to a USB stick / HDD."
+msgstr ".ipk dosyalarını /tmp'ye veya bir USB belleğe / HDD'ye kopyalayın."
+
+msgid "Create a package from a folder on the box"
+msgstr "Cihazdaki bir klasörden paket oluştur"
+
+msgid "DEBUG"
+msgstr "DEBUG"
+
+msgid "DEPENDENCIES"
+msgstr "BAĞIMLILIKLAR"
+
+msgid "DETAILS"
+msgstr "AYRINTILAR"
+
+msgid "Debug log"
+msgstr "Hata ayıklama günlüğü"
+
+msgid "Default maintainer"
+msgstr "Varsayılan bakımcı"
+
+msgid "Delete .ipk/.tar.gz files and the work folder from /tmp"
+msgstr ".ipk/.tar.gz dosyalarını ve çalışma klasörünü /tmp'den sil"
+
+msgid ""
+"Delete from /tmp:\n"
+"- %d packages/archives (.ipk .tar.gz .tgz)\n"
+"- the work folder %s ?"
+msgstr ""
+"/tmp'den silinsin mi:\n"
+"- %d paket/arşiv (.ipk .tar.gz .tgz)\n"
+"- çalışma klasörü %s ?"
+
+msgid "Delete the line"
+msgstr "Satırı sil"
+
+msgid "Dependencies"
+msgstr "Bağımlılıklar"
+
+msgid "Depends not found in the feeds of this box: %s"
+msgstr "Bu cihazın feed'lerinde bulunamayan Depends: %s"
+
+msgid "Destination on STB"
+msgstr "Cihazdaki hedef"
+
+msgid "Destination on STB: normally / (root). The plugin path inside the ipk is rebuilt from the chosen folder: see the green line."
+msgstr "Cihazdaki hedef: normalde / (kök). ipk içindeki eklenti yolu seçilen klasörden yeniden oluşturulur: yeşil satıra bakın."
+
+msgid "Disable"
+msgstr "Devre dışı bırak"
+
+msgid "Done"
+msgstr "Bitti"
+
+msgid "Done."
+msgstr "Tamam."
+
+msgid "EXIT"
+msgstr "EXIT"
+
+msgid "EXIT: confirm"
+msgstr "EXIT: onayla"
+
+msgid "Edit"
+msgstr "Düzenle"
+
+msgid "Edit Depends"
+msgstr "Depends düzenle"
+
+msgid "Edit entry"
+msgstr "Kaydı düzenle"
+
+msgid "Edit the entry"
+msgstr "Kaydı düzenle"
+
+msgid "Edit the highlighted row (folders, lists, choices or the virtual keyboard)"
+msgstr "Seçili satırı düzenle (klasörler, listeler, seçenekler veya sanal klavye)"
+
+msgid "Edit the line with the virtual keyboard"
+msgstr "Satırı sanal klavyeyle düzenle"
+
+msgid "Empty"
+msgstr "Boş"
+
+msgid "Empty %s ?"
+msgstr "%s boşaltılsın mı?"
+
+msgid "Enable"
+msgstr "Etkinleştir"
+
+msgid ""
+"Error:\n"
+"%s"
+msgstr ""
+"Hata:\n"
+"%s"
+
+msgid "Error: %s"
+msgstr "Hata: %s"
+
+msgid "Exclude .pyc / __pycache__"
+msgstr ".pyc / __pycache__ hariç tut"
+
+msgid "Excluded"
+msgstr "Hariç"
+
+msgid "Exit"
+msgstr "Çıkış"
+
+msgid "Extract control, scripts and files to edit them"
+msgstr "Düzenlemek için control, betikler ve dosyaları çıkar"
+
+msgid "FILES"
+msgstr "DOSYALAR"
+
+msgid "Files"
+msgstr "Dosyalar"
+
+msgid "Folder"
+msgstr "Klasör"
+
+msgid "Folder on the box (plugin folder or GitHub repository)"
+msgstr "Cihazdaki klasör (eklenti klasörü veya GitHub deposu)"
+
+msgid "Folder to package"
+msgstr "Paketlenecek klasör"
+
+msgid "Folder where .ipk files are unpacked (Unpack). OK empties it."
+msgstr ".ipk dosyalarının çıkarıldığı klasör (Çıkar). OK boşaltır."
+
+msgid "Folder where built and repacked .ipk files are saved."
+msgstr "Oluşturulan ve yeniden paketlenen .ipk dosyalarının kaydedildiği klasör."
+
+msgid "Folder where the .ipk files are saved, default maintainer for new packages, .pyc exclusion, debug log for error reports."
+msgstr ".ipk dosyalarının kaydedildiği klasör, yeni paketler için varsayılan bakımcı, .pyc hariç tutma, hata bildirimi için hata ayıklama günlüğü."
+
+msgid "Folder with the .ipk files"
+msgstr ".ipk dosyalarının olduğu klasör"
+
+msgid "Folders, default maintainer, debug log"
+msgstr "Klasörler, varsayılan bakımcı, hata ayıklama günlüğü"
+
+msgid "Forced install"
+msgstr "Zorunlu yükleme"
+
+msgid "Forced install (reinstall, overwrite, downgrade)"
+msgstr "Zorunlu yükleme (yeniden yükle, üzerine yaz, sürüm düşür)"
+
+msgid "Forced removal"
+msgstr "Zorunlu kaldırma"
+
+msgid "Forced removal, even if other packages depend on it"
+msgstr "Başka paketler ona bağlı olsa bile zorunlu kaldırma"
+
+msgid "Free /tmp"
+msgstr "Boş /tmp"
+
+msgid "From /tmp, USB or HDD - several files at once"
+msgstr "/tmp, USB veya HDD'den - aynı anda birden çok dosya"
+
+msgid "GENERAL"
+msgstr "GENEL"
+
+msgid "GREEN"
+msgstr "YEŞİL"
+
+msgid "GREEN / OK: load the package in Build."
+msgstr "YEŞİL / OK: paketi Oluştur'a yükle."
+
+msgid ""
+"GREEN builds the ipk now in %s.\n"
+"BLUE opens it in Build to change version, fields or scripts first."
+msgstr ""
+"YEŞİL ipk'yi şimdi %s içinde oluşturur.\n"
+"MAVİ önce sürüm, alan veya betikleri değiştirmek için Oluştur'da açar."
+
+msgid "GREEN removes with opkg: you can choose to delete the plugin folder left behind too. BLUE forces the removal even if other packages depend on it."
+msgstr "YEŞİL opkg ile kaldırır: kalan eklenti klasörünü de silebilirsiniz. MAVİ başka paketler ona bağlı olsa bile kaldırmayı zorlar."
+
+msgid "GREEN: new line below"
+msgstr "YEŞİL: altına yeni satır"
+
+msgid "GREEN: select the highlighted folder (or the current one)"
+msgstr "YEŞİL: seçili klasörü seç (veya geçerli olanı)"
+
+msgid "Help"
+msgstr "Yardım"
+
+msgid "Image"
+msgstr "İmaj"
+
+msgid "Install"
+msgstr "Yükle"
+
+msgid "Install / Unpack"
+msgstr "Yükle / Çıkar"
+
+msgid "Install IPK"
+msgstr "IPK Yükle"
+
+msgid "Install path on box"
+msgstr "Cihazdaki kurulum yolu"
+
+msgid "Install the marked packages, or the highlighted one"
+msgstr "İşaretli paketleri veya seçili olanı yükle"
+
+msgid "Installed package"
+msgstr "Yüklü paket"
+
+msgid "Installing"
+msgstr "Yükleniyor"
+
+msgid "LAST BUILT PACKAGES"
+msgstr "SON OLUŞTURULAN PAKETLER"
+
+msgid "LEFT / RIGHT"
+msgstr "SOL / SAĞ"
+
+msgid "LEFT/RIGHT choose the script, OK: enable/disable, view/edit, back to default. preinst/postinst: before/after install, prerm/postrm: before/after removal. ON* = custom text."
+msgstr "SOL/SAĞ betiği seçer, OK: etkinleştir/devre dışı bırak, görüntüle/düzenle, varsayılana dön. preinst/postinst: kurulumdan önce/sonra, prerm/postrm: kaldırmadan önce/sonra. ON* = özel metin."
+
+msgid "Leaves .pyc, .pyo and __pycache__ out of the packages: the box rebuilds them."
+msgstr ".pyc, .pyo ve __pycache__ dosyalarını paketlere koymaz: cihaz bunları yeniden oluşturur."
+
+msgid "License (GPL, MIT... or type your own) and project page (e.g. GitHub)."
+msgstr "Lisans (GPL, MIT... veya kendinizinkini yazın) ve proje sayfası (örn. GitHub)."
+
+msgid "Line %d"
+msgstr "Satır %d"
+
+msgid "Lists the .ipk packages and .tar.gz archives found in /tmp and on the drives. Mark with OK, GREEN installs, YELLOW forces the install."
+msgstr "/tmp ve sürücülerde bulunan .ipk paketlerini ve .tar.gz arşivlerini listeler. OK ile işaretleyin, YEŞİL yükler, SARI yüklemeyi zorlar."
+
+msgid "Load a .sh file from the box..."
+msgstr "Cihazdan bir .sh dosyası yükle..."
+
+msgid "Load a .sh file, clear all"
+msgstr "Bir .sh dosyası yükle, tümünü temizle"
+
+msgid "Load profile"
+msgstr "Profil yükle"
+
+msgid "Load script %s"
+msgstr "%s betiğini yükle"
+
+msgid "Local feed"
+msgstr "Yerel feed"
+
+msgid "MENU = profiles"
+msgstr "MENU = profiller"
+
+msgid "Mark / unmark the package (several at once)"
+msgstr "Paketi işaretle / işareti kaldır (birden çok)"
+
+msgid "More..."
+msgstr "Daha fazla..."
+
+msgid "Move between the rows"
+msgstr "Satırlar arasında gezin"
+
+msgid "NOT in the feeds"
+msgstr "Feed'lerde YOK"
+
+msgid "New entry"
+msgstr "Yeni kayıt"
+
+msgid "New line"
+msgstr "Yeni satır"
+
+msgid "New line below"
+msgstr "Altına yeni satır"
+
+msgid "No"
+msgstr "Hayır"
+
+msgid "No packages found"
+msgstr "Paket bulunamadı"
+
+msgid "No saved profiles."
+msgstr "Kayıtlı profil yok."
+
+msgid "No templates found in %s"
+msgstr "%s içinde şablon bulunamadı"
+
+msgid "OE: the OE version (e.g. 2.0). Source: the package name without the version, filled in automatically."
+msgstr "OE: OE sürümü (örn. 2.0). Source: sürümsüz paket adı, otomatik doldurulur."
+
+msgid "OFF"
+msgstr "OFF"
+
+msgid "OK = edit"
+msgstr "OK = düzenle"
+
+msgid "OK = mark"
+msgstr "OK = işaretle"
+
+msgid ""
+"OK: edit the highlighted entry.\n"
+"GREEN: type a name.\n"
+"YELLOW: choose among the installed packages.\n"
+"RED: remove the entry.\n"
+"BLUE or EXIT: confirm.\n"
+"\n"
+"Optional version, e.g.\n"
+"enigma2 (>= 2.0)"
+msgstr ""
+"OK: seçili kaydı düzenle.\n"
+"YEŞİL: bir ad yaz.\n"
+"SARI: yüklü paketlerden seç.\n"
+"KIRMIZI: kaydı kaldır.\n"
+"MAVİ veya EXIT: onayla.\n"
+"\n"
+"İsteğe bağlı sürüm, örn.\n"
+"enigma2 (>= 2.0)"
+
+msgid "OK: edit the line"
+msgstr "OK: satırı düzenle"
+
+msgid "OK: open folder"
+msgstr "OK: klasörü aç"
+
+msgid "OK: open folders and choose the file"
+msgstr "OK: klasörleri açın ve dosyayı seçin"
+
+msgid "ON"
+msgstr "ON"
+
+msgid "Only .ipk files can be unpacked."
+msgstr "Yalnızca .ipk dosyaları açılabilir."
+
+msgid "Open"
+msgstr "Aç"
+
+msgid "Open in Build"
+msgstr "Oluştur'da aç"
+
+msgid "Open it in Build to change it before building"
+msgstr "Oluşturmadan önce değiştirmek için Oluştur'da aç"
+
+msgid "Open the folder (or choose the file)"
+msgstr "Klasörü aç (veya dosyayı seç)"
+
+msgid "Open the highlighted function"
+msgstr "Seçili işlevi aç"
+
+msgid "Other (type it)..."
+msgstr "Diğer (yazın)..."
+
+msgid "Output .ipk"
+msgstr "Çıktı .ipk"
+
+msgid "Output folder"
+msgstr "Çıktı klasörü"
+
+msgid "PACKAGE"
+msgstr "PAKET"
+
+msgid ""
+"Package built:\n"
+"%s\n"
+"\n"
+"Size: %s"
+msgstr ""
+"Paket oluşturuldu:\n"
+"%s\n"
+"\n"
+"Boyut: %s"
+
+msgid "Package name: %s"
+msgstr "Paket adı: %s"
+
+msgid "Package name: only lowercase, digits and . + -  e.g. enigma2-plugin-extensions-myplugin"
+msgstr "Paket adı: yalnızca küçük harf, rakam ve . + -  örn. enigma2-plugin-extensions-eklentim"
+
+msgid ""
+"Package rebuilt:\n"
+"%s\n"
+"\n"
+"Size: %s"
+msgstr ""
+"Paket yeniden oluşturuldu:\n"
+"%s\n"
+"\n"
+"Boyut: %s"
+
+msgid "Package version. OK proposes the last built one +1. No spaces or '_'."
+msgstr "Paket sürümü. OK son oluşturulanı +1 önerir. Boşluk veya '_' yok."
+
+msgid ""
+"Packages and Packages.gz written\n"
+"%d packages in %s"
+msgstr ""
+"Packages ve Packages.gz yazıldı\n"
+"%d paket, %s içinde"
+
+msgid "Packages installed by opkg before yours. A version is allowed: enigma2 (>= 2.0)"
+msgstr "opkg'nin sizinkinden önce yüklediği paketler. Sürüm belirtilebilir: enigma2 (>= 2.0)"
+
+msgid "Page up / down"
+msgstr "Sayfa yukarı / aşağı"
+
+msgid "Parent folder"
+msgstr "Üst klasör"
+
+msgid "Plugin type: %s"
+msgstr "Eklenti türü: %s"
+
+msgid "Plugins only"
+msgstr "Yalnızca eklentiler"
+
+msgid "Profile saved: %s"
+msgstr "Profil kaydedildi: %s"
+
+msgid "Propose %s"
+msgstr "%s öner"
+
+msgid "RED"
+msgstr "KIRMIZI"
+
+msgid "RED / EXIT"
+msgstr "KIRMIZI / EXIT"
+
+msgid "RELATIONS"
+msgstr "İLİŞKİLER"
+
+msgid "Rebuild the .ipk of the highlighted package now"
+msgstr "Seçili paketin .ipk dosyasını şimdi yeniden oluştur"
+
+msgid "Rebuild the ipk of a plugin already on the box (backup)"
+msgstr "Cihazda zaten yüklü bir eklentinin ipk'sini yeniden oluştur (yedek)"
+
+msgid "Rebuilds the package of an installed plugin from the opkg data: files, control and scripts. Useful as a backup before updating."
+msgstr "Yüklü bir eklentinin paketini opkg verilerinden yeniden oluşturur: dosyalar, control ve betikler. Güncellemeden önce yedek olarak kullanışlıdır."
+
+msgid "Recommends: installed when available. Provides: virtual names given by the package."
+msgstr "Recommends: varsa yüklenir. Provides: paketin sağladığı sanal adlar."
+
+msgid "Remove"
+msgstr "Kaldır"
+
+msgid "Remove %s"
+msgstr "%s kaldır"
+
+msgid "Remove and also delete %s"
+msgstr "Kaldır ve %s de sil"
+
+msgid "Remove package"
+msgstr "Paketi kaldır"
+
+msgid "Remove the entry"
+msgstr "Kaydı kaldır"
+
+msgid "Remove the package (you can also delete the plugin folder left)"
+msgstr "Paketi kaldır (kalan eklenti klasörünü de silebilirsiniz)"
+
+msgid "Removing"
+msgstr "Kaldırılıyor"
+
+msgid "Repack"
+msgstr "Yeniden paketle"
+
+msgid "Repack an installed package"
+msgstr "Yüklü bir paketi yeniden paketle"
+
+msgid ""
+"Repository updated:\n"
+"%s\n"
+"%s"
+msgstr ""
+"Depo güncellendi:\n"
+"%s\n"
+"%s"
+
+msgid "Restart the Enigma2 GUI now?"
+msgstr "Enigma2 arayüzü şimdi yeniden başlatılsın mı?"
+
+msgid "SCRIPTS"
+msgstr "BETİKLER"
+
+msgid "SELECTED PACKAGE"
+msgstr "SEÇİLİ PAKET"
+
+msgid "SOURCE"
+msgstr "KAYNAK"
+
+msgid "Save / load a profile, clear all fields"
+msgstr "Profil kaydet / yükle, tüm alanları temizle"
+
+msgid "Save profile"
+msgstr "Profili kaydet"
+
+msgid "Script included / not included / included with your own text"
+msgstr "Betik dahil / dahil değil / kendi metninizle dahil"
+
+msgid "Script: %s"
+msgstr "Betik: %s"
+
+msgid "Scripts"
+msgstr "Betikler"
+
+msgid "Scripts: enable/disable, edit, templates"
+msgstr "Betikler: etkinleştir/devre dışı bırak, düzenle, şablonlar"
+
+msgid "Section: category in the feed (extra, softcams, picons...). Priority: usually optional."
+msgstr "Section: feed'deki kategori (extra, softcams, picons...). Priority: genellikle optional."
+
+msgid "Select"
+msgstr "Seç"
+
+msgid "Select the highlighted folder, or the current one"
+msgstr "Seçili klasörü veya geçerli olanı seç"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Short description, shown by the plugin managers."
+msgstr "Eklenti yöneticilerinin gösterdiği kısa açıklama."
+
+msgid "Show all"
+msgstr "Tümünü göster"
+
+msgid "Show all packages / plugins only"
+msgstr "Tüm paketleri / yalnızca eklentileri göster"
+
+msgid "Shows the debug log. GREEN clears it."
+msgstr "Hata ayıklama günlüğünü gösterir. YEŞİL temizler."
+
+msgid "Stay here"
+msgstr "Burada kal"
+
+msgid "Switch Yes / No"
+msgstr "Evet / Hayır değiştir"
+
+msgid "THIS BOX"
+msgstr "BU CİHAZ"
+
+msgid "Templates"
+msgstr "Şablonlar"
+
+msgid "Templates (scripts/ folder of the plugin and /etc/enigma2/ipkmaker/scripts)"
+msgstr "Şablonlar (eklentinin scripts/ klasörü ve /etc/enigma2/ipkmaker/scripts)"
+
+msgid "Templates for %s"
+msgstr "%s için şablonlar"
+
+msgid "The log is empty. Enable it in Settings."
+msgstr "Günlük boş. Ayarlar'dan etkinleştirin."
+
+msgid "This help"
+msgstr "Bu yardım"
+
+msgid "Type a new entry"
+msgstr "Yeni bir kayıt yaz"
+
+msgid "Type it..."
+msgstr "Yazın..."
+
+msgid "UP / DOWN"
+msgstr "YUKARI / AŞAĞI"
+
+msgid ""
+"Unexpected error:\n"
+"%s\n"
+"\n"
+"Enable the debug log in Settings and send %s to report it."
+msgstr ""
+"Beklenmeyen hata:\n"
+"%s\n"
+"\n"
+"Ayarlar'dan hata ayıklama günlüğünü etkinleştirin ve bildirmek için %s gönderin."
+
+msgid "Uninstall with opkg and clean leftovers"
+msgstr "opkg ile kaldır ve artıkları temizle"
+
+msgid "Uninstalls a package with opkg. On request it also deletes the plugin folder left behind (e.g. .pyc files or settings)."
+msgstr "Bir paketi opkg ile kaldırır. İstenirse kalan eklenti klasörünü de siler (örn. .pyc dosyaları veya ayarlar)."
+
+msgid "Unpack"
+msgstr "Çıkar"
+
+msgid "Unpack IPK"
+msgstr "IPK Çıkar"
+
+msgid "Unpack the .ipk into the work folder, then open it in Build"
+msgstr ".ipk'yi çalışma klasörüne aç, sonra Oluştur'da aç"
+
+msgid ""
+"Unpacked into:\n"
+"%s"
+msgstr ""
+"Şuraya açıldı:\n"
+"%s"
+
+msgid "Unpacks an .ipk into a work folder with CONTROL/ and the files. From there you can open it in Build, change it and rebuild the package."
+msgstr "Bir .ipk'yi CONTROL/ ve dosyalarla bir çalışma klasörüne açar. Oradan Oluştur'da açıp değiştirebilir ve paketi yeniden oluşturabilirsiniz."
+
+msgid "Unreadable package: %s"
+msgstr "Okunamayan paket: %s"
+
+msgid "Update CONTROL/ and .bb in the repository"
+msgstr "Depodaki CONTROL/ ve .bb dosyalarını güncelle"
+
+msgid "Use a PC or the console to see its content."
+msgstr "İçeriği görmek için bir PC veya konsol kullanın."
+
+msgid "Version"
+msgstr "Sürüm"
+
+msgid "View / edit"
+msgstr "Görüntüle / düzenle"
+
+msgid "View debug log"
+msgstr "Hata ayıklama günlüğünü göster"
+
+msgid "WORK"
+msgstr "ÇALIŞMA"
+
+msgid "Warnings:"
+msgstr "Uyarılar:"
+
+msgid "What do you want to package?"
+msgstr "Neyi paketlemek istiyorsunuz?"
+
+msgid "What to package. OK: a folder on the box (your plugin folder or your GitHub repository with usr/...), an existing .ipk to edit, or an installed package."
+msgstr "Neyin paketleneceği. OK: cihazda bir klasör (eklenti klasörünüz veya usr/... içeren GitHub deponuz), düzenlenecek mevcut bir .ipk veya yüklü bir paket."
+
+msgid "When the source is a repository (usr/... with or without CONTROL/), after each build CONTROL/control, the enabled scripts and the .bb recipe are written there (an existing .bb only gets the new version). A backup of the old CONTROL/ goes to the work folder."
+msgstr "Kaynak bir depo olduğunda (CONTROL/ ile veya olmadan usr/...), her oluşturmadan sonra CONTROL/control, etkin betikler ve .bb tarifi oraya yazılır (mevcut bir .bb yalnızca yeni sürümü alır). Eski CONTROL/ yedeği çalışma klasörüne gider."
+
+msgid "Which field?"
+msgstr "Hangi alan?"
+
+msgid "Work folder"
+msgstr "Çalışma klasörü"
+
+msgid "Write Packages and Packages.gz for a folder"
+msgstr "Bir klasör için Packages ve Packages.gz yaz"
+
+msgid "Writes actions and errors to %s. Turn it on and send that file to report a problem."
+msgstr "Eylemleri ve hataları %s dosyasına yazar. Açın ve bir sorunu bildirmek için bu dosyayı gönderin."
+
+msgid "Writes the Packages / Packages.gz index of a folder of .ipk files, to use it as a personal opkg feed (e.g. on GitHub)."
+msgstr ".ipk dosyalarından oluşan bir klasörün Packages / Packages.gz dizinini yazar, kişisel opkg feed'i olarak kullanmak için (örn. GitHub'da)."
+
+msgid "YELLOW"
+msgstr "SARI"
+
+msgid "Yes"
+msgstr "Evet"
+
+msgid "archive, extracted in /"
+msgstr "arşiv, / içine çıkarılır"
+
+msgid "build, install and unpack packages"
+msgstr "paketleri oluşturun, yükleyin ve açın"
+
+msgid "empty"
+msgstr "boş"
+
+msgid "empty: GREEN to add"
+msgstr "boş: eklemek için YEŞİL"
+
+msgid "empty: the script will not be included. YELLOW: templates, GREEN: new line"
+msgstr "boş: betik dahil edilmeyecek. SARI: şablonlar, YEŞİL: yeni satır"
+
+msgid "from the feed"
+msgstr "feed'den"
+
+msgid "installed"
+msgstr "yüklü"
+
+msgid "installed: %s -> update"
+msgstr "yüklü: %s -> güncelleme"
+
+msgid "last built: %s"
+msgstr "son oluşturulan: %s"
+
+msgid "long scripts: write them on a PC and load them as .sh"
+msgstr "uzun betikler: PC'de yazın ve .sh olarak yükleyin"
+
+msgid "no dependencies"
+msgstr "bağımlılık yok"
+
+msgid "none"
+msgstr "yok"
+
+msgid "not installed"
+msgstr "yüklü değil"
+
+msgid "off"
+msgstr "kapalı"
+
+msgid "on, custom"
+msgstr "açık, özel"
+
+msgid "on, default"
+msgstr "açık, varsayılan"
+
+msgid "opkg info"
+msgstr "opkg bilgisi"
+
+msgid "press OK to choose"
+msgstr "seçmek için OK'ye basın"
+
+msgid "repository tree"
+msgstr "depo ağacı"
+
+msgid "root"
+msgstr "kök"
+
+msgid "same version already installed"
+msgstr "aynı sürüm zaten yüklü"
+
+msgid "scripts CRLF -> LF, owner root"
+msgstr "betikler CRLF -> LF, sahibi root"
+
+msgid "scripts LF, owner root: ok"
+msgstr "betikler LF, sahibi root: tamam"
+
+msgid "this box"
+msgstr "bu cihaz"
+
+msgid "to install (run opkg update)"
+msgstr "yüklenecek (opkg update çalıştırın)"
+
+msgid "unknown"
+msgstr "bilinmiyor"
+
+msgid "version %s"
+msgstr "sürüm %s"

@@ -1,0 +1,950 @@
+# IPKMaker translations
+msgid ""
+msgstr ""
+"Project-Id-Version: IPKMaker\n"
+"POT-Creation-Date: 2026-12-21 19:03+0000\n"
+"PO-Revision-Date: 2026-12-21 20:00+0000\n"
+"Last-Translator: Lululla\n"
+"Language-Team: Lululla\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%d .pyc / __pycache__"
+msgstr "%d .pyc / __pycache__"
+
+msgid "%d entries"
+msgstr "%d entri"
+
+msgid "%d files"
+msgstr "%d berkas"
+
+msgid "%d installed packages"
+msgstr "%d paket terpasang"
+
+msgid "%d lines"
+msgstr "%d baris"
+
+msgid "%d marked"
+msgstr "%d ditandai"
+
+msgid "%d plugin packages"
+msgstr "%d paket plugin"
+
+msgid ""
+"%s is already installed on the box.\n"
+"Scripts taken from %s: %s"
+msgstr ""
+"%s sudah terpasang di receiver.\n"
+"Skrip diambil dari %s: %s"
+
+msgid "'all' for Python-only plugins. For compiled binaries: the box architecture. LEFT/RIGHT change it, OK shows the full list or lets you type one."
+msgstr "'all' untuk plugin khusus Python. Untuk program hasil kompilasi: arsitektur receiver. KIRI/KANAN mengubahnya, OK menampilkan daftar lengkap atau mengetik sendiri."
+
+msgid "(OK = empty)"
+msgstr "(OK = kosongkan)"
+
+msgid "* = required"
+msgstr "* = wajib"
+
+msgid "+ From installed"
+msgstr "+ Dari yang terpasang"
+
+msgid "+ Line"
+msgstr "+ Baris"
+
+msgid "+ Type"
+msgstr "+ Ketik"
+
+msgid "- Line"
+msgstr "- Baris"
+
+msgid "- Remove"
+msgstr "- Hapus"
+
+msgid "... %d more"
+msgstr "... %d lagi"
+
+msgid "/  (root, recommended)"
+msgstr "/  (root, disarankan)"
+
+msgid "Add an installed package"
+msgstr "Tambah paket terpasang"
+
+msgid "An existing .ipk (unpacked to edit it)"
+msgstr ".ipk yang sudah ada (dibongkar untuk diedit)"
+
+msgid "An installed package"
+msgstr "Paket terpasang"
+
+msgid "Architecture"
+msgstr "Arsitektur"
+
+msgid "Architecture: change it. Scripts: choose the script"
+msgstr "Arsitektur: ubah. Skrip: pilih skrip"
+
+msgid "Archive: extracted in the root / of the box."
+msgstr "Arsip: diekstrak ke root / receiver."
+
+msgid "Author proposed for new packages, e.g. Name <mail@domain.com>"
+msgstr "Penulis yang diusulkan untuk paket baru, mis. Nama <mail@domain.com>"
+
+msgid "Author, e.g. Name <mail@domain.com>. The default is set in Settings."
+msgstr "Penulis, mis. Nama <mail@domain.com>. Bawaan diatur di Pengaturan."
+
+msgid "BLUE"
+msgstr "BIRU"
+
+msgid "BLUE / EXIT"
+msgstr "BIRU / EXIT"
+
+msgid "BLUE Unpack: extracts into %s with CONTROL/ and the files. Then you can open it in Build, change it and rebuild the ipk."
+msgstr "BIRU Bongkar: mengekstrak ke %s dengan CONTROL/ dan berkasnya. Lalu bisa dibuka di Buat, diubah, dan ipk dibuat ulang."
+
+msgid "Back"
+msgstr "Kembali"
+
+msgid "Back (the fields are kept for next time)"
+msgstr "Kembali (isian disimpan untuk lain kali)"
+
+msgid "Back to the default script"
+msgstr "Kembali ke skrip bawaan"
+
+msgid "Bookmarks"
+msgstr "Penanda"
+
+msgid "Bookmarks: /tmp, hdd, usb, Extensions, /etc/enigma2..."
+msgstr "Penanda: /tmp, hdd, usb, Extensions, /etc/enigma2..."
+
+msgid "Browse"
+msgstr "Jelajahi"
+
+msgid "Browse the box folders..."
+msgstr "Jelajahi folder receiver..."
+
+msgid "Build"
+msgstr "Buat"
+
+msgid "Build IPK"
+msgstr "Buat IPK"
+
+msgid ""
+"Build failed:\n"
+"%s"
+msgstr ""
+"Gagal membuat:\n"
+"%s"
+
+msgid "Build the .ipk in the output folder"
+msgstr "Buat .ipk di folder keluaran"
+
+msgid "Build, install and unpack .ipk packages"
+msgstr "Buat, pasang, dan bongkar paket .ipk"
+
+msgid "CONTENT"
+msgstr "ISI"
+
+msgid "CONTROL / .bb not updated: %s"
+msgstr "CONTROL / .bb tidak diperbarui: %s"
+
+msgid "CONTROL PREVIEW"
+msgstr "PRATINJAU CONTROL"
+
+msgid "CONTROL found"
+msgstr "CONTROL ditemukan"
+
+msgid "Cancel"
+msgstr "Batal"
+
+msgid ""
+"Cannot open the ipk:\n"
+"%s"
+msgstr ""
+"Tidak dapat membuka ipk:\n"
+"%s"
+
+msgid "Change the highlighted setting"
+msgstr "Ubah pengaturan yang dipilih"
+
+msgid "Checks"
+msgstr "Pemeriksaan"
+
+msgid "Choose"
+msgstr "Pilih"
+
+msgid "Choose a folder (e.g. your plugin in Extensions or your GitHub repository), fill in the control fields, add dependencies and scripts: GREEN builds the package."
+msgstr "Pilih folder (mis. plugin Anda di Extensions atau repositori GitHub Anda), isi kolom control, tambahkan dependensi dan skrip: HIJAU membuat paket."
+
+msgid "Choose a package"
+msgstr "Pilih paket"
+
+msgid "Choose the .ipk file"
+msgstr "Pilih berkas .ipk"
+
+msgid "Choose the installed package"
+msgstr "Pilih paket terpasang"
+
+msgid "Clean /tmp"
+msgstr "Bersihkan /tmp"
+
+msgid "Cleaning done."
+msgstr "Pembersihan selesai."
+
+msgid "Clear"
+msgstr "Hapus"
+
+msgid "Clear all"
+msgstr "Hapus semua"
+
+msgid "Clear all fields"
+msgstr "Hapus semua isian"
+
+msgid "Clear all fields?"
+msgstr "Hapus semua isian?"
+
+msgid "Close IPK Maker"
+msgstr "Tutup IPK Maker"
+
+msgid "Configuration files not overwritten on update. Full paths."
+msgstr "Berkas konfigurasi yang tidak ditimpa saat pembaruan. Jalur lengkap."
+
+msgid "Confirm"
+msgstr "Konfirmasi"
+
+msgid "Confirm removal"
+msgstr "Konfirmasi penghapusan"
+
+msgid "Conflicts: opkg refuses to install if present. Replaces: packages replaced (e.g. an old name of the plugin)."
+msgstr "Conflicts: opkg menolak pemasangan jika ada. Replaces: paket yang digantikan (mis. nama lama plugin)."
+
+msgid "Copy the .ipk files to /tmp or to a USB stick / HDD."
+msgstr "Salin berkas .ipk ke /tmp atau ke flashdisk USB / HDD."
+
+msgid "Create a package from a folder on the box"
+msgstr "Buat paket dari folder di receiver"
+
+msgid "DEBUG"
+msgstr "DEBUG"
+
+msgid "DEPENDENCIES"
+msgstr "DEPENDENSI"
+
+msgid "DETAILS"
+msgstr "RINCIAN"
+
+msgid "Debug log"
+msgstr "Log debug"
+
+msgid "Default maintainer"
+msgstr "Pengelola bawaan"
+
+msgid "Delete .ipk/.tar.gz files and the work folder from /tmp"
+msgstr "Hapus berkas .ipk/.tar.gz dan folder kerja dari /tmp"
+
+msgid ""
+"Delete from /tmp:\n"
+"- %d packages/archives (.ipk .tar.gz .tgz)\n"
+"- the work folder %s ?"
+msgstr ""
+"Hapus dari /tmp:\n"
+"- %d paket/arsip (.ipk .tar.gz .tgz)\n"
+"- folder kerja %s ?"
+
+msgid "Delete the line"
+msgstr "Hapus baris"
+
+msgid "Dependencies"
+msgstr "Dependensi"
+
+msgid "Depends not found in the feeds of this box: %s"
+msgstr "Depends tidak ditemukan di feed receiver ini: %s"
+
+msgid "Destination on STB"
+msgstr "Tujuan di receiver"
+
+msgid "Destination on STB: normally / (root). The plugin path inside the ipk is rebuilt from the chosen folder: see the green line."
+msgstr "Tujuan di receiver: biasanya / (root). Jalur plugin di dalam ipk dibangun ulang dari folder yang dipilih: lihat baris hijau."
+
+msgid "Disable"
+msgstr "Nonaktifkan"
+
+msgid "Done"
+msgstr "Selesai"
+
+msgid "Done."
+msgstr "Selesai."
+
+msgid "EXIT"
+msgstr "EXIT"
+
+msgid "EXIT: confirm"
+msgstr "EXIT: konfirmasi"
+
+msgid "Edit"
+msgstr "Edit"
+
+msgid "Edit Depends"
+msgstr "Edit Depends"
+
+msgid "Edit entry"
+msgstr "Edit entri"
+
+msgid "Edit the entry"
+msgstr "Edit entri"
+
+msgid "Edit the highlighted row (folders, lists, choices or the virtual keyboard)"
+msgstr "Edit baris yang dipilih (folder, daftar, pilihan, atau keyboard virtual)"
+
+msgid "Edit the line with the virtual keyboard"
+msgstr "Edit baris dengan keyboard virtual"
+
+msgid "Empty"
+msgstr "Kosong"
+
+msgid "Empty %s ?"
+msgstr "Kosongkan %s ?"
+
+msgid "Enable"
+msgstr "Aktifkan"
+
+msgid ""
+"Error:\n"
+"%s"
+msgstr ""
+"Galat:\n"
+"%s"
+
+msgid "Error: %s"
+msgstr "Galat: %s"
+
+msgid "Exclude .pyc / __pycache__"
+msgstr "Kecualikan .pyc / __pycache__"
+
+msgid "Excluded"
+msgstr "Dikecualikan"
+
+msgid "Exit"
+msgstr "Keluar"
+
+msgid "Extract control, scripts and files to edit them"
+msgstr "Ekstrak control, skrip, dan berkas untuk diedit"
+
+msgid "FILES"
+msgstr "BERKAS"
+
+msgid "Files"
+msgstr "Berkas"
+
+msgid "Folder"
+msgstr "Folder"
+
+msgid "Folder on the box (plugin folder or GitHub repository)"
+msgstr "Folder di receiver (folder plugin atau repositori GitHub)"
+
+msgid "Folder to package"
+msgstr "Folder yang akan dipaketkan"
+
+msgid "Folder where .ipk files are unpacked (Unpack). OK empties it."
+msgstr "Folder tempat .ipk dibongkar (Bongkar). OK mengosongkannya."
+
+msgid "Folder where built and repacked .ipk files are saved."
+msgstr "Folder tempat .ipk yang dibuat dan dipaket ulang disimpan."
+
+msgid "Folder where the .ipk files are saved, default maintainer for new packages, .pyc exclusion, debug log for error reports."
+msgstr "Folder penyimpanan .ipk, pengelola bawaan untuk paket baru, pengecualian .pyc, log debug untuk laporan galat."
+
+msgid "Folder with the .ipk files"
+msgstr "Folder berisi berkas .ipk"
+
+msgid "Folders, default maintainer, debug log"
+msgstr "Folder, pengelola bawaan, log debug"
+
+msgid "Forced install"
+msgstr "Pasang paksa"
+
+msgid "Forced install (reinstall, overwrite, downgrade)"
+msgstr "Pasang paksa (pasang ulang, timpa, turunkan versi)"
+
+msgid "Forced removal"
+msgstr "Hapus paksa"
+
+msgid "Forced removal, even if other packages depend on it"
+msgstr "Hapus paksa, meskipun paket lain bergantung padanya"
+
+msgid "Free /tmp"
+msgstr "Ruang /tmp"
+
+msgid "From /tmp, USB or HDD - several files at once"
+msgstr "Dari /tmp, USB, atau HDD - beberapa berkas sekaligus"
+
+msgid "GENERAL"
+msgstr "UMUM"
+
+msgid "GREEN"
+msgstr "HIJAU"
+
+msgid "GREEN / OK: load the package in Build."
+msgstr "HIJAU / OK: muat paket ke Buat."
+
+msgid ""
+"GREEN builds the ipk now in %s.\n"
+"BLUE opens it in Build to change version, fields or scripts first."
+msgstr ""
+"HIJAU membuat ipk sekarang di %s.\n"
+"BIRU membukanya di Buat untuk mengubah versi, isian, atau skrip terlebih dahulu."
+
+msgid "GREEN removes with opkg: you can choose to delete the plugin folder left behind too. BLUE forces the removal even if other packages depend on it."
+msgstr "HIJAU menghapus dengan opkg: Anda juga bisa menghapus folder plugin yang tersisa. BIRU memaksa penghapusan meskipun paket lain bergantung padanya."
+
+msgid "GREEN: new line below"
+msgstr "HIJAU: baris baru di bawah"
+
+msgid "GREEN: select the highlighted folder (or the current one)"
+msgstr "HIJAU: pilih folder yang disorot (atau folder saat ini)"
+
+msgid "Help"
+msgstr "Bantuan"
+
+msgid "Image"
+msgstr "Image"
+
+msgid "Install"
+msgstr "Pasang"
+
+msgid "Install / Unpack"
+msgstr "Pasang / Bongkar"
+
+msgid "Install IPK"
+msgstr "Pasang IPK"
+
+msgid "Install path on box"
+msgstr "Jalur pemasangan di receiver"
+
+msgid "Install the marked packages, or the highlighted one"
+msgstr "Pasang paket yang ditandai, atau yang disorot"
+
+msgid "Installed package"
+msgstr "Paket terpasang"
+
+msgid "Installing"
+msgstr "Memasang"
+
+msgid "LAST BUILT PACKAGES"
+msgstr "PAKET TERAKHIR DIBUAT"
+
+msgid "LEFT / RIGHT"
+msgstr "KIRI / KANAN"
+
+msgid "LEFT/RIGHT choose the script, OK: enable/disable, view/edit, back to default. preinst/postinst: before/after install, prerm/postrm: before/after removal. ON* = custom text."
+msgstr "KIRI/KANAN memilih skrip, OK: aktif/nonaktif, lihat/edit, kembali ke bawaan. preinst/postinst: sebelum/sesudah pemasangan, prerm/postrm: sebelum/sesudah penghapusan. ON* = teks sendiri."
+
+msgid "Leaves .pyc, .pyo and __pycache__ out of the packages: the box rebuilds them."
+msgstr "Tidak menyertakan .pyc, .pyo, dan __pycache__ dalam paket: receiver membuatnya ulang."
+
+msgid "License (GPL, MIT... or type your own) and project page (e.g. GitHub)."
+msgstr "Lisensi (GPL, MIT... atau ketik sendiri) dan halaman proyek (mis. GitHub)."
+
+msgid "Line %d"
+msgstr "Baris %d"
+
+msgid "Lists the .ipk packages and .tar.gz archives found in /tmp and on the drives. Mark with OK, GREEN installs, YELLOW forces the install."
+msgstr "Menampilkan paket .ipk dan arsip .tar.gz yang ada di /tmp dan di drive. Tandai dengan OK, HIJAU memasang, KUNING memaksa pemasangan."
+
+msgid "Load a .sh file from the box..."
+msgstr "Muat berkas .sh dari receiver..."
+
+msgid "Load a .sh file, clear all"
+msgstr "Muat berkas .sh, hapus semua"
+
+msgid "Load profile"
+msgstr "Muat profil"
+
+msgid "Load script %s"
+msgstr "Muat skrip %s"
+
+msgid "Local feed"
+msgstr "Feed lokal"
+
+msgid "MENU = profiles"
+msgstr "MENU = profil"
+
+msgid "Mark / unmark the package (several at once)"
+msgstr "Tandai / batal tandai paket (beberapa sekaligus)"
+
+msgid "More..."
+msgstr "Lainnya..."
+
+msgid "Move between the rows"
+msgstr "Berpindah antar baris"
+
+msgid "NOT in the feeds"
+msgstr "TIDAK ada di feed"
+
+msgid "New entry"
+msgstr "Entri baru"
+
+msgid "New line"
+msgstr "Baris baru"
+
+msgid "New line below"
+msgstr "Baris baru di bawah"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "No packages found"
+msgstr "Tidak ada paket ditemukan"
+
+msgid "No saved profiles."
+msgstr "Tidak ada profil tersimpan."
+
+msgid "No templates found in %s"
+msgstr "Tidak ada templat di %s"
+
+msgid "OE: the OE version (e.g. 2.0). Source: the package name without the version, filled in automatically."
+msgstr "OE: versi OE (mis. 2.0). Source: nama paket tanpa versi, diisi otomatis."
+
+msgid "OFF"
+msgstr "OFF"
+
+msgid "OK = edit"
+msgstr "OK = edit"
+
+msgid "OK = mark"
+msgstr "OK = tandai"
+
+msgid ""
+"OK: edit the highlighted entry.\n"
+"GREEN: type a name.\n"
+"YELLOW: choose among the installed packages.\n"
+"RED: remove the entry.\n"
+"BLUE or EXIT: confirm.\n"
+"\n"
+"Optional version, e.g.\n"
+"enigma2 (>= 2.0)"
+msgstr ""
+"OK: edit entri yang dipilih.\n"
+"HIJAU: ketik nama.\n"
+"KUNING: pilih dari paket terpasang.\n"
+"MERAH: hapus entri.\n"
+"BIRU atau EXIT: konfirmasi.\n"
+"\n"
+"Versi opsional, mis.\n"
+"enigma2 (>= 2.0)"
+
+msgid "OK: edit the line"
+msgstr "OK: edit baris"
+
+msgid "OK: open folder"
+msgstr "OK: buka folder"
+
+msgid "OK: open folders and choose the file"
+msgstr "OK: buka folder dan pilih berkas"
+
+msgid "ON"
+msgstr "ON"
+
+msgid "Only .ipk files can be unpacked."
+msgstr "Hanya berkas .ipk yang bisa dibongkar."
+
+msgid "Open"
+msgstr "Buka"
+
+msgid "Open in Build"
+msgstr "Buka di Buat"
+
+msgid "Open it in Build to change it before building"
+msgstr "Buka di Buat untuk mengubah sebelum dibuat"
+
+msgid "Open the folder (or choose the file)"
+msgstr "Buka folder (atau pilih berkas)"
+
+msgid "Open the highlighted function"
+msgstr "Buka fungsi yang dipilih"
+
+msgid "Other (type it)..."
+msgstr "Lainnya (ketik)..."
+
+msgid "Output .ipk"
+msgstr "Keluaran .ipk"
+
+msgid "Output folder"
+msgstr "Folder keluaran"
+
+msgid "PACKAGE"
+msgstr "PAKET"
+
+msgid ""
+"Package built:\n"
+"%s\n"
+"\n"
+"Size: %s"
+msgstr ""
+"Paket dibuat:\n"
+"%s\n"
+"\n"
+"Ukuran: %s"
+
+msgid "Package name: %s"
+msgstr "Nama paket: %s"
+
+msgid "Package name: only lowercase, digits and . + -  e.g. enigma2-plugin-extensions-myplugin"
+msgstr "Nama paket: hanya huruf kecil, angka, dan . + -  mis. enigma2-plugin-extensions-pluginku"
+
+msgid ""
+"Package rebuilt:\n"
+"%s\n"
+"\n"
+"Size: %s"
+msgstr ""
+"Paket dibuat ulang:\n"
+"%s\n"
+"\n"
+"Ukuran: %s"
+
+msgid "Package version. OK proposes the last built one +1. No spaces or '_'."
+msgstr "Versi paket. OK mengusulkan versi terakhir +1. Tanpa spasi atau '_'."
+
+msgid ""
+"Packages and Packages.gz written\n"
+"%d packages in %s"
+msgstr ""
+"Packages dan Packages.gz ditulis\n"
+"%d paket di %s"
+
+msgid "Packages installed by opkg before yours. A version is allowed: enigma2 (>= 2.0)"
+msgstr "Paket yang dipasang opkg sebelum paket Anda. Versi boleh ditulis: enigma2 (>= 2.0)"
+
+msgid "Page up / down"
+msgstr "Halaman atas / bawah"
+
+msgid "Parent folder"
+msgstr "Folder induk"
+
+msgid "Plugin type: %s"
+msgstr "Jenis plugin: %s"
+
+msgid "Plugins only"
+msgstr "Hanya plugin"
+
+msgid "Profile saved: %s"
+msgstr "Profil disimpan: %s"
+
+msgid "Propose %s"
+msgstr "Usulkan %s"
+
+msgid "RED"
+msgstr "MERAH"
+
+msgid "RED / EXIT"
+msgstr "MERAH / EXIT"
+
+msgid "RELATIONS"
+msgstr "RELASI"
+
+msgid "Rebuild the .ipk of the highlighted package now"
+msgstr "Buat ulang .ipk paket yang dipilih sekarang"
+
+msgid "Rebuild the ipk of a plugin already on the box (backup)"
+msgstr "Buat ulang ipk plugin yang sudah terpasang di receiver (cadangan)"
+
+msgid "Rebuilds the package of an installed plugin from the opkg data: files, control and scripts. Useful as a backup before updating."
+msgstr "Membuat ulang paket plugin terpasang dari data opkg: berkas, control, dan skrip. Berguna sebagai cadangan sebelum memperbarui."
+
+msgid "Recommends: installed when available. Provides: virtual names given by the package."
+msgstr "Recommends: dipasang jika tersedia. Provides: nama virtual yang disediakan paket."
+
+msgid "Remove"
+msgstr "Hapus"
+
+msgid "Remove %s"
+msgstr "Hapus %s"
+
+msgid "Remove and also delete %s"
+msgstr "Hapus dan juga hapus %s"
+
+msgid "Remove package"
+msgstr "Hapus paket"
+
+msgid "Remove the entry"
+msgstr "Hapus entri"
+
+msgid "Remove the package (you can also delete the plugin folder left)"
+msgstr "Hapus paket (Anda juga bisa menghapus folder plugin yang tersisa)"
+
+msgid "Removing"
+msgstr "Menghapus"
+
+msgid "Repack"
+msgstr "Paket ulang"
+
+msgid "Repack an installed package"
+msgstr "Paket ulang paket terpasang"
+
+msgid ""
+"Repository updated:\n"
+"%s\n"
+"%s"
+msgstr ""
+"Repositori diperbarui:\n"
+"%s\n"
+"%s"
+
+msgid "Restart the Enigma2 GUI now?"
+msgstr "Mulai ulang GUI Enigma2 sekarang?"
+
+msgid "SCRIPTS"
+msgstr "SKRIP"
+
+msgid "SELECTED PACKAGE"
+msgstr "PAKET TERPILIH"
+
+msgid "SOURCE"
+msgstr "SUMBER"
+
+msgid "Save / load a profile, clear all fields"
+msgstr "Simpan / muat profil, hapus semua isian"
+
+msgid "Save profile"
+msgstr "Simpan profil"
+
+msgid "Script included / not included / included with your own text"
+msgstr "Skrip disertakan / tidak disertakan / disertakan dengan teks sendiri"
+
+msgid "Script: %s"
+msgstr "Skrip: %s"
+
+msgid "Scripts"
+msgstr "Skrip"
+
+msgid "Scripts: enable/disable, edit, templates"
+msgstr "Skrip: aktif/nonaktif, edit, templat"
+
+msgid "Section: category in the feed (extra, softcams, picons...). Priority: usually optional."
+msgstr "Section: kategori di feed (extra, softcams, picons...). Priority: biasanya optional."
+
+msgid "Select"
+msgstr "Pilih"
+
+msgid "Select the highlighted folder, or the current one"
+msgstr "Pilih folder yang disorot, atau folder saat ini"
+
+msgid "Settings"
+msgstr "Pengaturan"
+
+msgid "Short description, shown by the plugin managers."
+msgstr "Deskripsi singkat, ditampilkan oleh pengelola plugin."
+
+msgid "Show all"
+msgstr "Tampilkan semua"
+
+msgid "Show all packages / plugins only"
+msgstr "Tampilkan semua paket / hanya plugin"
+
+msgid "Shows the debug log. GREEN clears it."
+msgstr "Menampilkan log debug. HIJAU mengosongkannya."
+
+msgid "Stay here"
+msgstr "Tetap di sini"
+
+msgid "Switch Yes / No"
+msgstr "Ganti Ya / Tidak"
+
+msgid "THIS BOX"
+msgstr "RECEIVER INI"
+
+msgid "Templates"
+msgstr "Templat"
+
+msgid "Templates (scripts/ folder of the plugin and /etc/enigma2/ipkmaker/scripts)"
+msgstr "Templat (folder scripts/ plugin dan /etc/enigma2/ipkmaker/scripts)"
+
+msgid "Templates for %s"
+msgstr "Templat untuk %s"
+
+msgid "The log is empty. Enable it in Settings."
+msgstr "Log kosong. Aktifkan di Pengaturan."
+
+msgid "This help"
+msgstr "Bantuan ini"
+
+msgid "Type a new entry"
+msgstr "Ketik entri baru"
+
+msgid "Type it..."
+msgstr "Ketik..."
+
+msgid "UP / DOWN"
+msgstr "ATAS / BAWAH"
+
+msgid ""
+"Unexpected error:\n"
+"%s\n"
+"\n"
+"Enable the debug log in Settings and send %s to report it."
+msgstr ""
+"Galat tak terduga:\n"
+"%s\n"
+"\n"
+"Aktifkan log debug di Pengaturan dan kirim %s untuk melaporkannya."
+
+msgid "Uninstall with opkg and clean leftovers"
+msgstr "Copot dengan opkg dan bersihkan sisa"
+
+msgid "Uninstalls a package with opkg. On request it also deletes the plugin folder left behind (e.g. .pyc files or settings)."
+msgstr "Mencopot paket dengan opkg. Bila diminta, juga menghapus folder plugin yang tersisa (mis. berkas .pyc atau pengaturan)."
+
+msgid "Unpack"
+msgstr "Bongkar"
+
+msgid "Unpack IPK"
+msgstr "Bongkar IPK"
+
+msgid "Unpack the .ipk into the work folder, then open it in Build"
+msgstr "Bongkar .ipk ke folder kerja, lalu buka di Buat"
+
+msgid ""
+"Unpacked into:\n"
+"%s"
+msgstr ""
+"Dibongkar ke:\n"
+"%s"
+
+msgid "Unpacks an .ipk into a work folder with CONTROL/ and the files. From there you can open it in Build, change it and rebuild the package."
+msgstr "Membongkar .ipk ke folder kerja dengan CONTROL/ dan berkasnya. Dari sana Anda bisa membukanya di Buat, mengubahnya, dan membuat ulang paket."
+
+msgid "Unreadable package: %s"
+msgstr "Paket tidak terbaca: %s"
+
+msgid "Update CONTROL/ and .bb in the repository"
+msgstr "Perbarui CONTROL/ dan .bb di repositori"
+
+msgid "Use a PC or the console to see its content."
+msgstr "Gunakan PC atau konsol untuk melihat isinya."
+
+msgid "Version"
+msgstr "Versi"
+
+msgid "View / edit"
+msgstr "Lihat / edit"
+
+msgid "View debug log"
+msgstr "Lihat log debug"
+
+msgid "WORK"
+msgstr "KERJA"
+
+msgid "Warnings:"
+msgstr "Peringatan:"
+
+msgid "What do you want to package?"
+msgstr "Apa yang ingin Anda paketkan?"
+
+msgid "What to package. OK: a folder on the box (your plugin folder or your GitHub repository with usr/...), an existing .ipk to edit, or an installed package."
+msgstr "Apa yang dipaketkan. OK: folder di receiver (folder plugin Anda atau repositori GitHub Anda dengan usr/...), .ipk yang sudah ada untuk diedit, atau paket terpasang."
+
+msgid "When the source is a repository (usr/... with or without CONTROL/), after each build CONTROL/control, the enabled scripts and the .bb recipe are written there (an existing .bb only gets the new version). A backup of the old CONTROL/ goes to the work folder."
+msgstr "Jika sumbernya repositori (usr/... dengan atau tanpa CONTROL/), setelah setiap pembuatan CONTROL/control, skrip yang aktif, dan resep .bb ditulis ke sana (.bb yang sudah ada hanya mendapat versi baru). Cadangan CONTROL/ lama disimpan di folder kerja."
+
+msgid "Which field?"
+msgstr "Isian yang mana?"
+
+msgid "Work folder"
+msgstr "Folder kerja"
+
+msgid "Write Packages and Packages.gz for a folder"
+msgstr "Tulis Packages dan Packages.gz untuk sebuah folder"
+
+msgid "Writes actions and errors to %s. Turn it on and send that file to report a problem."
+msgstr "Menulis tindakan dan galat ke %s. Nyalakan dan kirim berkas itu untuk melaporkan masalah."
+
+msgid "Writes the Packages / Packages.gz index of a folder of .ipk files, to use it as a personal opkg feed (e.g. on GitHub)."
+msgstr "Menulis indeks Packages / Packages.gz dari folder berisi berkas .ipk, untuk dipakai sebagai feed opkg pribadi (mis. di GitHub)."
+
+msgid "YELLOW"
+msgstr "KUNING"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "archive, extracted in /"
+msgstr "arsip, diekstrak ke /"
+
+msgid "build, install and unpack packages"
+msgstr "buat, pasang, dan bongkar paket"
+
+msgid "empty"
+msgstr "kosong"
+
+msgid "empty: GREEN to add"
+msgstr "kosong: HIJAU untuk menambah"
+
+msgid "empty: the script will not be included. YELLOW: templates, GREEN: new line"
+msgstr "kosong: skrip tidak akan disertakan. KUNING: templat, HIJAU: baris baru"
+
+msgid "from the feed"
+msgstr "dari feed"
+
+msgid "installed"
+msgstr "terpasang"
+
+msgid "installed: %s -> update"
+msgstr "terpasang: %s -> pembaruan"
+
+msgid "last built: %s"
+msgstr "terakhir dibuat: %s"
+
+msgid "long scripts: write them on a PC and load them as .sh"
+msgstr "skrip panjang: tulis di PC dan muat sebagai .sh"
+
+msgid "no dependencies"
+msgstr "tanpa dependensi"
+
+msgid "none"
+msgstr "tidak ada"
+
+msgid "not installed"
+msgstr "tidak terpasang"
+
+msgid "off"
+msgstr "mati"
+
+msgid "on, custom"
+msgstr "nyala, sendiri"
+
+msgid "on, default"
+msgstr "nyala, bawaan"
+
+msgid "opkg info"
+msgstr "info opkg"
+
+msgid "press OK to choose"
+msgstr "tekan OK untuk memilih"
+
+msgid "repository tree"
+msgstr "pohon repositori"
+
+msgid "root"
+msgstr "root"
+
+msgid "same version already installed"
+msgstr "versi yang sama sudah terpasang"
+
+msgid "scripts CRLF -> LF, owner root"
+msgstr "skrip CRLF -> LF, pemilik root"
+
+msgid "scripts LF, owner root: ok"
+msgstr "skrip LF, pemilik root: ok"
+
+msgid "this box"
+msgstr "receiver ini"
+
+msgid "to install (run opkg update)"
+msgstr "perlu dipasang (jalankan opkg update)"
+
+msgid "unknown"
+msgstr "tidak diketahui"
+
+msgid "version %s"
+msgstr "versi %s"

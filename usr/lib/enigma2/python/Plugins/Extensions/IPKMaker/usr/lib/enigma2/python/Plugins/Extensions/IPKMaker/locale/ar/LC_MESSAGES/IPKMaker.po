@@ -1,0 +1,950 @@
+# IPKMaker translations
+msgid ""
+msgstr ""
+"Project-Id-Version: IPKMaker\n"
+"POT-Creation-Date: 2026-12-21 19:03+0000\n"
+"PO-Revision-Date: 2026-12-21 20:00+0000\n"
+"Last-Translator: Lululla\n"
+"Language-Team: Lululla\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%d .pyc / __pycache__"
+msgstr "%d .pyc / __pycache__"
+
+msgid "%d entries"
+msgstr "%d إدخالات"
+
+msgid "%d files"
+msgstr "%d ملفات"
+
+msgid "%d installed packages"
+msgstr "%d حزم مثبتة"
+
+msgid "%d lines"
+msgstr "%d أسطر"
+
+msgid "%d marked"
+msgstr "%d محدد"
+
+msgid "%d plugin packages"
+msgstr "%d حزم إضافات"
+
+msgid ""
+"%s is already installed on the box.\n"
+"Scripts taken from %s: %s"
+msgstr ""
+"%s مثبت بالفعل على الجهاز.\n"
+"السكربتات مأخوذة من %s: %s"
+
+msgid "'all' for Python-only plugins. For compiled binaries: the box architecture. LEFT/RIGHT change it, OK shows the full list or lets you type one."
+msgstr "'all' لإضافات بايثون فقط. للبرامج المترجمة: معمارية الجهاز. يسار/يمين لتغييرها، OK يعرض القائمة كاملة أو يتيح كتابتها."
+
+msgid "(OK = empty)"
+msgstr "(OK = إفراغ)"
+
+msgid "* = required"
+msgstr "* = إلزامي"
+
+msgid "+ From installed"
+msgstr "+ من المثبتة"
+
+msgid "+ Line"
+msgstr "+ سطر"
+
+msgid "+ Type"
+msgstr "+ كتابة"
+
+msgid "- Line"
+msgstr "- سطر"
+
+msgid "- Remove"
+msgstr "- إزالة"
+
+msgid "... %d more"
+msgstr "... %d أخرى"
+
+msgid "/  (root, recommended)"
+msgstr "/  (الجذر، موصى به)"
+
+msgid "Add an installed package"
+msgstr "إضافة حزمة مثبتة"
+
+msgid "An existing .ipk (unpacked to edit it)"
+msgstr "ملف .ipk موجود (يُفك لتعديله)"
+
+msgid "An installed package"
+msgstr "حزمة مثبتة"
+
+msgid "Architecture"
+msgstr "المعمارية"
+
+msgid "Architecture: change it. Scripts: choose the script"
+msgstr "المعمارية: تغييرها. السكربتات: اختيار السكربت"
+
+msgid "Archive: extracted in the root / of the box."
+msgstr "أرشيف: يُستخرج في الجذر / للجهاز."
+
+msgid "Author proposed for new packages, e.g. Name <mail@domain.com>"
+msgstr "المؤلف المقترح للحزم الجديدة، مثل الاسم <mail@domain.com>"
+
+msgid "Author, e.g. Name <mail@domain.com>. The default is set in Settings."
+msgstr "المؤلف، مثل الاسم <mail@domain.com>. القيمة الافتراضية تُضبط في الإعدادات."
+
+msgid "BLUE"
+msgstr "الأزرق"
+
+msgid "BLUE / EXIT"
+msgstr "الأزرق / EXIT"
+
+msgid "BLUE Unpack: extracts into %s with CONTROL/ and the files. Then you can open it in Build, change it and rebuild the ipk."
+msgstr "الأزرق فك: يستخرج إلى %s مع CONTROL/ والملفات. بعد ذلك يمكنك فتحه في الإنشاء وتعديله وإعادة إنشاء ipk."
+
+msgid "Back"
+msgstr "رجوع"
+
+msgid "Back (the fields are kept for next time)"
+msgstr "رجوع (تُحفظ الحقول للمرة القادمة)"
+
+msgid "Back to the default script"
+msgstr "العودة إلى السكربت الافتراضي"
+
+msgid "Bookmarks"
+msgstr "المفضلة"
+
+msgid "Bookmarks: /tmp, hdd, usb, Extensions, /etc/enigma2..."
+msgstr "المفضلة: /tmp, hdd, usb, Extensions, /etc/enigma2..."
+
+msgid "Browse"
+msgstr "استعراض"
+
+msgid "Browse the box folders..."
+msgstr "استعراض مجلدات الجهاز..."
+
+msgid "Build"
+msgstr "إنشاء"
+
+msgid "Build IPK"
+msgstr "إنشاء IPK"
+
+msgid ""
+"Build failed:\n"
+"%s"
+msgstr ""
+"فشل الإنشاء:\n"
+"%s"
+
+msgid "Build the .ipk in the output folder"
+msgstr "إنشاء ملف .ipk في مجلد الإخراج"
+
+msgid "Build, install and unpack .ipk packages"
+msgstr "إنشاء وتثبيت وفك حزم .ipk"
+
+msgid "CONTENT"
+msgstr "المحتوى"
+
+msgid "CONTROL / .bb not updated: %s"
+msgstr "لم يتم تحديث CONTROL / .bb: %s"
+
+msgid "CONTROL PREVIEW"
+msgstr "معاينة CONTROL"
+
+msgid "CONTROL found"
+msgstr "تم العثور على CONTROL"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid ""
+"Cannot open the ipk:\n"
+"%s"
+msgstr ""
+"تعذر فتح ipk:\n"
+"%s"
+
+msgid "Change the highlighted setting"
+msgstr "تغيير الإعداد المحدد"
+
+msgid "Checks"
+msgstr "الفحوصات"
+
+msgid "Choose"
+msgstr "اختيار"
+
+msgid "Choose a folder (e.g. your plugin in Extensions or your GitHub repository), fill in the control fields, add dependencies and scripts: GREEN builds the package."
+msgstr "اختر مجلدًا (مثل إضافتك في Extensions أو مستودعك على GitHub)، واملأ حقول control، وأضف التبعيات والسكربتات: الأخضر ينشئ الحزمة."
+
+msgid "Choose a package"
+msgstr "اختيار حزمة"
+
+msgid "Choose the .ipk file"
+msgstr "اختيار ملف .ipk"
+
+msgid "Choose the installed package"
+msgstr "اختيار الحزمة المثبتة"
+
+msgid "Clean /tmp"
+msgstr "تنظيف /tmp"
+
+msgid "Cleaning done."
+msgstr "اكتمل التنظيف."
+
+msgid "Clear"
+msgstr "مسح"
+
+msgid "Clear all"
+msgstr "مسح الكل"
+
+msgid "Clear all fields"
+msgstr "مسح جميع الحقول"
+
+msgid "Clear all fields?"
+msgstr "مسح جميع الحقول؟"
+
+msgid "Close IPK Maker"
+msgstr "إغلاق IPK Maker"
+
+msgid "Configuration files not overwritten on update. Full paths."
+msgstr "ملفات إعدادات لا تُستبدل عند التحديث. مسارات كاملة."
+
+msgid "Confirm"
+msgstr "تأكيد"
+
+msgid "Confirm removal"
+msgstr "تأكيد الإزالة"
+
+msgid "Conflicts: opkg refuses to install if present. Replaces: packages replaced (e.g. an old name of the plugin)."
+msgstr "Conflicts: يرفض opkg التثبيت إذا كانت موجودة. Replaces: الحزم المستبدلة (مثل اسم قديم للإضافة)."
+
+msgid "Copy the .ipk files to /tmp or to a USB stick / HDD."
+msgstr "انسخ ملفات .ipk إلى /tmp أو إلى ذاكرة USB / قرص HDD."
+
+msgid "Create a package from a folder on the box"
+msgstr "إنشاء حزمة من مجلد على الجهاز"
+
+msgid "DEBUG"
+msgstr "تصحيح"
+
+msgid "DEPENDENCIES"
+msgstr "التبعيات"
+
+msgid "DETAILS"
+msgstr "التفاصيل"
+
+msgid "Debug log"
+msgstr "سجل التصحيح"
+
+msgid "Default maintainer"
+msgstr "المشرف الافتراضي"
+
+msgid "Delete .ipk/.tar.gz files and the work folder from /tmp"
+msgstr "حذف ملفات .ipk/.tar.gz ومجلد العمل من /tmp"
+
+msgid ""
+"Delete from /tmp:\n"
+"- %d packages/archives (.ipk .tar.gz .tgz)\n"
+"- the work folder %s ?"
+msgstr ""
+"حذف من /tmp:\n"
+"- %d حزم/أرشيفات (.ipk .tar.gz .tgz)\n"
+"- مجلد العمل %s ؟"
+
+msgid "Delete the line"
+msgstr "حذف السطر"
+
+msgid "Dependencies"
+msgstr "التبعيات"
+
+msgid "Depends not found in the feeds of this box: %s"
+msgstr "Depends غير موجودة في مصادر هذا الجهاز: %s"
+
+msgid "Destination on STB"
+msgstr "الوجهة على الجهاز"
+
+msgid "Destination on STB: normally / (root). The plugin path inside the ipk is rebuilt from the chosen folder: see the green line."
+msgstr "الوجهة على الجهاز: عادةً / (الجذر). يُعاد بناء مسار الإضافة داخل ipk من المجلد المختار: انظر السطر الأخضر."
+
+msgid "Disable"
+msgstr "تعطيل"
+
+msgid "Done"
+msgstr "تم"
+
+msgid "Done."
+msgstr "تم."
+
+msgid "EXIT"
+msgstr "EXIT"
+
+msgid "EXIT: confirm"
+msgstr "EXIT: تأكيد"
+
+msgid "Edit"
+msgstr "تعديل"
+
+msgid "Edit Depends"
+msgstr "تعديل Depends"
+
+msgid "Edit entry"
+msgstr "تعديل الإدخال"
+
+msgid "Edit the entry"
+msgstr "تعديل الإدخال"
+
+msgid "Edit the highlighted row (folders, lists, choices or the virtual keyboard)"
+msgstr "تعديل الصف المحدد (مجلدات، قوائم، خيارات أو لوحة المفاتيح الافتراضية)"
+
+msgid "Edit the line with the virtual keyboard"
+msgstr "تعديل السطر بلوحة المفاتيح الافتراضية"
+
+msgid "Empty"
+msgstr "فارغ"
+
+msgid "Empty %s ?"
+msgstr "إفراغ %s ؟"
+
+msgid "Enable"
+msgstr "تفعيل"
+
+msgid ""
+"Error:\n"
+"%s"
+msgstr ""
+"خطأ:\n"
+"%s"
+
+msgid "Error: %s"
+msgstr "خطأ: %s"
+
+msgid "Exclude .pyc / __pycache__"
+msgstr "استبعاد .pyc / __pycache__"
+
+msgid "Excluded"
+msgstr "مستبعد"
+
+msgid "Exit"
+msgstr "خروج"
+
+msgid "Extract control, scripts and files to edit them"
+msgstr "استخراج control والسكربتات والملفات لتعديلها"
+
+msgid "FILES"
+msgstr "الملفات"
+
+msgid "Files"
+msgstr "الملفات"
+
+msgid "Folder"
+msgstr "المجلد"
+
+msgid "Folder on the box (plugin folder or GitHub repository)"
+msgstr "مجلد على الجهاز (مجلد الإضافة أو مستودع GitHub)"
+
+msgid "Folder to package"
+msgstr "المجلد المراد حزمه"
+
+msgid "Folder where .ipk files are unpacked (Unpack). OK empties it."
+msgstr "المجلد الذي تُفك فيه ملفات .ipk (فك). OK يفرغه."
+
+msgid "Folder where built and repacked .ipk files are saved."
+msgstr "المجلد الذي تُحفظ فيه ملفات .ipk المنشأة والمعاد حزمها."
+
+msgid "Folder where the .ipk files are saved, default maintainer for new packages, .pyc exclusion, debug log for error reports."
+msgstr "مجلد حفظ ملفات .ipk، المشرف الافتراضي للحزم الجديدة، استبعاد .pyc، سجل التصحيح للإبلاغ عن الأخطاء."
+
+msgid "Folder with the .ipk files"
+msgstr "المجلد الذي يحتوي على ملفات .ipk"
+
+msgid "Folders, default maintainer, debug log"
+msgstr "المجلدات، المشرف الافتراضي، سجل التصحيح"
+
+msgid "Forced install"
+msgstr "تثبيت إجباري"
+
+msgid "Forced install (reinstall, overwrite, downgrade)"
+msgstr "تثبيت إجباري (إعادة تثبيت، استبدال، إصدار أقدم)"
+
+msgid "Forced removal"
+msgstr "إزالة إجبارية"
+
+msgid "Forced removal, even if other packages depend on it"
+msgstr "إزالة إجبارية حتى لو كانت حزم أخرى تعتمد عليها"
+
+msgid "Free /tmp"
+msgstr "المساحة الحرة /tmp"
+
+msgid "From /tmp, USB or HDD - several files at once"
+msgstr "من /tmp أو USB أو HDD - عدة ملفات معًا"
+
+msgid "GENERAL"
+msgstr "عام"
+
+msgid "GREEN"
+msgstr "الأخضر"
+
+msgid "GREEN / OK: load the package in Build."
+msgstr "الأخضر / OK: تحميل الحزمة في الإنشاء."
+
+msgid ""
+"GREEN builds the ipk now in %s.\n"
+"BLUE opens it in Build to change version, fields or scripts first."
+msgstr ""
+"الأخضر ينشئ ipk الآن في %s.\n"
+"الأزرق يفتحها في الإنشاء لتغيير الإصدار أو الحقول أو السكربتات أولًا."
+
+msgid "GREEN removes with opkg: you can choose to delete the plugin folder left behind too. BLUE forces the removal even if other packages depend on it."
+msgstr "الأخضر يزيل باستخدام opkg: يمكنك أيضًا حذف مجلد الإضافة المتبقي. الأزرق يفرض الإزالة حتى لو كانت حزم أخرى تعتمد عليها."
+
+msgid "GREEN: new line below"
+msgstr "الأخضر: سطر جديد بالأسفل"
+
+msgid "GREEN: select the highlighted folder (or the current one)"
+msgstr "الأخضر: اختيار المجلد المحدد (أو الحالي)"
+
+msgid "Help"
+msgstr "مساعدة"
+
+msgid "Image"
+msgstr "الصورة"
+
+msgid "Install"
+msgstr "تثبيت"
+
+msgid "Install / Unpack"
+msgstr "تثبيت / فك"
+
+msgid "Install IPK"
+msgstr "تثبيت IPK"
+
+msgid "Install path on box"
+msgstr "مسار التثبيت على الجهاز"
+
+msgid "Install the marked packages, or the highlighted one"
+msgstr "تثبيت الحزم المحددة أو الحزمة المظللة"
+
+msgid "Installed package"
+msgstr "الحزمة المثبتة"
+
+msgid "Installing"
+msgstr "جارٍ التثبيت"
+
+msgid "LAST BUILT PACKAGES"
+msgstr "آخر الحزم المنشأة"
+
+msgid "LEFT / RIGHT"
+msgstr "يسار / يمين"
+
+msgid "LEFT/RIGHT choose the script, OK: enable/disable, view/edit, back to default. preinst/postinst: before/after install, prerm/postrm: before/after removal. ON* = custom text."
+msgstr "يسار/يمين لاختيار السكربت، OK: تفعيل/تعطيل، عرض/تعديل، العودة للافتراضي. preinst/postinst: قبل/بعد التثبيت، prerm/postrm: قبل/بعد الإزالة. ON* = نص مخصص."
+
+msgid "Leaves .pyc, .pyo and __pycache__ out of the packages: the box rebuilds them."
+msgstr "يستبعد .pyc و .pyo و __pycache__ من الحزم: الجهاز يعيد إنشاءها."
+
+msgid "License (GPL, MIT... or type your own) and project page (e.g. GitHub)."
+msgstr "الترخيص (GPL، MIT... أو اكتب ترخيصك) وصفحة المشروع (مثل GitHub)."
+
+msgid "Line %d"
+msgstr "السطر %d"
+
+msgid "Lists the .ipk packages and .tar.gz archives found in /tmp and on the drives. Mark with OK, GREEN installs, YELLOW forces the install."
+msgstr "يعرض حزم .ipk وأرشيفات .tar.gz الموجودة في /tmp وعلى الأقراص. حدد بـ OK، الأخضر يثبت، الأصفر يفرض التثبيت."
+
+msgid "Load a .sh file from the box..."
+msgstr "تحميل ملف .sh من الجهاز..."
+
+msgid "Load a .sh file, clear all"
+msgstr "تحميل ملف .sh، مسح الكل"
+
+msgid "Load profile"
+msgstr "تحميل ملف تعريف"
+
+msgid "Load script %s"
+msgstr "تحميل السكربت %s"
+
+msgid "Local feed"
+msgstr "مصدر محلي"
+
+msgid "MENU = profiles"
+msgstr "MENU = ملفات التعريف"
+
+msgid "Mark / unmark the package (several at once)"
+msgstr "تحديد / إلغاء تحديد الحزمة (عدة حزم معًا)"
+
+msgid "More..."
+msgstr "المزيد..."
+
+msgid "Move between the rows"
+msgstr "التنقل بين الصفوف"
+
+msgid "NOT in the feeds"
+msgstr "غير موجودة في المصادر"
+
+msgid "New entry"
+msgstr "إدخال جديد"
+
+msgid "New line"
+msgstr "سطر جديد"
+
+msgid "New line below"
+msgstr "سطر جديد بالأسفل"
+
+msgid "No"
+msgstr "لا"
+
+msgid "No packages found"
+msgstr "لم يتم العثور على حزم"
+
+msgid "No saved profiles."
+msgstr "لا توجد ملفات تعريف محفوظة."
+
+msgid "No templates found in %s"
+msgstr "لم يتم العثور على قوالب في %s"
+
+msgid "OE: the OE version (e.g. 2.0). Source: the package name without the version, filled in automatically."
+msgstr "OE: إصدار OE (مثل 2.0). Source: اسم الحزمة بدون الإصدار، يُملأ تلقائيًا."
+
+msgid "OFF"
+msgstr "OFF"
+
+msgid "OK = edit"
+msgstr "OK = تعديل"
+
+msgid "OK = mark"
+msgstr "OK = تحديد"
+
+msgid ""
+"OK: edit the highlighted entry.\n"
+"GREEN: type a name.\n"
+"YELLOW: choose among the installed packages.\n"
+"RED: remove the entry.\n"
+"BLUE or EXIT: confirm.\n"
+"\n"
+"Optional version, e.g.\n"
+"enigma2 (>= 2.0)"
+msgstr ""
+"OK: تعديل الإدخال المحدد.\n"
+"الأخضر: كتابة اسم.\n"
+"الأصفر: الاختيار من الحزم المثبتة.\n"
+"الأحمر: إزالة الإدخال.\n"
+"الأزرق أو EXIT: تأكيد.\n"
+"\n"
+"الإصدار اختياري، مثل\n"
+"enigma2 (>= 2.0)"
+
+msgid "OK: edit the line"
+msgstr "OK: تعديل السطر"
+
+msgid "OK: open folder"
+msgstr "OK: فتح المجلد"
+
+msgid "OK: open folders and choose the file"
+msgstr "OK: افتح المجلدات واختر الملف"
+
+msgid "ON"
+msgstr "ON"
+
+msgid "Only .ipk files can be unpacked."
+msgstr "يمكن فك ملفات .ipk فقط."
+
+msgid "Open"
+msgstr "فتح"
+
+msgid "Open in Build"
+msgstr "فتح في الإنشاء"
+
+msgid "Open it in Build to change it before building"
+msgstr "افتحها في الإنشاء لتعديلها قبل الإنشاء"
+
+msgid "Open the folder (or choose the file)"
+msgstr "فتح المجلد (أو اختيار الملف)"
+
+msgid "Open the highlighted function"
+msgstr "فتح الوظيفة المحددة"
+
+msgid "Other (type it)..."
+msgstr "أخرى (اكتبها)..."
+
+msgid "Output .ipk"
+msgstr "إخراج .ipk"
+
+msgid "Output folder"
+msgstr "مجلد الإخراج"
+
+msgid "PACKAGE"
+msgstr "الحزمة"
+
+msgid ""
+"Package built:\n"
+"%s\n"
+"\n"
+"Size: %s"
+msgstr ""
+"تم إنشاء الحزمة:\n"
+"%s\n"
+"\n"
+"الحجم: %s"
+
+msgid "Package name: %s"
+msgstr "اسم الحزمة: %s"
+
+msgid "Package name: only lowercase, digits and . + -  e.g. enigma2-plugin-extensions-myplugin"
+msgstr "اسم الحزمة: أحرف صغيرة وأرقام و . + - فقط  مثل enigma2-plugin-extensions-myplugin"
+
+msgid ""
+"Package rebuilt:\n"
+"%s\n"
+"\n"
+"Size: %s"
+msgstr ""
+"تمت إعادة إنشاء الحزمة:\n"
+"%s\n"
+"\n"
+"الحجم: %s"
+
+msgid "Package version. OK proposes the last built one +1. No spaces or '_'."
+msgstr "إصدار الحزمة. OK يقترح آخر إصدار منشأ +1. بدون مسافات أو '_'."
+
+msgid ""
+"Packages and Packages.gz written\n"
+"%d packages in %s"
+msgstr ""
+"تمت كتابة Packages و Packages.gz\n"
+"%d حزم في %s"
+
+msgid "Packages installed by opkg before yours. A version is allowed: enigma2 (>= 2.0)"
+msgstr "حزم يثبتها opkg قبل حزمتك. يمكن تحديد إصدار: enigma2 (>= 2.0)"
+
+msgid "Page up / down"
+msgstr "صفحة لأعلى / لأسفل"
+
+msgid "Parent folder"
+msgstr "المجلد الأب"
+
+msgid "Plugin type: %s"
+msgstr "نوع الإضافة: %s"
+
+msgid "Plugins only"
+msgstr "الإضافات فقط"
+
+msgid "Profile saved: %s"
+msgstr "تم حفظ ملف التعريف: %s"
+
+msgid "Propose %s"
+msgstr "اقتراح %s"
+
+msgid "RED"
+msgstr "الأحمر"
+
+msgid "RED / EXIT"
+msgstr "الأحمر / EXIT"
+
+msgid "RELATIONS"
+msgstr "العلاقات"
+
+msgid "Rebuild the .ipk of the highlighted package now"
+msgstr "إعادة إنشاء ملف .ipk للحزمة المحددة الآن"
+
+msgid "Rebuild the ipk of a plugin already on the box (backup)"
+msgstr "إعادة إنشاء ipk لإضافة مثبتة بالفعل على الجهاز (نسخة احتياطية)"
+
+msgid "Rebuilds the package of an installed plugin from the opkg data: files, control and scripts. Useful as a backup before updating."
+msgstr "يعيد إنشاء حزمة إضافة مثبتة من بيانات opkg: الملفات و control والسكربتات. مفيد كنسخة احتياطية قبل التحديث."
+
+msgid "Recommends: installed when available. Provides: virtual names given by the package."
+msgstr "Recommends: تُثبت إذا كانت متاحة. Provides: أسماء افتراضية توفرها الحزمة."
+
+msgid "Remove"
+msgstr "إزالة"
+
+msgid "Remove %s"
+msgstr "إزالة %s"
+
+msgid "Remove and also delete %s"
+msgstr "إزالة وحذف %s أيضًا"
+
+msgid "Remove package"
+msgstr "إزالة حزمة"
+
+msgid "Remove the entry"
+msgstr "إزالة الإدخال"
+
+msgid "Remove the package (you can also delete the plugin folder left)"
+msgstr "إزالة الحزمة (يمكنك أيضًا حذف مجلد الإضافة المتبقي)"
+
+msgid "Removing"
+msgstr "جارٍ الإزالة"
+
+msgid "Repack"
+msgstr "إعادة الحزم"
+
+msgid "Repack an installed package"
+msgstr "إعادة حزم حزمة مثبتة"
+
+msgid ""
+"Repository updated:\n"
+"%s\n"
+"%s"
+msgstr ""
+"تم تحديث المستودع:\n"
+"%s\n"
+"%s"
+
+msgid "Restart the Enigma2 GUI now?"
+msgstr "إعادة تشغيل واجهة Enigma2 الآن؟"
+
+msgid "SCRIPTS"
+msgstr "السكربتات"
+
+msgid "SELECTED PACKAGE"
+msgstr "الحزمة المحددة"
+
+msgid "SOURCE"
+msgstr "المصدر"
+
+msgid "Save / load a profile, clear all fields"
+msgstr "حفظ / تحميل ملف تعريف، مسح جميع الحقول"
+
+msgid "Save profile"
+msgstr "حفظ ملف التعريف"
+
+msgid "Script included / not included / included with your own text"
+msgstr "السكربت مضمن / غير مضمن / مضمن بنصك الخاص"
+
+msgid "Script: %s"
+msgstr "السكربت: %s"
+
+msgid "Scripts"
+msgstr "السكربتات"
+
+msgid "Scripts: enable/disable, edit, templates"
+msgstr "السكربتات: تفعيل/تعطيل، تعديل، قوالب"
+
+msgid "Section: category in the feed (extra, softcams, picons...). Priority: usually optional."
+msgstr "Section: الفئة في المصدر (extra, softcams, picons...). Priority: عادةً optional."
+
+msgid "Select"
+msgstr "اختيار"
+
+msgid "Select the highlighted folder, or the current one"
+msgstr "اختيار المجلد المحدد أو الحالي"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Short description, shown by the plugin managers."
+msgstr "وصف قصير يظهر في مديري الإضافات."
+
+msgid "Show all"
+msgstr "عرض الكل"
+
+msgid "Show all packages / plugins only"
+msgstr "عرض كل الحزم / الإضافات فقط"
+
+msgid "Shows the debug log. GREEN clears it."
+msgstr "يعرض سجل التصحيح. الأخضر يمسحه."
+
+msgid "Stay here"
+msgstr "البقاء هنا"
+
+msgid "Switch Yes / No"
+msgstr "تبديل نعم / لا"
+
+msgid "THIS BOX"
+msgstr "هذا الجهاز"
+
+msgid "Templates"
+msgstr "القوالب"
+
+msgid "Templates (scripts/ folder of the plugin and /etc/enigma2/ipkmaker/scripts)"
+msgstr "القوالب (مجلد scripts/ في الإضافة و /etc/enigma2/ipkmaker/scripts)"
+
+msgid "Templates for %s"
+msgstr "قوالب لـ %s"
+
+msgid "The log is empty. Enable it in Settings."
+msgstr "السجل فارغ. فعّله من الإعدادات."
+
+msgid "This help"
+msgstr "هذه المساعدة"
+
+msgid "Type a new entry"
+msgstr "كتابة إدخال جديد"
+
+msgid "Type it..."
+msgstr "اكتبها..."
+
+msgid "UP / DOWN"
+msgstr "أعلى / أسفل"
+
+msgid ""
+"Unexpected error:\n"
+"%s\n"
+"\n"
+"Enable the debug log in Settings and send %s to report it."
+msgstr ""
+"خطأ غير متوقع:\n"
+"%s\n"
+"\n"
+"فعّل سجل التصحيح في الإعدادات وأرسل %s للإبلاغ عنه."
+
+msgid "Uninstall with opkg and clean leftovers"
+msgstr "إلغاء التثبيت بـ opkg وتنظيف البقايا"
+
+msgid "Uninstalls a package with opkg. On request it also deletes the plugin folder left behind (e.g. .pyc files or settings)."
+msgstr "يلغي تثبيت حزمة باستخدام opkg. عند الطلب يحذف أيضًا مجلد الإضافة المتبقي (مثل ملفات .pyc أو الإعدادات)."
+
+msgid "Unpack"
+msgstr "فك"
+
+msgid "Unpack IPK"
+msgstr "فك IPK"
+
+msgid "Unpack the .ipk into the work folder, then open it in Build"
+msgstr "فك ملف .ipk في مجلد العمل ثم فتحه في الإنشاء"
+
+msgid ""
+"Unpacked into:\n"
+"%s"
+msgstr ""
+"تم الفك في:\n"
+"%s"
+
+msgid "Unpacks an .ipk into a work folder with CONTROL/ and the files. From there you can open it in Build, change it and rebuild the package."
+msgstr "يفك ملف .ipk في مجلد عمل مع CONTROL/ والملفات. من هناك يمكنك فتحه في الإنشاء وتعديله وإعادة إنشاء الحزمة."
+
+msgid "Unreadable package: %s"
+msgstr "حزمة غير قابلة للقراءة: %s"
+
+msgid "Update CONTROL/ and .bb in the repository"
+msgstr "تحديث CONTROL/ و .bb في المستودع"
+
+msgid "Use a PC or the console to see its content."
+msgstr "استخدم حاسوبًا أو وحدة التحكم لرؤية محتواه."
+
+msgid "Version"
+msgstr "الإصدار"
+
+msgid "View / edit"
+msgstr "عرض / تعديل"
+
+msgid "View debug log"
+msgstr "عرض سجل التصحيح"
+
+msgid "WORK"
+msgstr "العمل"
+
+msgid "Warnings:"
+msgstr "تحذيرات:"
+
+msgid "What do you want to package?"
+msgstr "ماذا تريد أن تحزم؟"
+
+msgid "What to package. OK: a folder on the box (your plugin folder or your GitHub repository with usr/...), an existing .ipk to edit, or an installed package."
+msgstr "ما الذي سيُحزم. OK: مجلد على الجهاز (مجلد إضافتك أو مستودعك على GitHub مع usr/...)، أو ملف .ipk موجود لتعديله، أو حزمة مثبتة."
+
+msgid "When the source is a repository (usr/... with or without CONTROL/), after each build CONTROL/control, the enabled scripts and the .bb recipe are written there (an existing .bb only gets the new version). A backup of the old CONTROL/ goes to the work folder."
+msgstr "عندما يكون المصدر مستودعًا (usr/... مع CONTROL/ أو بدونه)، تُكتب فيه بعد كل إنشاء ملفات CONTROL/control والسكربتات المفعلة ووصفة .bb (ملف .bb الموجود يحصل على الإصدار الجديد فقط). تُحفظ نسخة من CONTROL/ القديم في مجلد العمل."
+
+msgid "Which field?"
+msgstr "أي حقل؟"
+
+msgid "Work folder"
+msgstr "مجلد العمل"
+
+msgid "Write Packages and Packages.gz for a folder"
+msgstr "كتابة Packages و Packages.gz لمجلد"
+
+msgid "Writes actions and errors to %s. Turn it on and send that file to report a problem."
+msgstr "يكتب الإجراءات والأخطاء في %s. فعّله وأرسل هذا الملف للإبلاغ عن مشكلة."
+
+msgid "Writes the Packages / Packages.gz index of a folder of .ipk files, to use it as a personal opkg feed (e.g. on GitHub)."
+msgstr "يكتب فهرس Packages / Packages.gz لمجلد من ملفات .ipk، لاستخدامه كمصدر opkg شخصي (مثل GitHub)."
+
+msgid "YELLOW"
+msgstr "الأصفر"
+
+msgid "Yes"
+msgstr "نعم"
+
+msgid "archive, extracted in /"
+msgstr "أرشيف، يُستخرج في /"
+
+msgid "build, install and unpack packages"
+msgstr "إنشاء وتثبيت وفك الحزم"
+
+msgid "empty"
+msgstr "فارغ"
+
+msgid "empty: GREEN to add"
+msgstr "فارغ: الأخضر للإضافة"
+
+msgid "empty: the script will not be included. YELLOW: templates, GREEN: new line"
+msgstr "فارغ: لن يُضمن السكربت. الأصفر: القوالب، الأخضر: سطر جديد"
+
+msgid "from the feed"
+msgstr "من المصدر"
+
+msgid "installed"
+msgstr "مثبت"
+
+msgid "installed: %s -> update"
+msgstr "مثبت: %s -> تحديث"
+
+msgid "last built: %s"
+msgstr "آخر إنشاء: %s"
+
+msgid "long scripts: write them on a PC and load them as .sh"
+msgstr "السكربتات الطويلة: اكتبها على الحاسوب وحمّلها كملف .sh"
+
+msgid "no dependencies"
+msgstr "لا توجد تبعيات"
+
+msgid "none"
+msgstr "لا شيء"
+
+msgid "not installed"
+msgstr "غير مثبت"
+
+msgid "off"
+msgstr "معطل"
+
+msgid "on, custom"
+msgstr "مفعل، مخصص"
+
+msgid "on, default"
+msgstr "مفعل، افتراضي"
+
+msgid "opkg info"
+msgstr "معلومات opkg"
+
+msgid "press OK to choose"
+msgstr "اضغط OK للاختيار"
+
+msgid "repository tree"
+msgstr "شجرة المستودع"
+
+msgid "root"
+msgstr "الجذر"
+
+msgid "same version already installed"
+msgstr "نفس الإصدار مثبت بالفعل"
+
+msgid "scripts CRLF -> LF, owner root"
+msgstr "السكربتات CRLF -> LF، المالك root"
+
+msgid "scripts LF, owner root: ok"
+msgstr "السكربتات LF، المالك root: سليم"
+
+msgid "this box"
+msgstr "هذا الجهاز"
+
+msgid "to install (run opkg update)"
+msgstr "للتثبيت (شغّل opkg update)"
+
+msgid "unknown"
+msgstr "غير معروف"
+
+msgid "version %s"
+msgstr "الإصدار %s"

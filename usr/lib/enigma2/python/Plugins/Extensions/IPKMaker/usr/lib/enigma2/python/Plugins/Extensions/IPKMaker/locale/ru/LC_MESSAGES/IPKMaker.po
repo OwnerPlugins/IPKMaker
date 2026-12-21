@@ -1,0 +1,950 @@
+# IPKMaker translations
+msgid ""
+msgstr ""
+"Project-Id-Version: IPKMaker\n"
+"POT-Creation-Date: 2026-12-21 19:03+0000\n"
+"PO-Revision-Date: 2026-12-21 20:00+0000\n"
+"Last-Translator: Lululla\n"
+"Language-Team: Lululla\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%d .pyc / __pycache__"
+msgstr "%d .pyc / __pycache__"
+
+msgid "%d entries"
+msgstr "Записей: %d"
+
+msgid "%d files"
+msgstr "Файлов: %d"
+
+msgid "%d installed packages"
+msgstr "Установленных пакетов: %d"
+
+msgid "%d lines"
+msgstr "Строк: %d"
+
+msgid "%d marked"
+msgstr "Отмечено: %d"
+
+msgid "%d plugin packages"
+msgstr "Пакетов плагинов: %d"
+
+msgid ""
+"%s is already installed on the box.\n"
+"Scripts taken from %s: %s"
+msgstr ""
+"%s уже установлен на ресивере.\n"
+"Скрипты взяты из %s: %s"
+
+msgid "'all' for Python-only plugins. For compiled binaries: the box architecture. LEFT/RIGHT change it, OK shows the full list or lets you type one."
+msgstr "'all' для плагинов только на Python. Для скомпилированных программ: архитектура ресивера. ВЛЕВО/ВПРАВО меняют её, OK показывает весь список или позволяет ввести свою."
+
+msgid "(OK = empty)"
+msgstr "(OK = очистить)"
+
+msgid "* = required"
+msgstr "* = обязательно"
+
+msgid "+ From installed"
+msgstr "+ Из установленных"
+
+msgid "+ Line"
+msgstr "+ Строка"
+
+msgid "+ Type"
+msgstr "+ Ввести"
+
+msgid "- Line"
+msgstr "- Строка"
+
+msgid "- Remove"
+msgstr "- Удалить"
+
+msgid "... %d more"
+msgstr "... ещё %d"
+
+msgid "/  (root, recommended)"
+msgstr "/  (корень, рекомендуется)"
+
+msgid "Add an installed package"
+msgstr "Добавить установленный пакет"
+
+msgid "An existing .ipk (unpacked to edit it)"
+msgstr "Существующий .ipk (распаковывается для правки)"
+
+msgid "An installed package"
+msgstr "Установленный пакет"
+
+msgid "Architecture"
+msgstr "Архитектура"
+
+msgid "Architecture: change it. Scripts: choose the script"
+msgstr "Архитектура: изменить. Скрипты: выбрать скрипт"
+
+msgid "Archive: extracted in the root / of the box."
+msgstr "Архив: распаковывается в корень / ресивера."
+
+msgid "Author proposed for new packages, e.g. Name <mail@domain.com>"
+msgstr "Автор по умолчанию для новых пакетов, напр. Имя <mail@domain.com>"
+
+msgid "Author, e.g. Name <mail@domain.com>. The default is set in Settings."
+msgstr "Автор, напр. Имя <mail@domain.com>. Значение по умолчанию задаётся в Настройках."
+
+msgid "BLUE"
+msgstr "СИНЯЯ"
+
+msgid "BLUE / EXIT"
+msgstr "СИНЯЯ / EXIT"
+
+msgid "BLUE Unpack: extracts into %s with CONTROL/ and the files. Then you can open it in Build, change it and rebuild the ipk."
+msgstr "СИНЯЯ Распаковать: распаковывает в %s с CONTROL/ и файлами. Затем можно открыть в Сборке, изменить и пересобрать ipk."
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Back (the fields are kept for next time)"
+msgstr "Назад (поля сохраняются до следующего раза)"
+
+msgid "Back to the default script"
+msgstr "Вернуть скрипт по умолчанию"
+
+msgid "Bookmarks"
+msgstr "Закладки"
+
+msgid "Bookmarks: /tmp, hdd, usb, Extensions, /etc/enigma2..."
+msgstr "Закладки: /tmp, hdd, usb, Extensions, /etc/enigma2..."
+
+msgid "Browse"
+msgstr "Обзор"
+
+msgid "Browse the box folders..."
+msgstr "Обзор папок ресивера..."
+
+msgid "Build"
+msgstr "Собрать"
+
+msgid "Build IPK"
+msgstr "Собрать IPK"
+
+msgid ""
+"Build failed:\n"
+"%s"
+msgstr ""
+"Ошибка сборки:\n"
+"%s"
+
+msgid "Build the .ipk in the output folder"
+msgstr "Собрать .ipk в выходной папке"
+
+msgid "Build, install and unpack .ipk packages"
+msgstr "Сборка, установка и распаковка пакетов .ipk"
+
+msgid "CONTENT"
+msgstr "СОДЕРЖИМОЕ"
+
+msgid "CONTROL / .bb not updated: %s"
+msgstr "CONTROL / .bb не обновлены: %s"
+
+msgid "CONTROL PREVIEW"
+msgstr "ПРЕДПРОСМОТР CONTROL"
+
+msgid "CONTROL found"
+msgstr "CONTROL найден"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid ""
+"Cannot open the ipk:\n"
+"%s"
+msgstr ""
+"Не удаётся открыть ipk:\n"
+"%s"
+
+msgid "Change the highlighted setting"
+msgstr "Изменить выбранную настройку"
+
+msgid "Checks"
+msgstr "Проверки"
+
+msgid "Choose"
+msgstr "Выбрать"
+
+msgid "Choose a folder (e.g. your plugin in Extensions or your GitHub repository), fill in the control fields, add dependencies and scripts: GREEN builds the package."
+msgstr "Выберите папку (напр. ваш плагин в Extensions или ваш репозиторий GitHub), заполните поля control, добавьте зависимости и скрипты: ЗЕЛЁНАЯ собирает пакет."
+
+msgid "Choose a package"
+msgstr "Выбрать пакет"
+
+msgid "Choose the .ipk file"
+msgstr "Выбрать файл .ipk"
+
+msgid "Choose the installed package"
+msgstr "Выбрать установленный пакет"
+
+msgid "Clean /tmp"
+msgstr "Очистить /tmp"
+
+msgid "Cleaning done."
+msgstr "Очистка завершена."
+
+msgid "Clear"
+msgstr "Очистить"
+
+msgid "Clear all"
+msgstr "Очистить всё"
+
+msgid "Clear all fields"
+msgstr "Очистить все поля"
+
+msgid "Clear all fields?"
+msgstr "Очистить все поля?"
+
+msgid "Close IPK Maker"
+msgstr "Закрыть IPK Maker"
+
+msgid "Configuration files not overwritten on update. Full paths."
+msgstr "Файлы настроек, которые не перезаписываются при обновлении. Полные пути."
+
+msgid "Confirm"
+msgstr "Подтвердить"
+
+msgid "Confirm removal"
+msgstr "Подтвердить удаление"
+
+msgid "Conflicts: opkg refuses to install if present. Replaces: packages replaced (e.g. an old name of the plugin)."
+msgstr "Conflicts: opkg отказывается от установки, если они есть. Replaces: заменяемые пакеты (напр. старое имя плагина)."
+
+msgid "Copy the .ipk files to /tmp or to a USB stick / HDD."
+msgstr "Скопируйте файлы .ipk в /tmp или на USB-флешку / HDD."
+
+msgid "Create a package from a folder on the box"
+msgstr "Создать пакет из папки ресивера"
+
+msgid "DEBUG"
+msgstr "ОТЛАДКА"
+
+msgid "DEPENDENCIES"
+msgstr "ЗАВИСИМОСТИ"
+
+msgid "DETAILS"
+msgstr "ПОДРОБНОСТИ"
+
+msgid "Debug log"
+msgstr "Журнал отладки"
+
+msgid "Default maintainer"
+msgstr "Сопровождающий по умолчанию"
+
+msgid "Delete .ipk/.tar.gz files and the work folder from /tmp"
+msgstr "Удалить из /tmp файлы .ipk/.tar.gz и рабочую папку"
+
+msgid ""
+"Delete from /tmp:\n"
+"- %d packages/archives (.ipk .tar.gz .tgz)\n"
+"- the work folder %s ?"
+msgstr ""
+"Удалить из /tmp:\n"
+"- пакетов/архивов: %d (.ipk .tar.gz .tgz)\n"
+"- рабочую папку %s ?"
+
+msgid "Delete the line"
+msgstr "Удалить строку"
+
+msgid "Dependencies"
+msgstr "Зависимости"
+
+msgid "Depends not found in the feeds of this box: %s"
+msgstr "Depends не найдены в фидах этого ресивера: %s"
+
+msgid "Destination on STB"
+msgstr "Назначение на ресивере"
+
+msgid "Destination on STB: normally / (root). The plugin path inside the ipk is rebuilt from the chosen folder: see the green line."
+msgstr "Назначение на ресивере: обычно / (корень). Путь плагина внутри ipk восстанавливается по выбранной папке: см. зелёную строку."
+
+msgid "Disable"
+msgstr "Выключить"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "Done."
+msgstr "Готово."
+
+msgid "EXIT"
+msgstr "EXIT"
+
+msgid "EXIT: confirm"
+msgstr "EXIT: подтвердить"
+
+msgid "Edit"
+msgstr "Изменить"
+
+msgid "Edit Depends"
+msgstr "Изменить Depends"
+
+msgid "Edit entry"
+msgstr "Изменить запись"
+
+msgid "Edit the entry"
+msgstr "Изменить запись"
+
+msgid "Edit the highlighted row (folders, lists, choices or the virtual keyboard)"
+msgstr "Изменить выбранную строку (папки, списки, варианты или виртуальная клавиатура)"
+
+msgid "Edit the line with the virtual keyboard"
+msgstr "Изменить строку с помощью виртуальной клавиатуры"
+
+msgid "Empty"
+msgstr "Пусто"
+
+msgid "Empty %s ?"
+msgstr "Очистить %s ?"
+
+msgid "Enable"
+msgstr "Включить"
+
+msgid ""
+"Error:\n"
+"%s"
+msgstr ""
+"Ошибка:\n"
+"%s"
+
+msgid "Error: %s"
+msgstr "Ошибка: %s"
+
+msgid "Exclude .pyc / __pycache__"
+msgstr "Исключить .pyc / __pycache__"
+
+msgid "Excluded"
+msgstr "Исключено"
+
+msgid "Exit"
+msgstr "Выход"
+
+msgid "Extract control, scripts and files to edit them"
+msgstr "Распаковать control, скрипты и файлы для правки"
+
+msgid "FILES"
+msgstr "ФАЙЛЫ"
+
+msgid "Files"
+msgstr "Файлы"
+
+msgid "Folder"
+msgstr "Папка"
+
+msgid "Folder on the box (plugin folder or GitHub repository)"
+msgstr "Папка на ресивере (папка плагина или репозиторий GitHub)"
+
+msgid "Folder to package"
+msgstr "Папка для упаковки"
+
+msgid "Folder where .ipk files are unpacked (Unpack). OK empties it."
+msgstr "Папка, куда распаковываются .ipk (Распаковать). OK очищает её."
+
+msgid "Folder where built and repacked .ipk files are saved."
+msgstr "Папка, куда сохраняются собранные и пересобранные .ipk."
+
+msgid "Folder where the .ipk files are saved, default maintainer for new packages, .pyc exclusion, debug log for error reports."
+msgstr "Папка для .ipk, сопровождающий по умолчанию для новых пакетов, исключение .pyc, журнал отладки для сообщений об ошибках."
+
+msgid "Folder with the .ipk files"
+msgstr "Папка с файлами .ipk"
+
+msgid "Folders, default maintainer, debug log"
+msgstr "Папки, сопровождающий по умолчанию, журнал отладки"
+
+msgid "Forced install"
+msgstr "Принудительная установка"
+
+msgid "Forced install (reinstall, overwrite, downgrade)"
+msgstr "Принудительная установка (переустановка, перезапись, откат версии)"
+
+msgid "Forced removal"
+msgstr "Принудительное удаление"
+
+msgid "Forced removal, even if other packages depend on it"
+msgstr "Принудительное удаление, даже если от него зависят другие пакеты"
+
+msgid "Free /tmp"
+msgstr "Свободно /tmp"
+
+msgid "From /tmp, USB or HDD - several files at once"
+msgstr "Из /tmp, USB или HDD - несколько файлов сразу"
+
+msgid "GENERAL"
+msgstr "ОБЩЕЕ"
+
+msgid "GREEN"
+msgstr "ЗЕЛЁНАЯ"
+
+msgid "GREEN / OK: load the package in Build."
+msgstr "ЗЕЛЁНАЯ / OK: загрузить пакет в Сборку."
+
+msgid ""
+"GREEN builds the ipk now in %s.\n"
+"BLUE opens it in Build to change version, fields or scripts first."
+msgstr ""
+"ЗЕЛЁНАЯ сразу собирает ipk в %s.\n"
+"СИНЯЯ открывает его в Сборке, чтобы сначала изменить версию, поля или скрипты."
+
+msgid "GREEN removes with opkg: you can choose to delete the plugin folder left behind too. BLUE forces the removal even if other packages depend on it."
+msgstr "ЗЕЛЁНАЯ удаляет через opkg: можно также удалить оставшуюся папку плагина. СИНЯЯ удаляет принудительно, даже если от него зависят другие пакеты."
+
+msgid "GREEN: new line below"
+msgstr "ЗЕЛЁНАЯ: новая строка ниже"
+
+msgid "GREEN: select the highlighted folder (or the current one)"
+msgstr "ЗЕЛЁНАЯ: выбрать отмеченную папку (или текущую)"
+
+msgid "Help"
+msgstr "Справка"
+
+msgid "Image"
+msgstr "Имидж"
+
+msgid "Install"
+msgstr "Установить"
+
+msgid "Install / Unpack"
+msgstr "Установка / Распаковка"
+
+msgid "Install IPK"
+msgstr "Установить IPK"
+
+msgid "Install path on box"
+msgstr "Путь установки на ресивере"
+
+msgid "Install the marked packages, or the highlighted one"
+msgstr "Установить отмеченные пакеты или выбранный"
+
+msgid "Installed package"
+msgstr "Установленный пакет"
+
+msgid "Installing"
+msgstr "Установка"
+
+msgid "LAST BUILT PACKAGES"
+msgstr "ПОСЛЕДНИЕ СОБРАННЫЕ ПАКЕТЫ"
+
+msgid "LEFT / RIGHT"
+msgstr "ВЛЕВО / ВПРАВО"
+
+msgid "LEFT/RIGHT choose the script, OK: enable/disable, view/edit, back to default. preinst/postinst: before/after install, prerm/postrm: before/after removal. ON* = custom text."
+msgstr "ВЛЕВО/ВПРАВО выбирают скрипт, OK: включить/выключить, просмотр/правка, вернуть по умолчанию. preinst/postinst: до/после установки, prerm/postrm: до/после удаления. ON* = свой текст."
+
+msgid "Leaves .pyc, .pyo and __pycache__ out of the packages: the box rebuilds them."
+msgstr "Не включает .pyc, .pyo и __pycache__ в пакеты: ресивер создаёт их сам."
+
+msgid "License (GPL, MIT... or type your own) and project page (e.g. GitHub)."
+msgstr "Лицензия (GPL, MIT... или введите свою) и страница проекта (напр. GitHub)."
+
+msgid "Line %d"
+msgstr "Строка %d"
+
+msgid "Lists the .ipk packages and .tar.gz archives found in /tmp and on the drives. Mark with OK, GREEN installs, YELLOW forces the install."
+msgstr "Показывает пакеты .ipk и архивы .tar.gz в /tmp и на дисках. Отметьте OK, ЗЕЛЁНАЯ устанавливает, ЖЁЛТАЯ устанавливает принудительно."
+
+msgid "Load a .sh file from the box..."
+msgstr "Загрузить файл .sh с ресивера..."
+
+msgid "Load a .sh file, clear all"
+msgstr "Загрузить файл .sh, очистить всё"
+
+msgid "Load profile"
+msgstr "Загрузить профиль"
+
+msgid "Load script %s"
+msgstr "Загрузить скрипт %s"
+
+msgid "Local feed"
+msgstr "Локальный фид"
+
+msgid "MENU = profiles"
+msgstr "MENU = профили"
+
+msgid "Mark / unmark the package (several at once)"
+msgstr "Отметить / снять отметку с пакета (несколько сразу)"
+
+msgid "More..."
+msgstr "Ещё..."
+
+msgid "Move between the rows"
+msgstr "Перемещение между строками"
+
+msgid "NOT in the feeds"
+msgstr "НЕТ в фидах"
+
+msgid "New entry"
+msgstr "Новая запись"
+
+msgid "New line"
+msgstr "Новая строка"
+
+msgid "New line below"
+msgstr "Новая строка ниже"
+
+msgid "No"
+msgstr "Нет"
+
+msgid "No packages found"
+msgstr "Пакеты не найдены"
+
+msgid "No saved profiles."
+msgstr "Нет сохранённых профилей."
+
+msgid "No templates found in %s"
+msgstr "Шаблоны не найдены в %s"
+
+msgid "OE: the OE version (e.g. 2.0). Source: the package name without the version, filled in automatically."
+msgstr "OE: версия OE (напр. 2.0). Source: имя пакета без версии, заполняется автоматически."
+
+msgid "OFF"
+msgstr "OFF"
+
+msgid "OK = edit"
+msgstr "OK = изменить"
+
+msgid "OK = mark"
+msgstr "OK = отметить"
+
+msgid ""
+"OK: edit the highlighted entry.\n"
+"GREEN: type a name.\n"
+"YELLOW: choose among the installed packages.\n"
+"RED: remove the entry.\n"
+"BLUE or EXIT: confirm.\n"
+"\n"
+"Optional version, e.g.\n"
+"enigma2 (>= 2.0)"
+msgstr ""
+"OK: изменить выбранную запись.\n"
+"ЗЕЛЁНАЯ: ввести имя.\n"
+"ЖЁЛТАЯ: выбрать из установленных пакетов.\n"
+"КРАСНАЯ: удалить запись.\n"
+"СИНЯЯ или EXIT: подтвердить.\n"
+"\n"
+"Версия необязательна, напр.\n"
+"enigma2 (>= 2.0)"
+
+msgid "OK: edit the line"
+msgstr "OK: изменить строку"
+
+msgid "OK: open folder"
+msgstr "OK: открыть папку"
+
+msgid "OK: open folders and choose the file"
+msgstr "OK: открывайте папки и выберите файл"
+
+msgid "ON"
+msgstr "ON"
+
+msgid "Only .ipk files can be unpacked."
+msgstr "Распаковать можно только файлы .ipk."
+
+msgid "Open"
+msgstr "Открыть"
+
+msgid "Open in Build"
+msgstr "Открыть в Сборке"
+
+msgid "Open it in Build to change it before building"
+msgstr "Открыть в Сборке, чтобы изменить перед сборкой"
+
+msgid "Open the folder (or choose the file)"
+msgstr "Открыть папку (или выбрать файл)"
+
+msgid "Open the highlighted function"
+msgstr "Открыть выбранную функцию"
+
+msgid "Other (type it)..."
+msgstr "Другое (ввести)..."
+
+msgid "Output .ipk"
+msgstr "Выход .ipk"
+
+msgid "Output folder"
+msgstr "Выходная папка"
+
+msgid "PACKAGE"
+msgstr "ПАКЕТ"
+
+msgid ""
+"Package built:\n"
+"%s\n"
+"\n"
+"Size: %s"
+msgstr ""
+"Пакет собран:\n"
+"%s\n"
+"\n"
+"Размер: %s"
+
+msgid "Package name: %s"
+msgstr "Имя пакета: %s"
+
+msgid "Package name: only lowercase, digits and . + -  e.g. enigma2-plugin-extensions-myplugin"
+msgstr "Имя пакета: только строчные буквы, цифры и . + -  напр. enigma2-plugin-extensions-myplugin"
+
+msgid ""
+"Package rebuilt:\n"
+"%s\n"
+"\n"
+"Size: %s"
+msgstr ""
+"Пакет пересобран:\n"
+"%s\n"
+"\n"
+"Размер: %s"
+
+msgid "Package version. OK proposes the last built one +1. No spaces or '_'."
+msgstr "Версия пакета. OK предлагает последнюю собранную +1. Без пробелов и '_'."
+
+msgid ""
+"Packages and Packages.gz written\n"
+"%d packages in %s"
+msgstr ""
+"Packages и Packages.gz записаны\n"
+"пакетов: %d в %s"
+
+msgid "Packages installed by opkg before yours. A version is allowed: enigma2 (>= 2.0)"
+msgstr "Пакеты, которые opkg устанавливает до вашего. Можно указать версию: enigma2 (>= 2.0)"
+
+msgid "Page up / down"
+msgstr "Страница вверх / вниз"
+
+msgid "Parent folder"
+msgstr "Родительская папка"
+
+msgid "Plugin type: %s"
+msgstr "Тип плагина: %s"
+
+msgid "Plugins only"
+msgstr "Только плагины"
+
+msgid "Profile saved: %s"
+msgstr "Профиль сохранён: %s"
+
+msgid "Propose %s"
+msgstr "Предложить %s"
+
+msgid "RED"
+msgstr "КРАСНАЯ"
+
+msgid "RED / EXIT"
+msgstr "КРАСНАЯ / EXIT"
+
+msgid "RELATIONS"
+msgstr "СВЯЗИ"
+
+msgid "Rebuild the .ipk of the highlighted package now"
+msgstr "Сразу пересобрать .ipk выбранного пакета"
+
+msgid "Rebuild the ipk of a plugin already on the box (backup)"
+msgstr "Пересобрать ipk уже установленного плагина (резервная копия)"
+
+msgid "Rebuilds the package of an installed plugin from the opkg data: files, control and scripts. Useful as a backup before updating."
+msgstr "Пересобирает пакет установленного плагина по данным opkg: файлы, control и скрипты. Полезно как резервная копия перед обновлением."
+
+msgid "Recommends: installed when available. Provides: virtual names given by the package."
+msgstr "Recommends: устанавливаются, если доступны. Provides: виртуальные имена, которые даёт пакет."
+
+msgid "Remove"
+msgstr "Удалить"
+
+msgid "Remove %s"
+msgstr "Удалить %s"
+
+msgid "Remove and also delete %s"
+msgstr "Удалить и также стереть %s"
+
+msgid "Remove package"
+msgstr "Удалить пакет"
+
+msgid "Remove the entry"
+msgstr "Удалить запись"
+
+msgid "Remove the package (you can also delete the plugin folder left)"
+msgstr "Удалить пакет (можно также стереть оставшуюся папку плагина)"
+
+msgid "Removing"
+msgstr "Удаление"
+
+msgid "Repack"
+msgstr "Пересобрать"
+
+msgid "Repack an installed package"
+msgstr "Пересобрать установленный пакет"
+
+msgid ""
+"Repository updated:\n"
+"%s\n"
+"%s"
+msgstr ""
+"Репозиторий обновлён:\n"
+"%s\n"
+"%s"
+
+msgid "Restart the Enigma2 GUI now?"
+msgstr "Перезапустить интерфейс Enigma2 сейчас?"
+
+msgid "SCRIPTS"
+msgstr "СКРИПТЫ"
+
+msgid "SELECTED PACKAGE"
+msgstr "ВЫБРАННЫЙ ПАКЕТ"
+
+msgid "SOURCE"
+msgstr "ИСТОЧНИК"
+
+msgid "Save / load a profile, clear all fields"
+msgstr "Сохранить / загрузить профиль, очистить все поля"
+
+msgid "Save profile"
+msgstr "Сохранить профиль"
+
+msgid "Script included / not included / included with your own text"
+msgstr "Скрипт включён / не включён / включён с вашим текстом"
+
+msgid "Script: %s"
+msgstr "Скрипт: %s"
+
+msgid "Scripts"
+msgstr "Скрипты"
+
+msgid "Scripts: enable/disable, edit, templates"
+msgstr "Скрипты: включить/выключить, изменить, шаблоны"
+
+msgid "Section: category in the feed (extra, softcams, picons...). Priority: usually optional."
+msgstr "Section: категория в фиде (extra, softcams, picons...). Priority: обычно optional."
+
+msgid "Select"
+msgstr "Выбрать"
+
+msgid "Select the highlighted folder, or the current one"
+msgstr "Выбрать отмеченную папку или текущую"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Short description, shown by the plugin managers."
+msgstr "Краткое описание, которое показывают менеджеры плагинов."
+
+msgid "Show all"
+msgstr "Показать все"
+
+msgid "Show all packages / plugins only"
+msgstr "Показать все пакеты / только плагины"
+
+msgid "Shows the debug log. GREEN clears it."
+msgstr "Показывает журнал отладки. ЗЕЛЁНАЯ очищает его."
+
+msgid "Stay here"
+msgstr "Остаться здесь"
+
+msgid "Switch Yes / No"
+msgstr "Переключить Да / Нет"
+
+msgid "THIS BOX"
+msgstr "ЭТОТ РЕСИВЕР"
+
+msgid "Templates"
+msgstr "Шаблоны"
+
+msgid "Templates (scripts/ folder of the plugin and /etc/enigma2/ipkmaker/scripts)"
+msgstr "Шаблоны (папка scripts/ плагина и /etc/enigma2/ipkmaker/scripts)"
+
+msgid "Templates for %s"
+msgstr "Шаблоны для %s"
+
+msgid "The log is empty. Enable it in Settings."
+msgstr "Журнал пуст. Включите его в Настройках."
+
+msgid "This help"
+msgstr "Эта справка"
+
+msgid "Type a new entry"
+msgstr "Ввести новую запись"
+
+msgid "Type it..."
+msgstr "Ввести..."
+
+msgid "UP / DOWN"
+msgstr "ВВЕРХ / ВНИЗ"
+
+msgid ""
+"Unexpected error:\n"
+"%s\n"
+"\n"
+"Enable the debug log in Settings and send %s to report it."
+msgstr ""
+"Непредвиденная ошибка:\n"
+"%s\n"
+"\n"
+"Включите журнал отладки в Настройках и отправьте %s, чтобы сообщить о ней."
+
+msgid "Uninstall with opkg and clean leftovers"
+msgstr "Удалить через opkg и очистить остатки"
+
+msgid "Uninstalls a package with opkg. On request it also deletes the plugin folder left behind (e.g. .pyc files or settings)."
+msgstr "Удаляет пакет через opkg. По запросу стирает и оставшуюся папку плагина (напр. файлы .pyc или настройки)."
+
+msgid "Unpack"
+msgstr "Распаковать"
+
+msgid "Unpack IPK"
+msgstr "Распаковать IPK"
+
+msgid "Unpack the .ipk into the work folder, then open it in Build"
+msgstr "Распаковать .ipk в рабочую папку и открыть в Сборке"
+
+msgid ""
+"Unpacked into:\n"
+"%s"
+msgstr ""
+"Распаковано в:\n"
+"%s"
+
+msgid "Unpacks an .ipk into a work folder with CONTROL/ and the files. From there you can open it in Build, change it and rebuild the package."
+msgstr "Распаковывает .ipk в рабочую папку с CONTROL/ и файлами. Оттуда его можно открыть в Сборке, изменить и пересобрать пакет."
+
+msgid "Unreadable package: %s"
+msgstr "Пакет не читается: %s"
+
+msgid "Update CONTROL/ and .bb in the repository"
+msgstr "Обновлять CONTROL/ и .bb в репозитории"
+
+msgid "Use a PC or the console to see its content."
+msgstr "Используйте ПК или консоль, чтобы увидеть содержимое."
+
+msgid "Version"
+msgstr "Версия"
+
+msgid "View / edit"
+msgstr "Просмотр / правка"
+
+msgid "View debug log"
+msgstr "Показать журнал отладки"
+
+msgid "WORK"
+msgstr "РАБОТА"
+
+msgid "Warnings:"
+msgstr "Предупреждения:"
+
+msgid "What do you want to package?"
+msgstr "Что вы хотите упаковать?"
+
+msgid "What to package. OK: a folder on the box (your plugin folder or your GitHub repository with usr/...), an existing .ipk to edit, or an installed package."
+msgstr "Что упаковать. OK: папка на ресивере (папка вашего плагина или ваш репозиторий GitHub с usr/...), существующий .ipk для правки или установленный пакет."
+
+msgid "When the source is a repository (usr/... with or without CONTROL/), after each build CONTROL/control, the enabled scripts and the .bb recipe are written there (an existing .bb only gets the new version). A backup of the old CONTROL/ goes to the work folder."
+msgstr "Если источник — репозиторий (usr/... с CONTROL/ или без), после каждой сборки туда записываются CONTROL/control, включённые скрипты и рецепт .bb (существующий .bb получает только новую версию). Копия старого CONTROL/ сохраняется в рабочей папке."
+
+msgid "Which field?"
+msgstr "Какое поле?"
+
+msgid "Work folder"
+msgstr "Рабочая папка"
+
+msgid "Write Packages and Packages.gz for a folder"
+msgstr "Записать Packages и Packages.gz для папки"
+
+msgid "Writes actions and errors to %s. Turn it on and send that file to report a problem."
+msgstr "Записывает действия и ошибки в %s. Включите его и отправьте этот файл, чтобы сообщить о проблеме."
+
+msgid "Writes the Packages / Packages.gz index of a folder of .ipk files, to use it as a personal opkg feed (e.g. on GitHub)."
+msgstr "Записывает индекс Packages / Packages.gz папки с файлами .ipk, чтобы использовать её как свой фид opkg (напр. на GitHub)."
+
+msgid "YELLOW"
+msgstr "ЖЁЛТАЯ"
+
+msgid "Yes"
+msgstr "Да"
+
+msgid "archive, extracted in /"
+msgstr "архив, распаковывается в /"
+
+msgid "build, install and unpack packages"
+msgstr "сборка, установка и распаковка пакетов"
+
+msgid "empty"
+msgstr "пусто"
+
+msgid "empty: GREEN to add"
+msgstr "пусто: ЗЕЛЁНАЯ — добавить"
+
+msgid "empty: the script will not be included. YELLOW: templates, GREEN: new line"
+msgstr "пусто: скрипт не будет включён. ЖЁЛТАЯ: шаблоны, ЗЕЛЁНАЯ: новая строка"
+
+msgid "from the feed"
+msgstr "из фида"
+
+msgid "installed"
+msgstr "установлен"
+
+msgid "installed: %s -> update"
+msgstr "установлен: %s -> обновление"
+
+msgid "last built: %s"
+msgstr "последняя сборка: %s"
+
+msgid "long scripts: write them on a PC and load them as .sh"
+msgstr "длинные скрипты: напишите их на ПК и загрузите как .sh"
+
+msgid "no dependencies"
+msgstr "нет зависимостей"
+
+msgid "none"
+msgstr "нет"
+
+msgid "not installed"
+msgstr "не установлен"
+
+msgid "off"
+msgstr "выкл"
+
+msgid "on, custom"
+msgstr "вкл, свой"
+
+msgid "on, default"
+msgstr "вкл, по умолчанию"
+
+msgid "opkg info"
+msgstr "opkg info"
+
+msgid "press OK to choose"
+msgstr "нажмите OK для выбора"
+
+msgid "repository tree"
+msgstr "дерево репозитория"
+
+msgid "root"
+msgstr "корень"
+
+msgid "same version already installed"
+msgstr "эта версия уже установлена"
+
+msgid "scripts CRLF -> LF, owner root"
+msgstr "скрипты CRLF -> LF, владелец root"
+
+msgid "scripts LF, owner root: ok"
+msgstr "скрипты LF, владелец root: ok"
+
+msgid "this box"
+msgstr "этот ресивер"
+
+msgid "to install (run opkg update)"
+msgstr "нужно установить (выполните opkg update)"
+
+msgid "unknown"
+msgstr "неизвестно"
+
+msgid "version %s"
+msgstr "версия %s"

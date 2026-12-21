@@ -1,0 +1,950 @@
+# IPKMaker translations
+msgid ""
+msgstr ""
+"Project-Id-Version: IPKMaker\n"
+"POT-Creation-Date: 2026-12-21 19:03+0000\n"
+"PO-Revision-Date: 2026-12-21 20:00+0000\n"
+"Last-Translator: Lululla\n"
+"Language-Team: Lululla\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%d .pyc / __pycache__"
+msgstr "%d .pyc / __pycache__"
+
+msgid "%d entries"
+msgstr "%d 件"
+
+msgid "%d files"
+msgstr "%d ファイル"
+
+msgid "%d installed packages"
+msgstr "インストール済みパッケージ %d 個"
+
+msgid "%d lines"
+msgstr "%d 行"
+
+msgid "%d marked"
+msgstr "%d 個を選択"
+
+msgid "%d plugin packages"
+msgstr "プラグインパッケージ %d 個"
+
+msgid ""
+"%s is already installed on the box.\n"
+"Scripts taken from %s: %s"
+msgstr ""
+"%s はすでに受信機にインストールされています。\n"
+"スクリプトの取得元 %s：%s"
+
+msgid "'all' for Python-only plugins. For compiled binaries: the box architecture. LEFT/RIGHT change it, OK shows the full list or lets you type one."
+msgstr "'all' は Python のみのプラグイン用。コンパイル済みプログラムには受信機のアーキテクチャを指定します。左/右で切り替え、OK で一覧表示または入力。"
+
+msgid "(OK = empty)"
+msgstr "（OK = 空にする）"
+
+msgid "* = required"
+msgstr "* = 必須"
+
+msgid "+ From installed"
+msgstr "+ インストール済みから"
+
+msgid "+ Line"
+msgstr "+ 行"
+
+msgid "+ Type"
+msgstr "+ 入力"
+
+msgid "- Line"
+msgstr "- 行"
+
+msgid "- Remove"
+msgstr "- 削除"
+
+msgid "... %d more"
+msgstr "... ほか %d 件"
+
+msgid "/  (root, recommended)"
+msgstr "/  （ルート、推奨）"
+
+msgid "Add an installed package"
+msgstr "インストール済みパッケージを追加"
+
+msgid "An existing .ipk (unpacked to edit it)"
+msgstr "既存の .ipk（展開して編集）"
+
+msgid "An installed package"
+msgstr "インストール済みパッケージ"
+
+msgid "Architecture"
+msgstr "アーキテクチャ"
+
+msgid "Architecture: change it. Scripts: choose the script"
+msgstr "アーキテクチャ：切り替え。スクリプト：スクリプトを選択"
+
+msgid "Archive: extracted in the root / of the box."
+msgstr "アーカイブ：受信機のルート / に展開されます。"
+
+msgid "Author proposed for new packages, e.g. Name <mail@domain.com>"
+msgstr "新しいパッケージの既定の作者。例：Name <mail@domain.com>"
+
+msgid "Author, e.g. Name <mail@domain.com>. The default is set in Settings."
+msgstr "作者。例：Name <mail@domain.com>。既定値は設定で指定します。"
+
+msgid "BLUE"
+msgstr "青"
+
+msgid "BLUE / EXIT"
+msgstr "青 / EXIT"
+
+msgid "BLUE Unpack: extracts into %s with CONTROL/ and the files. Then you can open it in Build, change it and rebuild the ipk."
+msgstr "青 展開：CONTROL/ とファイルを %s に展開します。その後「作成」で開いて変更し、ipk を作り直せます。"
+
+msgid "Back"
+msgstr "戻る"
+
+msgid "Back (the fields are kept for next time)"
+msgstr "戻る（入力内容は次回まで保持されます）"
+
+msgid "Back to the default script"
+msgstr "既定のスクリプトに戻す"
+
+msgid "Bookmarks"
+msgstr "ブックマーク"
+
+msgid "Bookmarks: /tmp, hdd, usb, Extensions, /etc/enigma2..."
+msgstr "ブックマーク：/tmp, hdd, usb, Extensions, /etc/enigma2..."
+
+msgid "Browse"
+msgstr "参照"
+
+msgid "Browse the box folders..."
+msgstr "受信機のフォルダを参照..."
+
+msgid "Build"
+msgstr "作成"
+
+msgid "Build IPK"
+msgstr "IPK を作成"
+
+msgid ""
+"Build failed:\n"
+"%s"
+msgstr ""
+"作成に失敗しました：\n"
+"%s"
+
+msgid "Build the .ipk in the output folder"
+msgstr "出力フォルダに .ipk を作成"
+
+msgid "Build, install and unpack .ipk packages"
+msgstr ".ipk パッケージの作成・インストール・展開"
+
+msgid "CONTENT"
+msgstr "内容"
+
+msgid "CONTROL / .bb not updated: %s"
+msgstr "CONTROL / .bb は更新されませんでした：%s"
+
+msgid "CONTROL PREVIEW"
+msgstr "CONTROL プレビュー"
+
+msgid "CONTROL found"
+msgstr "CONTROL あり"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid ""
+"Cannot open the ipk:\n"
+"%s"
+msgstr ""
+"ipk を開けません：\n"
+"%s"
+
+msgid "Change the highlighted setting"
+msgstr "選択した設定を変更"
+
+msgid "Checks"
+msgstr "チェック"
+
+msgid "Choose"
+msgstr "選択"
+
+msgid "Choose a folder (e.g. your plugin in Extensions or your GitHub repository), fill in the control fields, add dependencies and scripts: GREEN builds the package."
+msgstr "フォルダを選び（例：Extensions 内のプラグインや GitHub リポジトリ）、control の項目を入力し、依存関係とスクリプトを追加します：緑でパッケージを作成。"
+
+msgid "Choose a package"
+msgstr "パッケージを選択"
+
+msgid "Choose the .ipk file"
+msgstr ".ipk ファイルを選択"
+
+msgid "Choose the installed package"
+msgstr "インストール済みパッケージを選択"
+
+msgid "Clean /tmp"
+msgstr "/tmp を整理"
+
+msgid "Cleaning done."
+msgstr "整理が完了しました。"
+
+msgid "Clear"
+msgstr "消去"
+
+msgid "Clear all"
+msgstr "すべて消去"
+
+msgid "Clear all fields"
+msgstr "すべての項目を消去"
+
+msgid "Clear all fields?"
+msgstr "すべての項目を消去しますか？"
+
+msgid "Close IPK Maker"
+msgstr "IPK Maker を閉じる"
+
+msgid "Configuration files not overwritten on update. Full paths."
+msgstr "更新時に上書きされない設定ファイル。フルパスで指定。"
+
+msgid "Confirm"
+msgstr "確認"
+
+msgid "Confirm removal"
+msgstr "削除の確認"
+
+msgid "Conflicts: opkg refuses to install if present. Replaces: packages replaced (e.g. an old name of the plugin)."
+msgstr "Conflicts：存在する場合 opkg はインストールを拒否します。Replaces：置き換えるパッケージ（例：プラグインの旧名）。"
+
+msgid "Copy the .ipk files to /tmp or to a USB stick / HDD."
+msgstr ".ipk ファイルを /tmp または USB メモリ / HDD にコピーしてください。"
+
+msgid "Create a package from a folder on the box"
+msgstr "受信機上のフォルダからパッケージを作成"
+
+msgid "DEBUG"
+msgstr "デバッグ"
+
+msgid "DEPENDENCIES"
+msgstr "依存関係"
+
+msgid "DETAILS"
+msgstr "詳細"
+
+msgid "Debug log"
+msgstr "デバッグログ"
+
+msgid "Default maintainer"
+msgstr "既定のメンテナー"
+
+msgid "Delete .ipk/.tar.gz files and the work folder from /tmp"
+msgstr "/tmp の .ipk/.tar.gz ファイルと作業フォルダを削除"
+
+msgid ""
+"Delete from /tmp:\n"
+"- %d packages/archives (.ipk .tar.gz .tgz)\n"
+"- the work folder %s ?"
+msgstr ""
+"/tmp から削除します：\n"
+"- パッケージ/アーカイブ %d 個（.ipk .tar.gz .tgz）\n"
+"- 作業フォルダ %s ？"
+
+msgid "Delete the line"
+msgstr "行を削除"
+
+msgid "Dependencies"
+msgstr "依存関係"
+
+msgid "Depends not found in the feeds of this box: %s"
+msgstr "この受信機のフィードに見つからない Depends：%s"
+
+msgid "Destination on STB"
+msgstr "受信機上のインストール先"
+
+msgid "Destination on STB: normally / (root). The plugin path inside the ipk is rebuilt from the chosen folder: see the green line."
+msgstr "受信機上のインストール先：通常は /（ルート）。ipk 内のプラグインのパスは選択したフォルダから自動で再構成されます：緑の行を参照。"
+
+msgid "Disable"
+msgstr "無効にする"
+
+msgid "Done"
+msgstr "完了"
+
+msgid "Done."
+msgstr "完了しました。"
+
+msgid "EXIT"
+msgstr "EXIT"
+
+msgid "EXIT: confirm"
+msgstr "EXIT：確定"
+
+msgid "Edit"
+msgstr "編集"
+
+msgid "Edit Depends"
+msgstr "Depends を編集"
+
+msgid "Edit entry"
+msgstr "項目を編集"
+
+msgid "Edit the entry"
+msgstr "項目を編集"
+
+msgid "Edit the highlighted row (folders, lists, choices or the virtual keyboard)"
+msgstr "選択した行を編集（フォルダ、リスト、選択肢、仮想キーボード）"
+
+msgid "Edit the line with the virtual keyboard"
+msgstr "仮想キーボードで行を編集"
+
+msgid "Empty"
+msgstr "空"
+
+msgid "Empty %s ?"
+msgstr "%s を空にしますか？"
+
+msgid "Enable"
+msgstr "有効にする"
+
+msgid ""
+"Error:\n"
+"%s"
+msgstr ""
+"エラー：\n"
+"%s"
+
+msgid "Error: %s"
+msgstr "エラー：%s"
+
+msgid "Exclude .pyc / __pycache__"
+msgstr ".pyc / __pycache__ を除外"
+
+msgid "Excluded"
+msgstr "除外"
+
+msgid "Exit"
+msgstr "終了"
+
+msgid "Extract control, scripts and files to edit them"
+msgstr "control・スクリプト・ファイルを展開して編集"
+
+msgid "FILES"
+msgstr "ファイル"
+
+msgid "Files"
+msgstr "ファイル"
+
+msgid "Folder"
+msgstr "フォルダ"
+
+msgid "Folder on the box (plugin folder or GitHub repository)"
+msgstr "受信機上のフォルダ（プラグインフォルダまたは GitHub リポジトリ）"
+
+msgid "Folder to package"
+msgstr "パッケージにするフォルダ"
+
+msgid "Folder where .ipk files are unpacked (Unpack). OK empties it."
+msgstr ".ipk を展開するフォルダ（展開）。OK で空にします。"
+
+msgid "Folder where built and repacked .ipk files are saved."
+msgstr "作成・再パッケージした .ipk を保存するフォルダ。"
+
+msgid "Folder where the .ipk files are saved, default maintainer for new packages, .pyc exclusion, debug log for error reports."
+msgstr ".ipk の保存フォルダ、新しいパッケージの既定のメンテナー、.pyc の除外、エラー報告用のデバッグログ。"
+
+msgid "Folder with the .ipk files"
+msgstr ".ipk ファイルのあるフォルダ"
+
+msgid "Folders, default maintainer, debug log"
+msgstr "フォルダ、既定のメンテナー、デバッグログ"
+
+msgid "Forced install"
+msgstr "強制インストール"
+
+msgid "Forced install (reinstall, overwrite, downgrade)"
+msgstr "強制インストール（再インストール、上書き、ダウングレード）"
+
+msgid "Forced removal"
+msgstr "強制削除"
+
+msgid "Forced removal, even if other packages depend on it"
+msgstr "他のパッケージが依存していても強制的に削除"
+
+msgid "Free /tmp"
+msgstr "/tmp の空き"
+
+msgid "From /tmp, USB or HDD - several files at once"
+msgstr "/tmp、USB、HDD から - 複数ファイルを同時に"
+
+msgid "GENERAL"
+msgstr "全般"
+
+msgid "GREEN"
+msgstr "緑"
+
+msgid "GREEN / OK: load the package in Build."
+msgstr "緑 / OK：パッケージを「作成」に読み込む。"
+
+msgid ""
+"GREEN builds the ipk now in %s.\n"
+"BLUE opens it in Build to change version, fields or scripts first."
+msgstr ""
+"緑で今すぐ %s に ipk を作成します。\n"
+"青で「作成」を開き、先にバージョン・項目・スクリプトを変更できます。"
+
+msgid "GREEN removes with opkg: you can choose to delete the plugin folder left behind too. BLUE forces the removal even if other packages depend on it."
+msgstr "緑で opkg により削除します：残ったプラグインフォルダも削除できます。青は他のパッケージが依存していても強制的に削除します。"
+
+msgid "GREEN: new line below"
+msgstr "緑：下に新しい行"
+
+msgid "GREEN: select the highlighted folder (or the current one)"
+msgstr "緑：選択中のフォルダ（または現在のフォルダ）を選ぶ"
+
+msgid "Help"
+msgstr "ヘルプ"
+
+msgid "Image"
+msgstr "イメージ"
+
+msgid "Install"
+msgstr "インストール"
+
+msgid "Install / Unpack"
+msgstr "インストール / 展開"
+
+msgid "Install IPK"
+msgstr "IPK をインストール"
+
+msgid "Install path on box"
+msgstr "受信機上のインストールパス"
+
+msgid "Install the marked packages, or the highlighted one"
+msgstr "選択したパッケージ、またはカーソル位置のものをインストール"
+
+msgid "Installed package"
+msgstr "インストール済みパッケージ"
+
+msgid "Installing"
+msgstr "インストール中"
+
+msgid "LAST BUILT PACKAGES"
+msgstr "最近作成したパッケージ"
+
+msgid "LEFT / RIGHT"
+msgstr "左 / 右"
+
+msgid "LEFT/RIGHT choose the script, OK: enable/disable, view/edit, back to default. preinst/postinst: before/after install, prerm/postrm: before/after removal. ON* = custom text."
+msgstr "左/右でスクリプトを選択、OK：有効/無効、表示/編集、既定に戻す。preinst/postinst：インストール前/後、prerm/postrm：削除前/後。ON* = 独自テキスト。"
+
+msgid "Leaves .pyc, .pyo and __pycache__ out of the packages: the box rebuilds them."
+msgstr ".pyc、.pyo、__pycache__ をパッケージに含めません：受信機が再生成します。"
+
+msgid "License (GPL, MIT... or type your own) and project page (e.g. GitHub)."
+msgstr "ライセンス（GPL、MIT... または独自に入力）とプロジェクトページ（例：GitHub）。"
+
+msgid "Line %d"
+msgstr "%d 行目"
+
+msgid "Lists the .ipk packages and .tar.gz archives found in /tmp and on the drives. Mark with OK, GREEN installs, YELLOW forces the install."
+msgstr "/tmp とドライブにある .ipk パッケージと .tar.gz アーカイブを一覧表示します。OK で選択、緑でインストール、黄で強制インストール。"
+
+msgid "Load a .sh file from the box..."
+msgstr "受信機から .sh ファイルを読み込む..."
+
+msgid "Load a .sh file, clear all"
+msgstr ".sh ファイルの読み込み、すべて消去"
+
+msgid "Load profile"
+msgstr "プロファイルを読み込む"
+
+msgid "Load script %s"
+msgstr "スクリプト %s を読み込む"
+
+msgid "Local feed"
+msgstr "ローカルフィード"
+
+msgid "MENU = profiles"
+msgstr "MENU = プロファイル"
+
+msgid "Mark / unmark the package (several at once)"
+msgstr "パッケージの選択 / 解除（複数可）"
+
+msgid "More..."
+msgstr "その他..."
+
+msgid "Move between the rows"
+msgstr "行の間を移動"
+
+msgid "NOT in the feeds"
+msgstr "フィードにありません"
+
+msgid "New entry"
+msgstr "新しい項目"
+
+msgid "New line"
+msgstr "新しい行"
+
+msgid "New line below"
+msgstr "下に新しい行"
+
+msgid "No"
+msgstr "いいえ"
+
+msgid "No packages found"
+msgstr "パッケージが見つかりません"
+
+msgid "No saved profiles."
+msgstr "保存されたプロファイルはありません。"
+
+msgid "No templates found in %s"
+msgstr "%s にテンプレートが見つかりません"
+
+msgid "OE: the OE version (e.g. 2.0). Source: the package name without the version, filled in automatically."
+msgstr "OE：OE のバージョン（例：2.0）。Source：バージョンなしのパッケージ名、自動入力。"
+
+msgid "OFF"
+msgstr "OFF"
+
+msgid "OK = edit"
+msgstr "OK = 編集"
+
+msgid "OK = mark"
+msgstr "OK = 選択"
+
+msgid ""
+"OK: edit the highlighted entry.\n"
+"GREEN: type a name.\n"
+"YELLOW: choose among the installed packages.\n"
+"RED: remove the entry.\n"
+"BLUE or EXIT: confirm.\n"
+"\n"
+"Optional version, e.g.\n"
+"enigma2 (>= 2.0)"
+msgstr ""
+"OK：選択した項目を編集。\n"
+"緑：名前を入力。\n"
+"黄：インストール済みパッケージから選択。\n"
+"赤：項目を削除。\n"
+"青または EXIT：確定。\n"
+"\n"
+"バージョンは任意、例：\n"
+"enigma2 (>= 2.0)"
+
+msgid "OK: edit the line"
+msgstr "OK：行を編集"
+
+msgid "OK: open folder"
+msgstr "OK：フォルダを開く"
+
+msgid "OK: open folders and choose the file"
+msgstr "OK：フォルダを開いてファイルを選択"
+
+msgid "ON"
+msgstr "ON"
+
+msgid "Only .ipk files can be unpacked."
+msgstr "展開できるのは .ipk ファイルのみです。"
+
+msgid "Open"
+msgstr "開く"
+
+msgid "Open in Build"
+msgstr "「作成」で開く"
+
+msgid "Open it in Build to change it before building"
+msgstr "作成前に変更するため「作成」で開く"
+
+msgid "Open the folder (or choose the file)"
+msgstr "フォルダを開く（またはファイルを選択）"
+
+msgid "Open the highlighted function"
+msgstr "選択した機能を開く"
+
+msgid "Other (type it)..."
+msgstr "その他（入力）..."
+
+msgid "Output .ipk"
+msgstr "出力 .ipk"
+
+msgid "Output folder"
+msgstr "出力フォルダ"
+
+msgid "PACKAGE"
+msgstr "パッケージ"
+
+msgid ""
+"Package built:\n"
+"%s\n"
+"\n"
+"Size: %s"
+msgstr ""
+"パッケージを作成しました：\n"
+"%s\n"
+"\n"
+"サイズ：%s"
+
+msgid "Package name: %s"
+msgstr "パッケージ名：%s"
+
+msgid "Package name: only lowercase, digits and . + -  e.g. enigma2-plugin-extensions-myplugin"
+msgstr "パッケージ名：小文字・数字・. + - のみ  例：enigma2-plugin-extensions-myplugin"
+
+msgid ""
+"Package rebuilt:\n"
+"%s\n"
+"\n"
+"Size: %s"
+msgstr ""
+"パッケージを再作成しました：\n"
+"%s\n"
+"\n"
+"サイズ：%s"
+
+msgid "Package version. OK proposes the last built one +1. No spaces or '_'."
+msgstr "パッケージのバージョン。OK で前回作成分 +1 を提案。空白や '_' は使えません。"
+
+msgid ""
+"Packages and Packages.gz written\n"
+"%d packages in %s"
+msgstr ""
+"Packages と Packages.gz を書き出しました\n"
+"%d 個のパッケージ（%s）"
+
+msgid "Packages installed by opkg before yours. A version is allowed: enigma2 (>= 2.0)"
+msgstr "あなたのパッケージより先に opkg がインストールするパッケージ。バージョン指定可：enigma2 (>= 2.0)"
+
+msgid "Page up / down"
+msgstr "ページ上 / 下"
+
+msgid "Parent folder"
+msgstr "親フォルダ"
+
+msgid "Plugin type: %s"
+msgstr "プラグインの種類：%s"
+
+msgid "Plugins only"
+msgstr "プラグインのみ"
+
+msgid "Profile saved: %s"
+msgstr "プロファイルを保存しました：%s"
+
+msgid "Propose %s"
+msgstr "%s を提案"
+
+msgid "RED"
+msgstr "赤"
+
+msgid "RED / EXIT"
+msgstr "赤 / EXIT"
+
+msgid "RELATIONS"
+msgstr "関連"
+
+msgid "Rebuild the .ipk of the highlighted package now"
+msgstr "選択したパッケージの .ipk を今すぐ再作成"
+
+msgid "Rebuild the ipk of a plugin already on the box (backup)"
+msgstr "受信機にインストール済みのプラグインの ipk を再作成（バックアップ）"
+
+msgid "Rebuilds the package of an installed plugin from the opkg data: files, control and scripts. Useful as a backup before updating."
+msgstr "opkg のデータ（ファイル、control、スクリプト）からインストール済みプラグインのパッケージを再作成します。更新前のバックアップに便利です。"
+
+msgid "Recommends: installed when available. Provides: virtual names given by the package."
+msgstr "Recommends：利用可能ならインストール。Provides：パッケージが提供する仮想名。"
+
+msgid "Remove"
+msgstr "削除"
+
+msgid "Remove %s"
+msgstr "%s を削除"
+
+msgid "Remove and also delete %s"
+msgstr "削除して %s も消去"
+
+msgid "Remove package"
+msgstr "パッケージを削除"
+
+msgid "Remove the entry"
+msgstr "項目を削除"
+
+msgid "Remove the package (you can also delete the plugin folder left)"
+msgstr "パッケージを削除（残ったプラグインフォルダも消去できます）"
+
+msgid "Removing"
+msgstr "削除中"
+
+msgid "Repack"
+msgstr "再パッケージ"
+
+msgid "Repack an installed package"
+msgstr "インストール済みパッケージを再パッケージ"
+
+msgid ""
+"Repository updated:\n"
+"%s\n"
+"%s"
+msgstr ""
+"リポジトリを更新しました：\n"
+"%s\n"
+"%s"
+
+msgid "Restart the Enigma2 GUI now?"
+msgstr "今すぐ Enigma2 の GUI を再起動しますか？"
+
+msgid "SCRIPTS"
+msgstr "スクリプト"
+
+msgid "SELECTED PACKAGE"
+msgstr "選択中のパッケージ"
+
+msgid "SOURCE"
+msgstr "ソース"
+
+msgid "Save / load a profile, clear all fields"
+msgstr "プロファイルの保存 / 読み込み、すべての項目を消去"
+
+msgid "Save profile"
+msgstr "プロファイルを保存"
+
+msgid "Script included / not included / included with your own text"
+msgstr "スクリプトを含める / 含めない / 独自テキストで含める"
+
+msgid "Script: %s"
+msgstr "スクリプト：%s"
+
+msgid "Scripts"
+msgstr "スクリプト"
+
+msgid "Scripts: enable/disable, edit, templates"
+msgstr "スクリプト：有効/無効、編集、テンプレート"
+
+msgid "Section: category in the feed (extra, softcams, picons...). Priority: usually optional."
+msgstr "Section：フィード内のカテゴリ（extra, softcams, picons...）。Priority：通常は optional。"
+
+msgid "Select"
+msgstr "選択"
+
+msgid "Select the highlighted folder, or the current one"
+msgstr "選択中のフォルダ、または現在のフォルダを選ぶ"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Short description, shown by the plugin managers."
+msgstr "プラグイン管理画面に表示される短い説明。"
+
+msgid "Show all"
+msgstr "すべて表示"
+
+msgid "Show all packages / plugins only"
+msgstr "すべてのパッケージ / プラグインのみを表示"
+
+msgid "Shows the debug log. GREEN clears it."
+msgstr "デバッグログを表示します。緑で消去。"
+
+msgid "Stay here"
+msgstr "ここに留まる"
+
+msgid "Switch Yes / No"
+msgstr "はい / いいえ を切り替え"
+
+msgid "THIS BOX"
+msgstr "この受信機"
+
+msgid "Templates"
+msgstr "テンプレート"
+
+msgid "Templates (scripts/ folder of the plugin and /etc/enigma2/ipkmaker/scripts)"
+msgstr "テンプレート（プラグインの scripts/ フォルダと /etc/enigma2/ipkmaker/scripts）"
+
+msgid "Templates for %s"
+msgstr "%s のテンプレート"
+
+msgid "The log is empty. Enable it in Settings."
+msgstr "ログは空です。設定で有効にしてください。"
+
+msgid "This help"
+msgstr "このヘルプ"
+
+msgid "Type a new entry"
+msgstr "新しい項目を入力"
+
+msgid "Type it..."
+msgstr "入力..."
+
+msgid "UP / DOWN"
+msgstr "上 / 下"
+
+msgid ""
+"Unexpected error:\n"
+"%s\n"
+"\n"
+"Enable the debug log in Settings and send %s to report it."
+msgstr ""
+"予期しないエラー：\n"
+"%s\n"
+"\n"
+"設定でデバッグログを有効にし、%s を送って報告してください。"
+
+msgid "Uninstall with opkg and clean leftovers"
+msgstr "opkg でアンインストールして残りを整理"
+
+msgid "Uninstalls a package with opkg. On request it also deletes the plugin folder left behind (e.g. .pyc files or settings)."
+msgstr "opkg でパッケージをアンインストールします。必要に応じて残ったプラグインフォルダ（.pyc ファイルや設定など）も削除します。"
+
+msgid "Unpack"
+msgstr "展開"
+
+msgid "Unpack IPK"
+msgstr "IPK を展開"
+
+msgid "Unpack the .ipk into the work folder, then open it in Build"
+msgstr ".ipk を作業フォルダに展開し、「作成」で開く"
+
+msgid ""
+"Unpacked into:\n"
+"%s"
+msgstr ""
+"展開先：\n"
+"%s"
+
+msgid "Unpacks an .ipk into a work folder with CONTROL/ and the files. From there you can open it in Build, change it and rebuild the package."
+msgstr ".ipk を CONTROL/ とファイルごと作業フォルダに展開します。そこから「作成」で開いて変更し、パッケージを作り直せます。"
+
+msgid "Unreadable package: %s"
+msgstr "読み取れないパッケージ：%s"
+
+msgid "Update CONTROL/ and .bb in the repository"
+msgstr "リポジトリの CONTROL/ と .bb を更新"
+
+msgid "Use a PC or the console to see its content."
+msgstr "内容を見るには PC またはコンソールを使ってください。"
+
+msgid "Version"
+msgstr "バージョン"
+
+msgid "View / edit"
+msgstr "表示 / 編集"
+
+msgid "View debug log"
+msgstr "デバッグログを表示"
+
+msgid "WORK"
+msgstr "作業"
+
+msgid "Warnings:"
+msgstr "警告："
+
+msgid "What do you want to package?"
+msgstr "何をパッケージにしますか？"
+
+msgid "What to package. OK: a folder on the box (your plugin folder or your GitHub repository with usr/...), an existing .ipk to edit, or an installed package."
+msgstr "パッケージにするもの。OK：受信機上のフォルダ（プラグインフォルダ、または usr/... を含む GitHub リポジトリ）、編集する既存の .ipk、またはインストール済みパッケージ。"
+
+msgid "When the source is a repository (usr/... with or without CONTROL/), after each build CONTROL/control, the enabled scripts and the .bb recipe are written there (an existing .bb only gets the new version). A backup of the old CONTROL/ goes to the work folder."
+msgstr "ソースがリポジトリ（CONTROL/ の有無を問わず usr/...）の場合、作成のたびに CONTROL/control、有効なスクリプト、.bb レシピが書き込まれます（既存の .bb は新しいバージョンのみ更新）。古い CONTROL/ のバックアップは作業フォルダに保存されます。"
+
+msgid "Which field?"
+msgstr "どの項目ですか？"
+
+msgid "Work folder"
+msgstr "作業フォルダ"
+
+msgid "Write Packages and Packages.gz for a folder"
+msgstr "フォルダの Packages と Packages.gz を書き出す"
+
+msgid "Writes actions and errors to %s. Turn it on and send that file to report a problem."
+msgstr "操作とエラーを %s に書き込みます。オンにして、このファイルを送って問題を報告してください。"
+
+msgid "Writes the Packages / Packages.gz index of a folder of .ipk files, to use it as a personal opkg feed (e.g. on GitHub)."
+msgstr ".ipk ファイルのフォルダの Packages / Packages.gz インデックスを書き出し、個人用の opkg フィードとして使えるようにします（例：GitHub）。"
+
+msgid "YELLOW"
+msgstr "黄"
+
+msgid "Yes"
+msgstr "はい"
+
+msgid "archive, extracted in /"
+msgstr "アーカイブ、/ に展開"
+
+msgid "build, install and unpack packages"
+msgstr "パッケージの作成・インストール・展開"
+
+msgid "empty"
+msgstr "空"
+
+msgid "empty: GREEN to add"
+msgstr "空：緑で追加"
+
+msgid "empty: the script will not be included. YELLOW: templates, GREEN: new line"
+msgstr "空：このスクリプトは含まれません。黄：テンプレート、緑：新しい行"
+
+msgid "from the feed"
+msgstr "フィードから"
+
+msgid "installed"
+msgstr "インストール済み"
+
+msgid "installed: %s -> update"
+msgstr "インストール済み：%s -> 更新"
+
+msgid "last built: %s"
+msgstr "前回の作成：%s"
+
+msgid "long scripts: write them on a PC and load them as .sh"
+msgstr "長いスクリプトは PC で書いて .sh として読み込んでください"
+
+msgid "no dependencies"
+msgstr "依存関係なし"
+
+msgid "none"
+msgstr "なし"
+
+msgid "not installed"
+msgstr "未インストール"
+
+msgid "off"
+msgstr "オフ"
+
+msgid "on, custom"
+msgstr "オン、独自"
+
+msgid "on, default"
+msgstr "オン、既定"
+
+msgid "opkg info"
+msgstr "opkg 情報"
+
+msgid "press OK to choose"
+msgstr "OK で選択"
+
+msgid "repository tree"
+msgstr "リポジトリのツリー"
+
+msgid "root"
+msgstr "ルート"
+
+msgid "same version already installed"
+msgstr "同じバージョンがインストール済み"
+
+msgid "scripts CRLF -> LF, owner root"
+msgstr "スクリプト CRLF -> LF、所有者 root"
+
+msgid "scripts LF, owner root: ok"
+msgstr "スクリプト LF、所有者 root：OK"
+
+msgid "this box"
+msgstr "この受信機"
+
+msgid "to install (run opkg update)"
+msgstr "要インストール（opkg update を実行）"
+
+msgid "unknown"
+msgstr "不明"
+
+msgid "version %s"
+msgstr "バージョン %s"

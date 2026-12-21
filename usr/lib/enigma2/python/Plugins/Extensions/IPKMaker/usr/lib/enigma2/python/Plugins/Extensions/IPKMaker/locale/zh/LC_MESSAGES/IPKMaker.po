@@ -1,0 +1,950 @@
+# IPKMaker translations
+msgid ""
+msgstr ""
+"Project-Id-Version: IPKMaker\n"
+"POT-Creation-Date: 2026-12-21 19:03+0000\n"
+"PO-Revision-Date: 2026-12-21 20:00+0000\n"
+"Last-Translator: Lululla\n"
+"Language-Team: Lululla\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%d .pyc / __pycache__"
+msgstr "%d .pyc / __pycache__"
+
+msgid "%d entries"
+msgstr "%d 个条目"
+
+msgid "%d files"
+msgstr "%d 个文件"
+
+msgid "%d installed packages"
+msgstr "%d 个已安装的软件包"
+
+msgid "%d lines"
+msgstr "%d 行"
+
+msgid "%d marked"
+msgstr "已标记 %d 个"
+
+msgid "%d plugin packages"
+msgstr "%d 个插件包"
+
+msgid ""
+"%s is already installed on the box.\n"
+"Scripts taken from %s: %s"
+msgstr ""
+"%s 已安装在接收机上。\n"
+"脚本取自 %s：%s"
+
+msgid "'all' for Python-only plugins. For compiled binaries: the box architecture. LEFT/RIGHT change it, OK shows the full list or lets you type one."
+msgstr "'all' 用于纯 Python 插件。编译的程序：接收机的架构。左/右键切换，OK 显示完整列表或手动输入。"
+
+msgid "(OK = empty)"
+msgstr "（OK = 清空）"
+
+msgid "* = required"
+msgstr "* = 必填"
+
+msgid "+ From installed"
+msgstr "+ 从已安装"
+
+msgid "+ Line"
+msgstr "+ 行"
+
+msgid "+ Type"
+msgstr "+ 输入"
+
+msgid "- Line"
+msgstr "- 行"
+
+msgid "- Remove"
+msgstr "- 删除"
+
+msgid "... %d more"
+msgstr "... 还有 %d 个"
+
+msgid "/  (root, recommended)"
+msgstr "/  （根目录，推荐）"
+
+msgid "Add an installed package"
+msgstr "添加已安装的软件包"
+
+msgid "An existing .ipk (unpacked to edit it)"
+msgstr "现有的 .ipk（解包后编辑）"
+
+msgid "An installed package"
+msgstr "已安装的软件包"
+
+msgid "Architecture"
+msgstr "架构"
+
+msgid "Architecture: change it. Scripts: choose the script"
+msgstr "架构：切换。脚本：选择脚本"
+
+msgid "Archive: extracted in the root / of the box."
+msgstr "压缩包：解压到接收机根目录 /。"
+
+msgid "Author proposed for new packages, e.g. Name <mail@domain.com>"
+msgstr "新软件包的默认作者，例如 Name <mail@domain.com>"
+
+msgid "Author, e.g. Name <mail@domain.com>. The default is set in Settings."
+msgstr "作者，例如 Name <mail@domain.com>。默认值在设置中指定。"
+
+msgid "BLUE"
+msgstr "蓝键"
+
+msgid "BLUE / EXIT"
+msgstr "蓝键 / EXIT"
+
+msgid "BLUE Unpack: extracts into %s with CONTROL/ and the files. Then you can open it in Build, change it and rebuild the ipk."
+msgstr "蓝键 解包：连同 CONTROL/ 和文件解压到 %s。之后可以在“构建”中打开、修改并重新生成 ipk。"
+
+msgid "Back"
+msgstr "返回"
+
+msgid "Back (the fields are kept for next time)"
+msgstr "返回（字段会保留到下次）"
+
+msgid "Back to the default script"
+msgstr "恢复默认脚本"
+
+msgid "Bookmarks"
+msgstr "书签"
+
+msgid "Bookmarks: /tmp, hdd, usb, Extensions, /etc/enigma2..."
+msgstr "书签：/tmp, hdd, usb, Extensions, /etc/enigma2..."
+
+msgid "Browse"
+msgstr "浏览"
+
+msgid "Browse the box folders..."
+msgstr "浏览接收机文件夹..."
+
+msgid "Build"
+msgstr "构建"
+
+msgid "Build IPK"
+msgstr "构建 IPK"
+
+msgid ""
+"Build failed:\n"
+"%s"
+msgstr ""
+"构建失败：\n"
+"%s"
+
+msgid "Build the .ipk in the output folder"
+msgstr "在输出文件夹中生成 .ipk"
+
+msgid "Build, install and unpack .ipk packages"
+msgstr "构建、安装和解包 .ipk 软件包"
+
+msgid "CONTENT"
+msgstr "内容"
+
+msgid "CONTROL / .bb not updated: %s"
+msgstr "CONTROL / .bb 未更新：%s"
+
+msgid "CONTROL PREVIEW"
+msgstr "CONTROL 预览"
+
+msgid "CONTROL found"
+msgstr "已找到 CONTROL"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid ""
+"Cannot open the ipk:\n"
+"%s"
+msgstr ""
+"无法打开 ipk：\n"
+"%s"
+
+msgid "Change the highlighted setting"
+msgstr "修改选中的设置"
+
+msgid "Checks"
+msgstr "检查"
+
+msgid "Choose"
+msgstr "选择"
+
+msgid "Choose a folder (e.g. your plugin in Extensions or your GitHub repository), fill in the control fields, add dependencies and scripts: GREEN builds the package."
+msgstr "选择一个文件夹（例如 Extensions 中的插件或你的 GitHub 仓库），填写 control 字段，添加依赖和脚本：绿键生成软件包。"
+
+msgid "Choose a package"
+msgstr "选择软件包"
+
+msgid "Choose the .ipk file"
+msgstr "选择 .ipk 文件"
+
+msgid "Choose the installed package"
+msgstr "选择已安装的软件包"
+
+msgid "Clean /tmp"
+msgstr "清理 /tmp"
+
+msgid "Cleaning done."
+msgstr "清理完成。"
+
+msgid "Clear"
+msgstr "清空"
+
+msgid "Clear all"
+msgstr "全部清空"
+
+msgid "Clear all fields"
+msgstr "清空所有字段"
+
+msgid "Clear all fields?"
+msgstr "清空所有字段？"
+
+msgid "Close IPK Maker"
+msgstr "关闭 IPK Maker"
+
+msgid "Configuration files not overwritten on update. Full paths."
+msgstr "更新时不会被覆盖的配置文件。使用完整路径。"
+
+msgid "Confirm"
+msgstr "确认"
+
+msgid "Confirm removal"
+msgstr "确认删除"
+
+msgid "Conflicts: opkg refuses to install if present. Replaces: packages replaced (e.g. an old name of the plugin)."
+msgstr "Conflicts：如果存在，opkg 拒绝安装。Replaces：被替换的软件包（例如插件的旧名称）。"
+
+msgid "Copy the .ipk files to /tmp or to a USB stick / HDD."
+msgstr "将 .ipk 文件复制到 /tmp 或 U 盘 / 硬盘。"
+
+msgid "Create a package from a folder on the box"
+msgstr "从接收机上的文件夹创建软件包"
+
+msgid "DEBUG"
+msgstr "调试"
+
+msgid "DEPENDENCIES"
+msgstr "依赖"
+
+msgid "DETAILS"
+msgstr "详情"
+
+msgid "Debug log"
+msgstr "调试日志"
+
+msgid "Default maintainer"
+msgstr "默认维护者"
+
+msgid "Delete .ipk/.tar.gz files and the work folder from /tmp"
+msgstr "删除 /tmp 中的 .ipk/.tar.gz 文件和工作文件夹"
+
+msgid ""
+"Delete from /tmp:\n"
+"- %d packages/archives (.ipk .tar.gz .tgz)\n"
+"- the work folder %s ?"
+msgstr ""
+"从 /tmp 删除：\n"
+"- %d 个软件包/压缩包（.ipk .tar.gz .tgz）\n"
+"- 工作文件夹 %s ？"
+
+msgid "Delete the line"
+msgstr "删除该行"
+
+msgid "Dependencies"
+msgstr "依赖"
+
+msgid "Depends not found in the feeds of this box: %s"
+msgstr "在本机的软件源中找不到 Depends：%s"
+
+msgid "Destination on STB"
+msgstr "接收机上的目标位置"
+
+msgid "Destination on STB: normally / (root). The plugin path inside the ipk is rebuilt from the chosen folder: see the green line."
+msgstr "接收机上的目标位置：通常为 /（根目录）。ipk 内的插件路径根据所选文件夹自动重建：见绿色行。"
+
+msgid "Disable"
+msgstr "禁用"
+
+msgid "Done"
+msgstr "完成"
+
+msgid "Done."
+msgstr "完成。"
+
+msgid "EXIT"
+msgstr "EXIT"
+
+msgid "EXIT: confirm"
+msgstr "EXIT：确认"
+
+msgid "Edit"
+msgstr "编辑"
+
+msgid "Edit Depends"
+msgstr "编辑 Depends"
+
+msgid "Edit entry"
+msgstr "编辑条目"
+
+msgid "Edit the entry"
+msgstr "编辑条目"
+
+msgid "Edit the highlighted row (folders, lists, choices or the virtual keyboard)"
+msgstr "编辑选中的行（文件夹、列表、选项或虚拟键盘）"
+
+msgid "Edit the line with the virtual keyboard"
+msgstr "用虚拟键盘编辑该行"
+
+msgid "Empty"
+msgstr "空"
+
+msgid "Empty %s ?"
+msgstr "清空 %s ？"
+
+msgid "Enable"
+msgstr "启用"
+
+msgid ""
+"Error:\n"
+"%s"
+msgstr ""
+"错误：\n"
+"%s"
+
+msgid "Error: %s"
+msgstr "错误：%s"
+
+msgid "Exclude .pyc / __pycache__"
+msgstr "排除 .pyc / __pycache__"
+
+msgid "Excluded"
+msgstr "已排除"
+
+msgid "Exit"
+msgstr "退出"
+
+msgid "Extract control, scripts and files to edit them"
+msgstr "解出 control、脚本和文件以便编辑"
+
+msgid "FILES"
+msgstr "文件"
+
+msgid "Files"
+msgstr "文件"
+
+msgid "Folder"
+msgstr "文件夹"
+
+msgid "Folder on the box (plugin folder or GitHub repository)"
+msgstr "接收机上的文件夹（插件文件夹或 GitHub 仓库）"
+
+msgid "Folder to package"
+msgstr "要打包的文件夹"
+
+msgid "Folder where .ipk files are unpacked (Unpack). OK empties it."
+msgstr ".ipk 解包所在的文件夹（解包）。OK 清空它。"
+
+msgid "Folder where built and repacked .ipk files are saved."
+msgstr "保存构建和重新打包的 .ipk 的文件夹。"
+
+msgid "Folder where the .ipk files are saved, default maintainer for new packages, .pyc exclusion, debug log for error reports."
+msgstr "保存 .ipk 的文件夹、新软件包的默认维护者、排除 .pyc、用于报告错误的调试日志。"
+
+msgid "Folder with the .ipk files"
+msgstr "包含 .ipk 文件的文件夹"
+
+msgid "Folders, default maintainer, debug log"
+msgstr "文件夹、默认维护者、调试日志"
+
+msgid "Forced install"
+msgstr "强制安装"
+
+msgid "Forced install (reinstall, overwrite, downgrade)"
+msgstr "强制安装（重新安装、覆盖、降级）"
+
+msgid "Forced removal"
+msgstr "强制删除"
+
+msgid "Forced removal, even if other packages depend on it"
+msgstr "强制删除，即使其他软件包依赖它"
+
+msgid "Free /tmp"
+msgstr "/tmp 剩余"
+
+msgid "From /tmp, USB or HDD - several files at once"
+msgstr "来自 /tmp、U 盘或硬盘 - 可同时多个文件"
+
+msgid "GENERAL"
+msgstr "常规"
+
+msgid "GREEN"
+msgstr "绿键"
+
+msgid "GREEN / OK: load the package in Build."
+msgstr "绿键 / OK：将软件包载入“构建”。"
+
+msgid ""
+"GREEN builds the ipk now in %s.\n"
+"BLUE opens it in Build to change version, fields or scripts first."
+msgstr ""
+"绿键立即在 %s 中生成 ipk。\n"
+"蓝键在“构建”中打开，先修改版本、字段或脚本。"
+
+msgid "GREEN removes with opkg: you can choose to delete the plugin folder left behind too. BLUE forces the removal even if other packages depend on it."
+msgstr "绿键通过 opkg 删除：也可以删除残留的插件文件夹。蓝键强制删除，即使其他软件包依赖它。"
+
+msgid "GREEN: new line below"
+msgstr "绿键：在下方新建一行"
+
+msgid "GREEN: select the highlighted folder (or the current one)"
+msgstr "绿键：选择高亮的文件夹（或当前文件夹）"
+
+msgid "Help"
+msgstr "帮助"
+
+msgid "Image"
+msgstr "镜像"
+
+msgid "Install"
+msgstr "安装"
+
+msgid "Install / Unpack"
+msgstr "安装 / 解包"
+
+msgid "Install IPK"
+msgstr "安装 IPK"
+
+msgid "Install path on box"
+msgstr "接收机上的安装路径"
+
+msgid "Install the marked packages, or the highlighted one"
+msgstr "安装已标记的软件包，或当前选中的"
+
+msgid "Installed package"
+msgstr "已安装的软件包"
+
+msgid "Installing"
+msgstr "正在安装"
+
+msgid "LAST BUILT PACKAGES"
+msgstr "最近构建的软件包"
+
+msgid "LEFT / RIGHT"
+msgstr "左 / 右"
+
+msgid "LEFT/RIGHT choose the script, OK: enable/disable, view/edit, back to default. preinst/postinst: before/after install, prerm/postrm: before/after removal. ON* = custom text."
+msgstr "左/右键选择脚本，OK：启用/禁用、查看/编辑、恢复默认。preinst/postinst：安装前/后，prerm/postrm：删除前/后。ON* = 自定义文本。"
+
+msgid "Leaves .pyc, .pyo and __pycache__ out of the packages: the box rebuilds them."
+msgstr "软件包中不包含 .pyc、.pyo 和 __pycache__：接收机会重新生成。"
+
+msgid "License (GPL, MIT... or type your own) and project page (e.g. GitHub)."
+msgstr "许可证（GPL、MIT... 或自行输入）和项目主页（例如 GitHub）。"
+
+msgid "Line %d"
+msgstr "第 %d 行"
+
+msgid "Lists the .ipk packages and .tar.gz archives found in /tmp and on the drives. Mark with OK, GREEN installs, YELLOW forces the install."
+msgstr "列出在 /tmp 和磁盘上找到的 .ipk 软件包和 .tar.gz 压缩包。用 OK 标记，绿键安装，黄键强制安装。"
+
+msgid "Load a .sh file from the box..."
+msgstr "从接收机加载 .sh 文件..."
+
+msgid "Load a .sh file, clear all"
+msgstr "加载 .sh 文件，全部清空"
+
+msgid "Load profile"
+msgstr "加载配置"
+
+msgid "Load script %s"
+msgstr "加载脚本 %s"
+
+msgid "Local feed"
+msgstr "本地软件源"
+
+msgid "MENU = profiles"
+msgstr "MENU = 配置"
+
+msgid "Mark / unmark the package (several at once)"
+msgstr "标记 / 取消标记软件包（可多个）"
+
+msgid "More..."
+msgstr "更多..."
+
+msgid "Move between the rows"
+msgstr "在各行之间移动"
+
+msgid "NOT in the feeds"
+msgstr "软件源中没有"
+
+msgid "New entry"
+msgstr "新条目"
+
+msgid "New line"
+msgstr "新行"
+
+msgid "New line below"
+msgstr "在下方新建一行"
+
+msgid "No"
+msgstr "否"
+
+msgid "No packages found"
+msgstr "未找到软件包"
+
+msgid "No saved profiles."
+msgstr "没有已保存的配置。"
+
+msgid "No templates found in %s"
+msgstr "在 %s 中未找到模板"
+
+msgid "OE: the OE version (e.g. 2.0). Source: the package name without the version, filled in automatically."
+msgstr "OE：OE 版本（例如 2.0）。Source：不含版本的软件包名称，自动填写。"
+
+msgid "OFF"
+msgstr "OFF"
+
+msgid "OK = edit"
+msgstr "OK = 编辑"
+
+msgid "OK = mark"
+msgstr "OK = 标记"
+
+msgid ""
+"OK: edit the highlighted entry.\n"
+"GREEN: type a name.\n"
+"YELLOW: choose among the installed packages.\n"
+"RED: remove the entry.\n"
+"BLUE or EXIT: confirm.\n"
+"\n"
+"Optional version, e.g.\n"
+"enigma2 (>= 2.0)"
+msgstr ""
+"OK：编辑选中的条目。\n"
+"绿键：输入名称。\n"
+"黄键：从已安装的软件包中选择。\n"
+"红键：删除条目。\n"
+"蓝键或 EXIT：确认。\n"
+"\n"
+"版本可选，例如\n"
+"enigma2 (>= 2.0)"
+
+msgid "OK: edit the line"
+msgstr "OK：编辑该行"
+
+msgid "OK: open folder"
+msgstr "OK：打开文件夹"
+
+msgid "OK: open folders and choose the file"
+msgstr "OK：打开文件夹并选择文件"
+
+msgid "ON"
+msgstr "ON"
+
+msgid "Only .ipk files can be unpacked."
+msgstr "只能解包 .ipk 文件。"
+
+msgid "Open"
+msgstr "打开"
+
+msgid "Open in Build"
+msgstr "在“构建”中打开"
+
+msgid "Open it in Build to change it before building"
+msgstr "在“构建”中打开以便构建前修改"
+
+msgid "Open the folder (or choose the file)"
+msgstr "打开文件夹（或选择文件）"
+
+msgid "Open the highlighted function"
+msgstr "打开选中的功能"
+
+msgid "Other (type it)..."
+msgstr "其他（手动输入）..."
+
+msgid "Output .ipk"
+msgstr "输出 .ipk"
+
+msgid "Output folder"
+msgstr "输出文件夹"
+
+msgid "PACKAGE"
+msgstr "软件包"
+
+msgid ""
+"Package built:\n"
+"%s\n"
+"\n"
+"Size: %s"
+msgstr ""
+"软件包已生成：\n"
+"%s\n"
+"\n"
+"大小：%s"
+
+msgid "Package name: %s"
+msgstr "软件包名称：%s"
+
+msgid "Package name: only lowercase, digits and . + -  e.g. enigma2-plugin-extensions-myplugin"
+msgstr "软件包名称：只能使用小写字母、数字和 . + -  例如 enigma2-plugin-extensions-myplugin"
+
+msgid ""
+"Package rebuilt:\n"
+"%s\n"
+"\n"
+"Size: %s"
+msgstr ""
+"软件包已重新生成：\n"
+"%s\n"
+"\n"
+"大小：%s"
+
+msgid "Package version. OK proposes the last built one +1. No spaces or '_'."
+msgstr "软件包版本。OK 建议上次构建的版本 +1。不能有空格或 '_'。"
+
+msgid ""
+"Packages and Packages.gz written\n"
+"%d packages in %s"
+msgstr ""
+"已写入 Packages 和 Packages.gz\n"
+"%d 个软件包，位于 %s"
+
+msgid "Packages installed by opkg before yours. A version is allowed: enigma2 (>= 2.0)"
+msgstr "opkg 在你的软件包之前安装的软件包。可以指定版本：enigma2 (>= 2.0)"
+
+msgid "Page up / down"
+msgstr "上一页 / 下一页"
+
+msgid "Parent folder"
+msgstr "上级文件夹"
+
+msgid "Plugin type: %s"
+msgstr "插件类型：%s"
+
+msgid "Plugins only"
+msgstr "仅插件"
+
+msgid "Profile saved: %s"
+msgstr "配置已保存：%s"
+
+msgid "Propose %s"
+msgstr "建议 %s"
+
+msgid "RED"
+msgstr "红键"
+
+msgid "RED / EXIT"
+msgstr "红键 / EXIT"
+
+msgid "RELATIONS"
+msgstr "关联"
+
+msgid "Rebuild the .ipk of the highlighted package now"
+msgstr "立即重新生成选中软件包的 .ipk"
+
+msgid "Rebuild the ipk of a plugin already on the box (backup)"
+msgstr "重新生成接收机上已安装插件的 ipk（备份）"
+
+msgid "Rebuilds the package of an installed plugin from the opkg data: files, control and scripts. Useful as a backup before updating."
+msgstr "根据 opkg 数据重新生成已安装插件的软件包：文件、control 和脚本。适合在更新前备份。"
+
+msgid "Recommends: installed when available. Provides: virtual names given by the package."
+msgstr "Recommends：如可用则安装。Provides：软件包提供的虚拟名称。"
+
+msgid "Remove"
+msgstr "删除"
+
+msgid "Remove %s"
+msgstr "删除 %s"
+
+msgid "Remove and also delete %s"
+msgstr "删除并同时清除 %s"
+
+msgid "Remove package"
+msgstr "删除软件包"
+
+msgid "Remove the entry"
+msgstr "删除条目"
+
+msgid "Remove the package (you can also delete the plugin folder left)"
+msgstr "删除软件包（也可以清除残留的插件文件夹）"
+
+msgid "Removing"
+msgstr "正在删除"
+
+msgid "Repack"
+msgstr "重新打包"
+
+msgid "Repack an installed package"
+msgstr "重新打包已安装的软件包"
+
+msgid ""
+"Repository updated:\n"
+"%s\n"
+"%s"
+msgstr ""
+"仓库已更新：\n"
+"%s\n"
+"%s"
+
+msgid "Restart the Enigma2 GUI now?"
+msgstr "现在重启 Enigma2 界面吗？"
+
+msgid "SCRIPTS"
+msgstr "脚本"
+
+msgid "SELECTED PACKAGE"
+msgstr "选中的软件包"
+
+msgid "SOURCE"
+msgstr "来源"
+
+msgid "Save / load a profile, clear all fields"
+msgstr "保存 / 加载配置，清空所有字段"
+
+msgid "Save profile"
+msgstr "保存配置"
+
+msgid "Script included / not included / included with your own text"
+msgstr "脚本包含 / 不包含 / 使用自定义文本包含"
+
+msgid "Script: %s"
+msgstr "脚本：%s"
+
+msgid "Scripts"
+msgstr "脚本"
+
+msgid "Scripts: enable/disable, edit, templates"
+msgstr "脚本：启用/禁用、编辑、模板"
+
+msgid "Section: category in the feed (extra, softcams, picons...). Priority: usually optional."
+msgstr "Section：软件源中的分类（extra, softcams, picons...）。Priority：通常为 optional。"
+
+msgid "Select"
+msgstr "选择"
+
+msgid "Select the highlighted folder, or the current one"
+msgstr "选择高亮的文件夹，或当前文件夹"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Short description, shown by the plugin managers."
+msgstr "简短描述，由插件管理器显示。"
+
+msgid "Show all"
+msgstr "显示全部"
+
+msgid "Show all packages / plugins only"
+msgstr "显示所有软件包 / 仅插件"
+
+msgid "Shows the debug log. GREEN clears it."
+msgstr "显示调试日志。绿键清空。"
+
+msgid "Stay here"
+msgstr "留在此处"
+
+msgid "Switch Yes / No"
+msgstr "切换 是 / 否"
+
+msgid "THIS BOX"
+msgstr "本机"
+
+msgid "Templates"
+msgstr "模板"
+
+msgid "Templates (scripts/ folder of the plugin and /etc/enigma2/ipkmaker/scripts)"
+msgstr "模板（插件的 scripts/ 文件夹和 /etc/enigma2/ipkmaker/scripts）"
+
+msgid "Templates for %s"
+msgstr "%s 的模板"
+
+msgid "The log is empty. Enable it in Settings."
+msgstr "日志为空。请在设置中启用。"
+
+msgid "This help"
+msgstr "本帮助"
+
+msgid "Type a new entry"
+msgstr "输入新条目"
+
+msgid "Type it..."
+msgstr "手动输入..."
+
+msgid "UP / DOWN"
+msgstr "上 / 下"
+
+msgid ""
+"Unexpected error:\n"
+"%s\n"
+"\n"
+"Enable the debug log in Settings and send %s to report it."
+msgstr ""
+"意外错误：\n"
+"%s\n"
+"\n"
+"请在设置中启用调试日志，并发送 %s 进行报告。"
+
+msgid "Uninstall with opkg and clean leftovers"
+msgstr "用 opkg 卸载并清理残留"
+
+msgid "Uninstalls a package with opkg. On request it also deletes the plugin folder left behind (e.g. .pyc files or settings)."
+msgstr "用 opkg 卸载软件包。如有需要，也会删除残留的插件文件夹（例如 .pyc 文件或设置）。"
+
+msgid "Unpack"
+msgstr "解包"
+
+msgid "Unpack IPK"
+msgstr "解包 IPK"
+
+msgid "Unpack the .ipk into the work folder, then open it in Build"
+msgstr "将 .ipk 解包到工作文件夹，然后在“构建”中打开"
+
+msgid ""
+"Unpacked into:\n"
+"%s"
+msgstr ""
+"已解包到：\n"
+"%s"
+
+msgid "Unpacks an .ipk into a work folder with CONTROL/ and the files. From there you can open it in Build, change it and rebuild the package."
+msgstr "将 .ipk 连同 CONTROL/ 和文件解包到工作文件夹。之后可以在“构建”中打开、修改并重新生成软件包。"
+
+msgid "Unreadable package: %s"
+msgstr "无法读取的软件包：%s"
+
+msgid "Update CONTROL/ and .bb in the repository"
+msgstr "更新仓库中的 CONTROL/ 和 .bb"
+
+msgid "Use a PC or the console to see its content."
+msgstr "请使用电脑或控制台查看其内容。"
+
+msgid "Version"
+msgstr "版本"
+
+msgid "View / edit"
+msgstr "查看 / 编辑"
+
+msgid "View debug log"
+msgstr "查看调试日志"
+
+msgid "WORK"
+msgstr "工作"
+
+msgid "Warnings:"
+msgstr "警告："
+
+msgid "What do you want to package?"
+msgstr "你想打包什么？"
+
+msgid "What to package. OK: a folder on the box (your plugin folder or your GitHub repository with usr/...), an existing .ipk to edit, or an installed package."
+msgstr "要打包的内容。OK：接收机上的文件夹（你的插件文件夹或包含 usr/... 的 GitHub 仓库）、要编辑的现有 .ipk，或已安装的软件包。"
+
+msgid "When the source is a repository (usr/... with or without CONTROL/), after each build CONTROL/control, the enabled scripts and the .bb recipe are written there (an existing .bb only gets the new version). A backup of the old CONTROL/ goes to the work folder."
+msgstr "当来源是仓库（usr/...，有或没有 CONTROL/）时，每次构建后都会写入 CONTROL/control、已启用的脚本和 .bb 配方（现有的 .bb 只更新版本）。旧的 CONTROL/ 会备份到工作文件夹。"
+
+msgid "Which field?"
+msgstr "哪个字段？"
+
+msgid "Work folder"
+msgstr "工作文件夹"
+
+msgid "Write Packages and Packages.gz for a folder"
+msgstr "为文件夹写入 Packages 和 Packages.gz"
+
+msgid "Writes actions and errors to %s. Turn it on and send that file to report a problem."
+msgstr "将操作和错误写入 %s。开启后发送该文件即可报告问题。"
+
+msgid "Writes the Packages / Packages.gz index of a folder of .ipk files, to use it as a personal opkg feed (e.g. on GitHub)."
+msgstr "为包含 .ipk 文件的文件夹写入 Packages / Packages.gz 索引，用作个人 opkg 软件源（例如放在 GitHub 上）。"
+
+msgid "YELLOW"
+msgstr "黄键"
+
+msgid "Yes"
+msgstr "是"
+
+msgid "archive, extracted in /"
+msgstr "压缩包，解压到 /"
+
+msgid "build, install and unpack packages"
+msgstr "构建、安装和解包软件包"
+
+msgid "empty"
+msgstr "空"
+
+msgid "empty: GREEN to add"
+msgstr "空：按绿键添加"
+
+msgid "empty: the script will not be included. YELLOW: templates, GREEN: new line"
+msgstr "空：该脚本不会被包含。黄键：模板，绿键：新行"
+
+msgid "from the feed"
+msgstr "来自软件源"
+
+msgid "installed"
+msgstr "已安装"
+
+msgid "installed: %s -> update"
+msgstr "已安装：%s -> 更新"
+
+msgid "last built: %s"
+msgstr "上次构建：%s"
+
+msgid "long scripts: write them on a PC and load them as .sh"
+msgstr "较长的脚本：在电脑上编写，再作为 .sh 加载"
+
+msgid "no dependencies"
+msgstr "无依赖"
+
+msgid "none"
+msgstr "无"
+
+msgid "not installed"
+msgstr "未安装"
+
+msgid "off"
+msgstr "关"
+
+msgid "on, custom"
+msgstr "开，自定义"
+
+msgid "on, default"
+msgstr "开，默认"
+
+msgid "opkg info"
+msgstr "opkg 信息"
+
+msgid "press OK to choose"
+msgstr "按 OK 选择"
+
+msgid "repository tree"
+msgstr "仓库目录树"
+
+msgid "root"
+msgstr "根目录"
+
+msgid "same version already installed"
+msgstr "已安装相同版本"
+
+msgid "scripts CRLF -> LF, owner root"
+msgstr "脚本 CRLF -> LF，所有者 root"
+
+msgid "scripts LF, owner root: ok"
+msgstr "脚本 LF，所有者 root：正常"
+
+msgid "this box"
+msgstr "本机"
+
+msgid "to install (run opkg update)"
+msgstr "需安装（请运行 opkg update）"
+
+msgid "unknown"
+msgstr "未知"
+
+msgid "version %s"
+msgstr "版本 %s"
