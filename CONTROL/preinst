@@ -1,0 +1,10 @@
+#!/bin/sh
+echo "Checking for an older version of IPKMaker..."
+if [ -d "/usr/lib/enigma2/python/Plugins/Extensions/IPKMaker" ]; then
+    rm -rf "/usr/lib/enigma2/python/Plugins/Extensions/IPKMaker" > /dev/null 2>&1
+    echo "An older version of IPKMaker was found and removed."
+else
+    echo "IPKMaker was not found on the box: new installation."
+fi
+echo "Proceeding to installation..."
+exit 0

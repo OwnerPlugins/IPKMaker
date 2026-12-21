@@ -1,0 +1,14 @@
+#!/bin/sh
+case "$1" in
+    remove|purge|"") ;;
+    *) exit 0 ;;
+esac
+if [ -d "/usr/lib/enigma2/python/Plugins/Extensions/IPKMaker" ]; then
+    rm -rf "/usr/lib/enigma2/python/Plugins/Extensions/IPKMaker" > /dev/null 2>&1
+    echo "Plugin folder removed: /usr/lib/enigma2/python/Plugins/Extensions/IPKMaker"
+fi
+echo "****************************************"
+echo "*  IPKMaker removed."
+echo "*  Please restart Enigma2.             *"
+echo "****************************************"
+exit 0

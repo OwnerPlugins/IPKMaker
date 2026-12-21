@@ -1,0 +1,11 @@
+Package: enigma2-plugin-extensions-ipkmaker
+Version: 1.0
+Description: IPK Maker - build, install, unpack, repack and remove .ipk packages on the box
+Section: extra
+Priority: optional
+Maintainer: Lululla
+License: GPL-3.0
+Architecture: all
+OE: 2.0
+Homepage: https://github.com/Belfagor2005/IPKMaker
+Source: enigma2-plugin-extensions-ipkmaker

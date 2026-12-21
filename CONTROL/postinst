@@ -1,0 +1,8 @@
+#!/bin/sh
+find "/usr/lib/enigma2/python/Plugins/Extensions/IPKMaker" -name '__pycache__' -type d -exec rm -rf {} + > /dev/null 2>&1
+find "/usr/lib/enigma2/python/Plugins/Extensions/IPKMaker" -type f -exec chmod 644 {} \; > /dev/null 2>&1
+find "/usr/lib/enigma2/python/Plugins/Extensions/IPKMaker" -type d -exec chmod 755 {} \; > /dev/null 2>&1
+find "/usr/lib/enigma2/python/Plugins/Extensions/IPKMaker" -name '*.sh' -exec chmod 755 {} \; > /dev/null 2>&1
+echo "IPKMaker 1.0 installed successfully."
+echo "Please restart Enigma2 to load the plugin."
+exit 0
