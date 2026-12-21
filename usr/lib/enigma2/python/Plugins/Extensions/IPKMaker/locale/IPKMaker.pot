@@ -1,0 +1,1224 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: IPK Maker 1.0\n"
+"POT-Creation-Date: 2026-12-21 19:03+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Missing control file"
+msgstr ""
+
+msgid "The install path on the box cannot be the root '/'"
+msgstr ""
+
+msgid "No files to put in the package"
+msgstr ""
+
+msgid "Not a valid .ipk package"
+msgstr ""
+
+#: plugin.py:236
+#, python-format
+msgid "Unexpected error:\n%s\n\nEnable the debug log in Settings and send %s to report it."
+msgstr ""
+
+#: plugin.py:285
+msgid "Restart the Enigma2 GUI now?"
+msgstr ""
+
+#: plugin.py:427
+msgid "unknown"
+msgstr ""
+
+#: plugin.py:489
+msgid "none"
+msgstr ""
+
+#: plugin.py:618
+msgid "Build IPK"
+msgstr ""
+
+#: plugin.py:618
+msgid "Create a package from a folder on the box"
+msgstr ""
+
+#: plugin.py:619
+msgid "Choose a folder (e.g. your plugin in Extensions or your GitHub repository), fill in the control fields, add dependencies and scripts: GREEN builds the package."
+msgstr ""
+
+#: plugin.py:621
+msgid "Install IPK"
+msgstr ""
+
+#: plugin.py:621
+msgid "From /tmp, USB or HDD - several files at once"
+msgstr ""
+
+#: plugin.py:622
+msgid "Lists the .ipk packages and .tar.gz archives found in /tmp and on the drives. Mark with OK, GREEN installs, YELLOW forces the install."
+msgstr ""
+
+#: plugin.py:624
+msgid "Unpack IPK"
+msgstr ""
+
+#: plugin.py:624
+msgid "Extract control, scripts and files to edit them"
+msgstr ""
+
+#: plugin.py:625
+msgid "Unpacks an .ipk into a work folder with CONTROL/ and the files. From there you can open it in Build, change it and rebuild the package."
+msgstr ""
+
+#: plugin.py:627
+msgid "Repack an installed package"
+msgstr ""
+
+#: plugin.py:627
+msgid "Rebuild the ipk of a plugin already on the box (backup)"
+msgstr ""
+
+#: plugin.py:628
+msgid "Rebuilds the package of an installed plugin from the opkg data: files, control and scripts. Useful as a backup before updating."
+msgstr ""
+
+#: plugin.py:630
+msgid "Remove package"
+msgstr ""
+
+#: plugin.py:630
+msgid "Uninstall with opkg and clean leftovers"
+msgstr ""
+
+#: plugin.py:631
+msgid "Uninstalls a package with opkg. On request it also deletes the plugin folder left behind (e.g. .pyc files or settings)."
+msgstr ""
+
+#: plugin.py:633
+msgid "Local feed"
+msgstr ""
+
+#: plugin.py:633
+msgid "Write Packages and Packages.gz for a folder"
+msgstr ""
+
+#: plugin.py:634
+msgid "Writes the Packages / Packages.gz index of a folder of .ipk files, to use it as a personal opkg feed (e.g. on GitHub)."
+msgstr ""
+
+#: plugin.py:636
+msgid "Settings"
+msgstr ""
+
+#: plugin.py:636
+msgid "Folders, default maintainer, debug log"
+msgstr ""
+
+#: plugin.py:637
+msgid "Folder where the .ipk files are saved, default maintainer for new packages, .pyc exclusion, debug log for error reports."
+msgstr ""
+
+#: plugin.py:649
+msgid "Open the highlighted function"
+msgstr ""
+
+#: plugin.py:650
+msgid "YELLOW"
+msgstr ""
+
+#: plugin.py:650
+msgid "Delete .ipk/.tar.gz files and the work folder from /tmp"
+msgstr ""
+
+#: plugin.py:651
+msgid "BLUE"
+msgstr ""
+
+#: plugin.py:652
+msgid "RED / EXIT"
+msgstr ""
+
+#: plugin.py:652
+msgid "Close IPK Maker"
+msgstr ""
+
+#: plugin.py:653
+msgid "This help"
+msgstr ""
+
+#: plugin.py:671
+msgid "Exit"
+msgstr ""
+
+#: plugin.py:671
+msgid "Open"
+msgstr ""
+
+#: plugin.py:671
+msgid "Clean /tmp"
+msgstr ""
+
+#: plugin.py:672
+msgid "build, install and unpack packages"
+msgstr ""
+
+#: plugin.py:676
+msgid "THIS BOX"
+msgstr ""
+
+#: plugin.py:677
+msgid "Image"
+msgstr ""
+
+#: plugin.py:677
+msgid "Architecture"
+msgstr ""
+
+#: plugin.py:677
+msgid "opkg info"
+msgstr ""
+
+#: plugin.py:677
+msgid "Free /tmp"
+msgstr ""
+
+#: plugin.py:678
+msgid "Output .ipk"
+msgstr ""
+
+#: plugin.py:680
+msgid "LAST BUILT PACKAGES"
+msgstr ""
+
+#: plugin.py:734
+msgid "Folder with the .ipk files"
+msgstr ""
+
+#: plugin.py:747
+#, python-format
+msgid "Packages and Packages.gz written\n%d packages in %s"
+msgstr ""
+
+#: plugin.py:750
+#, python-format
+msgid "Error: %s"
+msgstr ""
+
+#: plugin.py:754
+#, python-format
+msgid "Delete from /tmp:\n- %d packages/archives (.ipk .tar.gz .tgz)\n- the work folder %s ?"
+msgstr ""
+
+#: plugin.py:766
+msgid "Cleaning done."
+msgstr ""
+
+#: plugin.py:799
+msgid "What to package. OK: a folder on the box (your plugin folder or your GitHub repository with usr/...), an existing .ipk to edit, or an installed package."
+msgstr ""
+
+#: plugin.py:801
+msgid "Destination on STB: normally / (root). The plugin path inside the ipk is rebuilt from the chosen folder: see the green line."
+msgstr ""
+
+#: plugin.py:803
+msgid "Package name: only lowercase, digits and . + -  e.g. enigma2-plugin-extensions-myplugin"
+msgstr ""
+
+#: plugin.py:804
+msgid "Package version. OK proposes the last built one +1. No spaces or '_'."
+msgstr ""
+
+#: plugin.py:805
+msgid "Short description, shown by the plugin managers."
+msgstr ""
+
+#: plugin.py:806
+msgid "Author, e.g. Name <mail@domain.com>. The default is set in Settings."
+msgstr ""
+
+#: plugin.py:807
+msgid "'all' for Python-only plugins. For compiled binaries: the box architecture. LEFT/RIGHT change it, OK shows the full list or lets you type one."
+msgstr ""
+
+#: plugin.py:809
+msgid "Section: category in the feed (extra, softcams, picons...). Priority: usually optional."
+msgstr ""
+
+#: plugin.py:810
+msgid "License (GPL, MIT... or type your own) and project page (e.g. GitHub)."
+msgstr ""
+
+#: plugin.py:811
+msgid "OE: the OE version (e.g. 2.0). Source: the package name without the version, filled in automatically."
+msgstr ""
+
+#: plugin.py:813
+msgid "Packages installed by opkg before yours. A version is allowed: enigma2 (>= 2.0)"
+msgstr ""
+
+#: plugin.py:814
+msgid "Recommends: installed when available. Provides: virtual names given by the package."
+msgstr ""
+
+#: plugin.py:815
+msgid "Conflicts: opkg refuses to install if present. Replaces: packages replaced (e.g. an old name of the plugin)."
+msgstr ""
+
+#: plugin.py:817
+msgid "Configuration files not overwritten on update. Full paths."
+msgstr ""
+
+#: plugin.py:818
+msgid "LEFT/RIGHT choose the script, OK: enable/disable, view/edit, back to default. preinst/postinst: before/after install, prerm/postrm: before/after removal. ON* = custom text."
+msgstr ""
+
+#: plugin.py:827
+msgid "Edit the highlighted row (folders, lists, choices or the virtual keyboard)"
+msgstr ""
+
+#: plugin.py:828
+msgid "UP / DOWN"
+msgstr ""
+
+#: plugin.py:828
+msgid "Move between the rows"
+msgstr ""
+
+#: plugin.py:829
+msgid "LEFT / RIGHT"
+msgstr ""
+
+#: plugin.py:829
+msgid "Architecture: change it. Scripts: choose the script"
+msgstr ""
+
+#: plugin.py:830
+msgid "GREEN"
+msgstr ""
+
+#: plugin.py:830
+msgid "Build the .ipk in the output folder"
+msgstr ""
+
+#: plugin.py:831
+msgid "Edit Depends"
+msgstr ""
+
+#: plugin.py:832
+msgid "Scripts: enable/disable, edit, templates"
+msgstr ""
+
+#: plugin.py:833
+msgid "Save / load a profile, clear all fields"
+msgstr ""
+
+#: plugin.py:834
+msgid "Back (the fields are kept for next time)"
+msgstr ""
+
+#: plugin.py:835
+msgid "Script included / not included / included with your own text"
+msgstr ""
+
+#: plugin.py:848
+msgid "Back"
+msgstr ""
+
+#: plugin.py:848
+msgid "Build"
+msgstr ""
+
+#: plugin.py:848
+msgid "Dependencies"
+msgstr ""
+
+#: plugin.py:848
+msgid "Scripts"
+msgstr ""
+
+#: plugin.py:849
+msgid "MENU = profiles"
+msgstr ""
+
+#: plugin.py:849
+msgid "OK = edit"
+msgstr ""
+
+#: plugin.py:849
+msgid "* = required"
+msgstr ""
+
+#: plugin.py:852
+msgid "CONTROL PREVIEW"
+msgstr ""
+
+#: plugin.py:854
+msgid "CONTENT"
+msgstr ""
+
+#: plugin.py:855
+msgid "Files"
+msgstr ""
+
+#: plugin.py:855
+msgid "Excluded"
+msgstr ""
+
+#: plugin.py:855
+msgid "Checks"
+msgstr ""
+
+#: plugin.py:915
+msgid "SOURCE"
+msgstr ""
+
+#: plugin.py:918
+msgid "Installed package"
+msgstr ""
+
+#: plugin.py:919
+#, python-format
+msgid "%d files"
+msgstr ""
+
+#: plugin.py:921
+msgid "CONTROL found"
+msgstr ""
+
+#: plugin.py:921
+msgid "repository tree"
+msgstr ""
+
+#: plugin.py:922
+msgid "press OK to choose"
+msgstr ""
+
+#: plugin.py:924
+msgid "root"
+msgstr ""
+
+#: plugin.py:928
+msgid "PACKAGE"
+msgstr ""
+
+#: plugin.py:930
+#, python-format
+msgid "last built: %s"
+msgstr ""
+
+#: plugin.py:934
+msgid "this box"
+msgstr ""
+
+#: plugin.py:938
+msgid "RELATIONS"
+msgstr ""
+
+#: plugin.py:962
+msgid "OFF"
+msgstr ""
+
+#: plugin.py:962
+msgid "ON"
+msgstr ""
+
+#: plugin.py:1057
+#, python-format
+msgid "%d .pyc / __pycache__"
+msgstr ""
+
+#: plugin.py:1058
+msgid "scripts CRLF -> LF, owner root"
+msgstr ""
+
+#: plugin.py:1058
+msgid "scripts LF, owner root: ok"
+msgstr ""
+
+#: plugin.py:1077
+#, python-format
+msgid "Propose %s"
+msgstr ""
+
+#: plugin.py:1088
+msgid "Which field?"
+msgstr ""
+
+#: plugin.py:1097
+msgid "Other (type it)..."
+msgstr ""
+
+#: plugin.py:1104
+msgid "Empty"
+msgstr ""
+
+#: plugin.py:1109
+#, python-format
+msgid "Package name: %s"
+msgstr ""
+
+#: plugin.py:1120
+msgid "Install path on box"
+msgstr ""
+
+#: plugin.py:1157
+msgid "off"
+msgstr ""
+
+#: plugin.py:1158
+msgid "on, custom"
+msgstr ""
+
+#: plugin.py:1158
+msgid "on, default"
+msgstr ""
+
+#: plugin.py:1165
+msgid "Disable"
+msgstr ""
+
+#: plugin.py:1165
+msgid "Enable"
+msgstr ""
+
+#: plugin.py:1166
+msgid "View / edit"
+msgstr ""
+
+#: plugin.py:1168
+msgid "Back to the default script"
+msgstr ""
+
+#: plugin.py:1228
+msgid "Folder on the box (plugin folder or GitHub repository)"
+msgstr ""
+
+#: plugin.py:1229
+msgid "An existing .ipk (unpacked to edit it)"
+msgstr ""
+
+#: plugin.py:1230
+msgid "An installed package"
+msgstr ""
+
+#: plugin.py:1231
+msgid "What do you want to package?"
+msgstr ""
+
+#: plugin.py:1238
+msgid "Folder to package"
+msgstr ""
+
+#: plugin.py:1241
+msgid "Choose the .ipk file"
+msgstr ""
+
+#: plugin.py:1252
+msgid "/  (root, recommended)"
+msgstr ""
+
+#: plugin.py:1253
+msgid "Browse the box folders..."
+msgstr ""
+
+#: plugin.py:1253
+msgid "Type it..."
+msgstr ""
+
+#: plugin.py:1257
+#, python-format
+msgid "Plugin type: %s"
+msgstr ""
+
+#: plugin.py:1258
+msgid "Destination on STB"
+msgstr ""
+
+#: plugin.py:1338
+#, python-format
+msgid "%s is already installed on the box.\nScripts taken from %s: %s"
+msgstr ""
+
+#: plugin.py:1348
+#, python-format
+msgid "Cannot open the ipk:\n%s"
+msgstr ""
+
+#: plugin.py:1390
+msgid "No files: choose the installed package again"
+msgstr ""
+
+#: plugin.py:1393
+msgid "Choose the source folder first"
+msgstr ""
+
+#: plugin.py:1396
+msgid "You cannot package the whole root /"
+msgstr ""
+
+#: plugin.py:1399
+msgid "The output folder is inside the source: change it in Settings"
+msgstr ""
+
+#: plugin.py:1409
+msgid "No usr/ or etc/ folder in the repository"
+msgstr ""
+
+#: plugin.py:1421
+#, python-format
+msgid "Depends not found in the feeds of this box: %s"
+msgstr ""
+
+#: plugin.py:1428
+#, python-format
+msgid "Build failed:\n%s"
+msgstr ""
+
+#: plugin.py:1434
+#, python-format
+msgid "Package built:\n%s\n\nSize: %s"
+msgstr ""
+
+#: plugin.py:1440
+#, python-format
+msgid "CONTROL / .bb not updated: %s"
+msgstr ""
+
+#: plugin.py:1442
+msgid "Warnings:"
+msgstr ""
+
+#: plugin.py:1485
+#, python-format
+msgid "Repository updated:\n%s\n%s"
+msgstr ""
+
+#: plugin.py:1489
+msgid "Save profile"
+msgstr ""
+
+#: plugin.py:1489
+msgid "Load profile"
+msgstr ""
+
+#: plugin.py:1489
+msgid "Clear all fields"
+msgstr ""
+
+#: plugin.py:1498
+#, python-format
+msgid "Profile saved: %s"
+msgstr ""
+
+#: plugin.py:1505
+msgid "No saved profiles."
+msgstr ""
+
+#: plugin.py:1510
+msgid "Clear all fields?"
+msgstr ""
+
+#: plugin.py:1545
+msgid "Mark / unmark the package (several at once)"
+msgstr ""
+
+#: plugin.py:1546
+msgid "Install the marked packages, or the highlighted one"
+msgstr ""
+
+#: plugin.py:1547
+msgid "Forced install (reinstall, overwrite, downgrade)"
+msgstr ""
+
+#: plugin.py:1548
+msgid "Unpack the .ipk into the work folder, then open it in Build"
+msgstr ""
+
+#: plugin.py:1549
+msgid "Page up / down"
+msgstr ""
+
+#: plugin.py:1566
+msgid "Install / Unpack"
+msgstr ""
+
+#: plugin.py:1566
+msgid "Install"
+msgstr ""
+
+#: plugin.py:1566
+msgid "Forced install"
+msgstr ""
+
+#: plugin.py:1566
+msgid "Unpack"
+msgstr ""
+
+#: plugin.py:1569
+msgid "SELECTED PACKAGE"
+msgstr ""
+
+#: plugin.py:1572
+msgid "DEPENDENCIES"
+msgstr ""
+
+#: plugin.py:1573
+msgid "FILES"
+msgstr ""
+
+#: plugin.py:1575
+#, python-format
+msgid "BLUE Unpack: extracts into %s with CONTROL/ and the files. Then you can open it in Build, change it and rebuild the ipk."
+msgstr ""
+
+#: plugin.py:1628
+msgid "archive, extracted in /"
+msgstr ""
+
+#: plugin.py:1635
+msgid "OK = mark"
+msgstr ""
+
+#: plugin.py:1635
+#, python-format
+msgid "%d marked"
+msgstr ""
+
+#: plugin.py:1637
+msgid "No packages found"
+msgstr ""
+
+#: plugin.py:1638
+msgid "Copy the .ipk files to /tmp or to a USB stick / HDD."
+msgstr ""
+
+#: plugin.py:1691
+msgid "Archive: extracted in the root / of the box."
+msgstr ""
+
+#: plugin.py:1692
+msgid "Use a PC or the console to see its content."
+msgstr ""
+
+#: plugin.py:1697
+#, python-format
+msgid "Unreadable package: %s"
+msgstr ""
+
+#: plugin.py:1701
+msgid "not installed"
+msgstr ""
+
+#: plugin.py:1703
+msgid "same version already installed"
+msgstr ""
+
+#: plugin.py:1705
+#, python-format
+msgid "installed: %s -> update"
+msgstr ""
+
+#: plugin.py:1706
+#, python-format
+msgid "version %s"
+msgstr ""
+
+#: plugin.py:1710
+msgid "installed"
+msgstr ""
+
+#: plugin.py:1710
+msgid "from the feed"
+msgstr ""
+
+#: plugin.py:1711
+msgid "NOT in the feeds"
+msgstr ""
+
+#: plugin.py:1711
+msgid "to install (run opkg update)"
+msgstr ""
+
+#: plugin.py:1716
+msgid "no dependencies"
+msgstr ""
+
+#: plugin.py:1727
+#, python-format
+msgid "... %d more"
+msgstr ""
+
+#: plugin.py:1728
+msgid "SCRIPTS"
+msgstr ""
+
+#: plugin.py:1750
+msgid "Installing"
+msgstr ""
+
+#: plugin.py:1766
+msgid "Only .ipk files can be unpacked."
+msgstr ""
+
+#: plugin.py:1774
+#, python-format
+msgid "Unpacked into:\n%s"
+msgstr ""
+
+#: plugin.py:1775
+msgid "Stay here"
+msgstr ""
+
+#: plugin.py:1788
+msgid "Rebuild the .ipk of the highlighted package now"
+msgstr ""
+
+#: plugin.py:1789
+msgid "Open it in Build to change it before building"
+msgstr ""
+
+#: plugin.py:1792
+msgid "Remove the package (you can also delete the plugin folder left)"
+msgstr ""
+
+#: plugin.py:1793
+msgid "Forced removal, even if other packages depend on it"
+msgstr ""
+
+#: plugin.py:1794
+msgid "Show all packages / plugins only"
+msgstr ""
+
+#: plugin.py:1812
+msgid "Repack"
+msgstr ""
+
+#: plugin.py:1812
+msgid "Open in Build"
+msgstr ""
+
+#: plugin.py:1813
+#, python-format
+msgid "GREEN builds the ipk now in %s.\nBLUE opens it in Build to change version, fields or scripts first."
+msgstr ""
+
+#: plugin.py:1816
+msgid "Remove"
+msgstr ""
+
+#: plugin.py:1816
+msgid "Forced removal"
+msgstr ""
+
+#: plugin.py:1817
+msgid "GREEN removes with opkg: you can choose to delete the plugin folder left behind too. BLUE forces the removal even if other packages depend on it."
+msgstr ""
+
+#: plugin.py:1823
+msgid "DETAILS"
+msgstr ""
+
+#: plugin.py:1824
+msgid "Version"
+msgstr ""
+
+#: plugin.py:1824
+msgid "Folder"
+msgstr ""
+
+#: plugin.py:1851
+msgid "Show all"
+msgstr ""
+
+#: plugin.py:1851
+msgid "Plugins only"
+msgstr ""
+
+#: plugin.py:1852
+#, python-format
+msgid "%d plugin packages"
+msgstr ""
+
+#: plugin.py:1852
+#, python-format
+msgid "%d installed packages"
+msgstr ""
+
+#: plugin.py:1927
+#, python-format
+msgid "Error:\n%s"
+msgstr ""
+
+#: plugin.py:1931
+#, python-format
+msgid "Package rebuilt:\n%s\n\nSize: %s"
+msgstr ""
+
+#: plugin.py:1939
+#, python-format
+msgid "Remove %s"
+msgstr ""
+
+#: plugin.py:1941
+#, python-format
+msgid "Remove and also delete %s"
+msgstr ""
+
+#: plugin.py:1942
+msgid "Cancel"
+msgstr ""
+
+#: plugin.py:1944
+msgid "Confirm removal"
+msgstr ""
+
+#: plugin.py:1955
+msgid "Removing"
+msgstr ""
+
+#: plugin.py:1967
+msgid "Choose the installed package"
+msgstr ""
+
+#: plugin.py:1969
+msgid "Choose"
+msgstr ""
+
+#: plugin.py:1971
+msgid "GREEN / OK: load the package in Build."
+msgstr ""
+
+#: plugin.py:1987
+msgid "Change the highlighted setting"
+msgstr ""
+
+#: plugin.py:1988
+msgid "Switch Yes / No"
+msgstr ""
+
+#: plugin.py:1996
+msgid "Edit"
+msgstr ""
+
+#: plugin.py:2008
+msgid "Folder where built and repacked .ipk files are saved."
+msgstr ""
+
+#: plugin.py:2009
+msgid "Author proposed for new packages, e.g. Name <mail@domain.com>"
+msgstr ""
+
+#: plugin.py:2010
+msgid "Leaves .pyc, .pyo and __pycache__ out of the packages: the box rebuilds them."
+msgstr ""
+
+#: plugin.py:2011
+msgid "When the source is a repository (usr/... with or without CONTROL/), after each build CONTROL/control, the enabled scripts and the .bb recipe are written there (an existing .bb only gets the new version). A backup of the old CONTROL/ goes to the work folder."
+msgstr ""
+
+#: plugin.py:2015
+#, python-format
+msgid "Writes actions and errors to %s. Turn it on and send that file to report a problem."
+msgstr ""
+
+#: plugin.py:2017
+msgid "Shows the debug log. GREEN clears it."
+msgstr ""
+
+#: plugin.py:2018
+msgid "Folder where .ipk files are unpacked (Unpack). OK empties it."
+msgstr ""
+
+#: plugin.py:2022
+msgid "Yes"
+msgstr ""
+
+#: plugin.py:2022
+msgid "No"
+msgstr ""
+
+#: plugin.py:2023
+msgid "GENERAL"
+msgstr ""
+
+#: plugin.py:2024
+msgid "Output folder"
+msgstr ""
+
+#: plugin.py:2025
+msgid "Default maintainer"
+msgstr ""
+
+#: plugin.py:2026
+msgid "Exclude .pyc / __pycache__"
+msgstr ""
+
+#: plugin.py:2027
+msgid "Update CONTROL/ and .bb in the repository"
+msgstr ""
+
+#: plugin.py:2028
+msgid "DEBUG"
+msgstr ""
+
+#: plugin.py:2030
+msgid "View debug log"
+msgstr ""
+
+#: plugin.py:2031
+msgid "WORK"
+msgstr ""
+
+#: plugin.py:2032
+msgid "Work folder"
+msgstr ""
+
+#: plugin.py:2032
+msgid "(OK = empty)"
+msgstr ""
+
+#: plugin.py:2074
+#, python-format
+msgid "Empty %s ?"
+msgstr ""
+
+#: plugin.py:2079
+msgid "Done."
+msgstr ""
+
+#: plugin.py:2104
+msgid "Debug log"
+msgstr ""
+
+#: plugin.py:2104
+msgid "Clear"
+msgstr ""
+
+#: plugin.py:2128
+msgid "The log is empty. Enable it in Settings."
+msgstr ""
+
+#: plugin.py:2148
+msgid "Help"
+msgstr ""
+
+#: plugin.py:2173
+msgid "Open the folder (or choose the file)"
+msgstr ""
+
+#: plugin.py:2174
+msgid "Select the highlighted folder, or the current one"
+msgstr ""
+
+#: plugin.py:2175
+msgid "Bookmarks: /tmp, hdd, usb, Extensions, /etc/enigma2..."
+msgstr ""
+
+#: plugin.py:2176
+msgid "Parent folder"
+msgstr ""
+
+#: plugin.py:2188
+msgid "Browse"
+msgstr ""
+
+#: plugin.py:2188
+msgid "Select"
+msgstr ""
+
+#: plugin.py:2189
+msgid "Bookmarks"
+msgstr ""
+
+#: plugin.py:2197
+msgid "GREEN: select the highlighted folder (or the current one)"
+msgstr ""
+
+#: plugin.py:2197
+msgid "OK: open folder"
+msgstr ""
+
+#: plugin.py:2199
+msgid "OK: open folders and choose the file"
+msgstr ""
+
+#: plugin.py:2282
+msgid "Edit the entry"
+msgstr ""
+
+#: plugin.py:2282
+msgid "Type a new entry"
+msgstr ""
+
+#: plugin.py:2283
+msgid "Add an installed package"
+msgstr ""
+
+#: plugin.py:2283
+msgid "RED"
+msgstr ""
+
+#: plugin.py:2283
+msgid "Remove the entry"
+msgstr ""
+
+#: plugin.py:2284
+msgid "BLUE / EXIT"
+msgstr ""
+
+#: plugin.py:2284
+msgid "Confirm"
+msgstr ""
+
+#: plugin.py:2291
+msgid "- Remove"
+msgstr ""
+
+#: plugin.py:2291
+msgid "+ Type"
+msgstr ""
+
+#: plugin.py:2291
+msgid "+ From installed"
+msgstr ""
+
+#: plugin.py:2291
+msgid "Done"
+msgstr ""
+
+#: plugin.py:2294
+msgid "OK: edit the highlighted entry.\nGREEN: type a name.\nYELLOW: choose among the installed packages.\nRED: remove the entry.\nBLUE or EXIT: confirm.\n\nOptional version, e.g.\nenigma2 (>= 2.0)"
+msgstr ""
+
+#: plugin.py:2312
+msgid "empty: GREEN to add"
+msgstr ""
+
+#: plugin.py:2316
+#, python-format
+msgid "%d entries"
+msgstr ""
+
+#: plugin.py:2319
+msgid "New entry"
+msgstr ""
+
+#: plugin.py:2330
+msgid "Edit entry"
+msgstr ""
+
+#: plugin.py:2344
+msgid "Choose a package"
+msgstr ""
+
+#: plugin.py:2419
+msgid "Edit the line with the virtual keyboard"
+msgstr ""
+
+#: plugin.py:2419
+msgid "New line below"
+msgstr ""
+
+#: plugin.py:2420
+msgid "Delete the line"
+msgstr ""
+
+#: plugin.py:2420
+msgid "Templates (scripts/ folder of the plugin and /etc/enigma2/ipkmaker/scripts)"
+msgstr ""
+
+#: plugin.py:2422
+msgid "Load a .sh file, clear all"
+msgstr ""
+
+#: plugin.py:2422
+msgid "EXIT"
+msgstr ""
+
+#: plugin.py:2429
+#, python-format
+msgid "Script: %s"
+msgstr ""
+
+#: plugin.py:2429
+msgid "- Line"
+msgstr ""
+
+#: plugin.py:2429
+msgid "+ Line"
+msgstr ""
+
+#: plugin.py:2429
+msgid "Templates"
+msgstr ""
+
+#: plugin.py:2429
+msgid "More..."
+msgstr ""
+
+#: plugin.py:2433
+msgid "GREEN: new line below"
+msgstr ""
+
+#: plugin.py:2433
+msgid "OK: edit the line"
+msgstr ""
+
+#: plugin.py:2434
+msgid "long scripts: write them on a PC and load them as .sh"
+msgstr ""
+
+#: plugin.py:2434
+msgid "EXIT: confirm"
+msgstr ""
+
+#: plugin.py:2461
+msgid "empty: the script will not be included. YELLOW: templates, GREEN: new line"
+msgstr ""
+
+#: plugin.py:2466
+msgid "empty"
+msgstr ""
+
+#: plugin.py:2466
+#, python-format
+msgid "%d lines"
+msgstr ""
+
+#: plugin.py:2477
+#, python-format
+msgid "Line %d"
+msgstr ""
+
+#: plugin.py:2491
+msgid "New line"
+msgstr ""
+
+#: plugin.py:2507
+#, python-format
+msgid "No templates found in %s"
+msgstr ""
+
+#: plugin.py:2509
+#, python-format
+msgid "Templates for %s"
+msgstr ""
+
+#: plugin.py:2517
+msgid "Load a .sh file from the box..."
+msgstr ""
+
+#: plugin.py:2517
+msgid "Clear all"
+msgstr ""
+
+#: plugin.py:2525
+#, python-format
+msgid "Load script %s"
+msgstr ""
+
+#: plugin.py:2546
+msgid "Build, install and unpack .ipk packages"
+msgstr ""
