@@ -9,7 +9,7 @@ PluginLanguagePath = os.path.join(
     os.path.dirname(
         os.path.abspath(__file__)),
     "locale")
-__version__ = "1.0"
+__version__ = "1.1"
 
 
 def localeInit():

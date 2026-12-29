@@ -1,8 +1,8 @@
 #!/bin/bash
 ## setup command=wget -q --no-check-certificate https://raw.githubusercontent.com/Belfagor2005/IPKMaker/main/installer.sh -O - | /bin/sh
 
-version='1.0'
-changelog='First release'
+version='1.1'
+changelog='- Popup when a new version is available'
 TMPPATH=/tmp/ipkmaker-install
 FILEPATH=/tmp/ipkmaker-main.tar.gz
 

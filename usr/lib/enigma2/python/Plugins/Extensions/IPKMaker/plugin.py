@@ -45,6 +45,7 @@ except ImportError:
 from Tools.LoadPixmap import LoadPixmap
 
 from . import _, __version__, ipkbuilder
+from .updater import UpdateNotifier, settings as updates
 
 PLUGIN_NAME = "IPK Maker"
 PLUGIN_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -846,6 +847,7 @@ class IPKStudio(StudioScreen):
                       })
         self["menu"].onSelectionChanged.append(self.updateRight)
         self.onLayoutFinish.append(self.buildMenu)
+        self.onLayoutFinish.append(UpdateNotifier(self).start)
         self.onShown.append(self.refreshInfo)
         log("IPK Maker %s started, desktop factor %.2f, images %s" %
             (__version__, F, IMG))
@@ -2718,6 +2720,7 @@ class SettingsScreen(StudioScreen):
                 "build CONTROL/control, the enabled scripts and the .bb recipe are written there "
                 "(an existing .bb only gets the new version). A backup of the old CONTROL/ goes "
                 "to the work folder."),
+            "notify": _("Shows a popup when a new version of the plugin is available."),
             "debug": _(
                 "Writes actions and errors to %s. Turn it on and send that file to report "
                 "a problem.") %
@@ -2733,6 +2736,7 @@ class SettingsScreen(StudioScreen):
                 ("maintainer", _("Default maintainer"), c["maintainer"] or "-"),
                 ("nopyc", _("Exclude .pyc / __pycache__"), yes if c["nopyc"] else no),
                 ("writeback", _("Update CONTROL/ and .bb in the repository"), yes if c["writeback"] else no),
+                ("notify", _("Notify new versions"), yes if updates.notify.value else no),
                 ("#d", _("DEBUG")),
                 ("debug", _("Debug log"), yes if c["debug"] else no),
                 ("viewlog", _("View debug log"), LOG_FILE),
@@ -2758,7 +2762,7 @@ class SettingsScreen(StudioScreen):
         self.moveIn(self["list"], 1)
 
     def toggle(self):
-        if self["list"].key() in ("nopyc", "debug", "writeback"):
+        if self["list"].key() in ("nopyc", "debug", "writeback", "notify"):
             self.ok()
 
     def updateHelp(self):
@@ -2786,6 +2790,10 @@ class SettingsScreen(StudioScreen):
                 log("debug log %s" %
                     ("enabled" if self.cfg["debug"] else "disabled"))
             self.save()
+        elif key == "notify":
+            updates.notify.value = not updates.notify.value
+            updates.notify.save()
+            self.draw()
         elif key == "viewlog":
             self.session.open(LogScreen)
         elif key == "work":

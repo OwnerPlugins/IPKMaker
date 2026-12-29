@@ -1,5 +1,5 @@
 Package: enigma2-plugin-extensions-ipkmaker
-Version: 1.0
+Version: 1.1
 Description: IPK Maker - build, install, unpack, repack and remove .ipk packages on the box
 Section: extra
 Priority: optional
