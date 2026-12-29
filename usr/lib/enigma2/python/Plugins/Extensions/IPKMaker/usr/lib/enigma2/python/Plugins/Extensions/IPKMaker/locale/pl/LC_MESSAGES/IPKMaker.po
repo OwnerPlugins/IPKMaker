@@ -325,7 +325,7 @@ msgid "Excluded"
 msgstr "Pominięte"
 
 msgid "Exit"
-msgstr "Wyjście"
+msgstr "Wyjdź"
 
 msgid "Extract control, scripts and files to edit them"
 msgstr "Rozpakuj control, skrypty i pliki, aby je edytować"
