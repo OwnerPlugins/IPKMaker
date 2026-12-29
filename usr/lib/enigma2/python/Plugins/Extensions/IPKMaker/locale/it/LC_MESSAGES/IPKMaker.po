@@ -784,7 +784,7 @@ msgid "- Remove"
 msgstr "- Togli"
 
 msgid "+ Type"
-msgstr "+ Scrivi"
+msgstr "+ Tipo"
 
 msgid "+ From installed"
 msgstr "+ Da installati"

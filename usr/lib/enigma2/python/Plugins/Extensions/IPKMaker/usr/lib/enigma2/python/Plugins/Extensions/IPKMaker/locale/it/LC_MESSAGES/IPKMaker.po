@@ -55,7 +55,7 @@ msgid "+ Line"
 msgstr "+ Riga"
 
 msgid "+ Type"
-msgstr "+ Scrivi"
+msgstr "+ Tipo"
 
 msgid "- Line"
 msgstr "- Riga"
